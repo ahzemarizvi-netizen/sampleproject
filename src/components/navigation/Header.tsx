@@ -72,7 +72,7 @@ export function Header() {
               <AnimatePresence>
                 {count > 0 && (
                   <motion.span
-                    key={count}
+                    key="badge"
                     initial={{ scale: 0.4, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     exit={{ scale: 0.4, opacity: 0 }}
@@ -80,7 +80,9 @@ export function Header() {
                     data-testid="bag-count"
                     aria-hidden="true"
                   >
-                    {count}
+                    <motion.span key={count} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.3 }}>
+                      {count}
+                    </motion.span>
                   </motion.span>
                 )}
               </AnimatePresence>

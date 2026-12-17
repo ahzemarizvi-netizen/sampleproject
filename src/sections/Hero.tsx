@@ -72,15 +72,15 @@ export function Hero() {
         ) : (
           <div className="absolute inset-0 grid place-items-center" data-testid="hero-static">
             <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,#2b2219_0%,#100e0c_45%,#080808_75%)]" />
-            <p aria-hidden="true" className="text-gold-gradient absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[22vw] leading-none font-light tracking-[0.12em] opacity-80">NOIRÉ</p>
-            <img src={productImage(OUD, 'front', 1200)} alt="" width={600} height={750} className="relative h-[72%] w-auto object-contain mix-blend-lighten max-sm:-translate-y-[10%]" fetchPriority="high" />
+            <p aria-hidden="true" className="text-gold-gradient absolute top-[38%] max-sm:top-[24%] left-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[22vw] leading-none font-light tracking-[0.12em] opacity-80">NOIRÉ</p>
+            <img src={productImage(OUD, 'front', 1200)} alt="" width={600} height={750} className="relative h-[72%] w-auto object-contain max-sm:h-[48%] max-sm:-translate-y-[38%]" style={{ maskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%)', WebkitMaskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%)' }} fetchPriority="high" />
           </div>
         )}
       </div>
 
       {/* Vignette + bottom fade into the page */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_55%,rgba(8,8,8,0.7)_100%)]" />
-      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-noir via-noir/70 to-transparent" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-noir via-noir/75 to-transparent sm:h-56" />
 
       <div data-hero="content" className="pointer-events-none relative z-10 flex h-full flex-col justify-end">
         <div className="container-luxe grid items-end gap-10 pb-12 md:pb-16 lg:grid-cols-12">
@@ -108,7 +108,7 @@ export function Hero() {
             <p className="label mt-4 text-stone">{use3D ? 'Drag to turn the bottle' : 'Extrait de Parfum · 100 ml'}</p>
           </aside>
         </div>
-        <a href="#signature" className="pointer-events-auto absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 text-stone transition-colors hover:text-gold-light md:flex" aria-label="Scroll to the Signature Collection">
+        <a href="#signature" className="pointer-events-auto absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 text-stone transition-colors hover:text-gold-light xl:flex" aria-label="Scroll to the Signature Collection">
           <span className="label text-[0.58rem]">Scroll</span>
           <span className="relative h-12 w-px overflow-hidden bg-line" aria-hidden="true">
             <span className="absolute inset-0 bg-gold motion-safe:animate-[scrollCue_2.4s_ease-in-out_infinite]" />

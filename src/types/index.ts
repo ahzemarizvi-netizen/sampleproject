@@ -49,6 +49,8 @@ export interface Product {
 }
 
 export interface CartItem {
+  /** Stable line id (kept when the size changes) so UI transitions don't flash. */
+  uid?: string
   productId: string
   ml: number
   quantity: number

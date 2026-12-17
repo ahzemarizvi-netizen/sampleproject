@@ -30,7 +30,9 @@ function Wordmark({ reducedMotion }: { reducedMotion: boolean }) {
   const { viewport, camera } = useThree()
   const z = -2.2
   const vp = viewport.getCurrentViewport(camera, [0, 0, z])
-  const width = Math.min(vp.width * 0.98, vp.height * 2.6)
+  const portrait = vp.width / vp.height < 0.8
+  const width = Math.min(vp.width * (portrait ? 1.1 : 0.98), vp.height * 2.6)
+  const y = portrait ? vp.height * 0.22 : vp.height * 0.08
   useEffect(() => () => tex.dispose(), [tex])
   useEffect(() => {
     if (!mat.current) return
@@ -39,7 +41,7 @@ function Wordmark({ reducedMotion }: { reducedMotion: boolean }) {
     else gsap.fromTo(mat.current.color, { r: 0, g: 0, b: 0 }, { r: 1, g: 1, b: 1, duration: 2.4, delay: 0.5, ease: 'power2.inOut' })
   }, [reducedMotion])
   return (
-    <mesh position={[0, vp.height * 0.08, z]}>
+    <mesh position={[0, y, z]}>
       <planeGeometry args={[width, width / 4]} />
       <meshBasicMaterial ref={mat} map={tex} alphaTest={0.35} alphaToCoverage toneMapped={false} color="#000" />
     </mesh>
@@ -54,9 +56,12 @@ function Rig({ input, scroll, reducedMotion, onReady }: Omit<HeroSceneProps, 'qu
   const frames = useRef(0)
   const readySent = useRef(false)
   const { size, camera } = useThree()
-  const portrait = size.width / size.height < 0.8
-  const baseZ = portrait ? 11.5 : size.width < 1100 ? 9.4 : 8.6
-  const baseY = portrait ? 0.55 : 0.05
+  const aspect = size.width / size.height
+  const portrait = aspect < 0.8
+  // Portrait screens: smaller bottle in the upper half so the headline below stays legible.
+  const baseZ = portrait ? 14.5 : aspect < 1.2 ? 11 : size.width < 1100 ? 9.4 : 8.6
+  const baseY = portrait ? 1.55 : aspect < 1.2 ? 0.6 : 0.05
+  const lookY = portrait ? 0.15 : baseY * 0.6
 
   useEffect(() => {
     if (reducedMotion) return
@@ -98,7 +103,7 @@ function Rig({ input, scroll, reducedMotion, onReady }: Omit<HeroSceneProps, 'qu
     camera.position.x = THREE.MathUtils.damp(camera.position.x, cx, 2.5, d)
     camera.position.y = THREE.MathUtils.damp(camera.position.y, cy, 2.5, d)
     camera.position.z = baseZ + intro.current.camZ + s * 1.2
-    camera.lookAt(0, baseY * 0.6, 0)
+    camera.lookAt(0, lookY, 0)
 
     frames.current++
     if (!readySent.current && frames.current > 2) {

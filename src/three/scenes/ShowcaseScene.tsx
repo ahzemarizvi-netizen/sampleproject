@@ -26,8 +26,8 @@ export interface ShowcaseSceneProps {
 }
 
 const MIN_DIST = 4.2
-const MAX_DIST = 11
-const HOME = new THREE.Vector3(0, 0.6, 7.6)
+const MAX_DIST = 13
+const HOME = new THREE.Vector3(0, 0.7, 9.2)
 
 const Controls = forwardRef<ShowcaseHandle, { autoRotate: boolean; onInteract?: () => void }>(function Controls({ autoRotate, onInteract }, ref) {
   const controls = useRef<OrbitControlsImpl>(null)
@@ -42,7 +42,7 @@ const Controls = forwardRef<ShowcaseHandle, { autoRotate: boolean; onInteract?: 
     reset: () => {
       camera.position.copy(HOME)
       targetDist.current = null
-      controls.current?.target.set(0, 0.05, 0)
+      controls.current?.target.set(0, 0.2, 0)
       controls.current?.update()
     },
   }))
@@ -61,7 +61,7 @@ const Controls = forwardRef<ShowcaseHandle, { autoRotate: boolean; onInteract?: 
   return (
     <OrbitControls
       ref={controls}
-      target={[0, 0.05, 0]}
+      target={[0, 0.2, 0]}
       enablePan={false}
       enableDamping
       dampingFactor={0.08}

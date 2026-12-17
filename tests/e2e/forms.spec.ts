@@ -1,0 +1,36 @@
+import { test, expect } from '@playwright/test'
+import { open } from './helpers'
+
+test('newsletter: validation errors, and an honest message when no service is connected', async ({ page }) => {
+  await open(page, '/')
+  const section = page.locator('#newsletter')
+  await section.scrollIntoViewIfNeeded()
+  const submit = section.getByRole('button', { name: /subscribe/i })
+  await submit.click()
+  await expect(section.getByRole('alert')).toContainText('Please enter your email address.')
+  await section.getByLabel('Email address').fill('hello@')
+  await submit.click()
+  await expect(section.getByRole('alert')).toContainText('valid email')
+  await section.getByLabel('Email address').fill('hello@example.com')
+  await submit.click()
+  await expect(section.getByRole('alert')).toContainText('confirm you would like')
+  await section.getByRole('checkbox').check()
+  await submit.click()
+  await expect(section.getByTestId('newsletter-demo')).toContainText('not')
+  await expect(section).not.toContainText('Welcome to the world of NOIRÉ')
+})
+
+test('contact form validates fields and never claims to have sent without a service', async ({ page }) => {
+  await open(page, '/contact')
+  const form = page.getByTestId('contact-form')
+  await form.getByRole('button', { name: 'Send message' }).click()
+  await expect(form.getByText('Your name is required.')).toBeVisible()
+  await expect(form.getByText('A topic is required.')).toBeVisible()
+  await expect(form.getByLabel(/^Full name/)).toBeFocused()
+  await form.getByLabel(/^Full name/).fill('Karim H.')
+  await form.getByLabel(/^Email/).fill('karim@example.com')
+  await form.getByLabel(/^Topic/).selectOption('Fragrance advice')
+  await form.getByLabel(/^Message/).fill('Which extrait would you suggest for evenings?')
+  await form.getByRole('button', { name: 'Send message' }).click()
+  await expect(page.getByTestId('contact-demo')).toContainText('not')
+})

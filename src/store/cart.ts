@@ -30,7 +30,7 @@ export const useCart = create<CartState>()(
         set((s) => {
           const existing = s.items.find((i) => same(i, productId, ml))
           if (existing) return { items: s.items.map((i) => (i === existing ? { ...i, quantity: clampQty(i.quantity + quantity) } : i)) }
-          return { items: [...s.items, { productId, ml, quantity: clampQty(quantity) }] }
+          return { items: [...s.items, { uid: `${productId}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`, productId, ml, quantity: clampQty(quantity) }] }
         }),
       remove: (productId, ml) => set((s) => ({ items: s.items.filter((i) => !same(i, productId, ml)) })),
       setQuantity: (productId, ml, quantity) =>
@@ -74,7 +74,7 @@ export function getLines(items: CartItem[]): CartLine[] {
     const p = getProductById(i.productId)
     const size = p?.sizes.find((s) => s.ml === i.ml)
     if (!p || !size) return []
-    return [{ ...i, key: `${i.productId}-${i.ml}`, unitCents: size.priceCents, lineCents: size.priceCents * i.quantity }]
+    return [{ ...i, key: i.uid ?? `${i.productId}-${i.ml}`, unitCents: size.priceCents, lineCents: size.priceCents * i.quantity }]
   })
 }
 
