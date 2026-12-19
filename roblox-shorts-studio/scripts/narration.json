@@ -1,0 +1,224 @@
+{
+ "voice": {
+  "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx",
+  "speaker": 846,
+  "length_scale": 1.0,
+  "noise_scale": 0.6,
+  "noise_w": 0.75
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Server",
+   "start": 0,
+   "end": 10,
+   "lines": [
+    {
+     "text": "I joined a random Roblox server at 3 AM… but something was seriously wrong.",
+     "tts": "I joined a random Roblox server at three A M... but something was seriously wrong.",
+     "at": 0.25
+    },
+    {
+     "text": "There was only ONE player online. And somehow… he already knew my name.",
+     "tts": "There was only ONE player online. And somehow... he already knew my name.",
+     "gap": 0.35,
+     "emph": [
+      "ONE",
+      "PLAYER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Rules",
+   "start": 10,
+   "end": 24,
+   "lines": [
+    {
+     "text": "As soon as I spawned, a message appeared on my screen.",
+     "at": 10.5
+    },
+    {
+     "text": "‘Welcome to your new home. Follow the rules.’",
+     "tts": "Welcome to your new home. Follow the rules.",
+     "gap": 0.45,
+     "style": "message",
+     "emph": [
+      "HOME"
+     ]
+    },
+    {
+     "text": "‘Rule number one: Never open the front door after midnight.’",
+     "tts": "Rule number one... Never open the front door after midnight.",
+     "gap": 0.5,
+     "style": "message",
+     "emph": [
+      "RULE",
+      "NUMBER",
+      "ONE"
+     ]
+    },
+    {
+     "text": "I thought it was just some stupid joke.",
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The Photographs",
+   "start": 24,
+   "end": 39,
+   "lines": [
+    {
+     "text": "I explored the house and found a room full of photographs.",
+     "at": 24.4
+    },
+    {
+     "text": "But every single picture showed ME.",
+     "tts": "But every single picture... showed ME.",
+     "gap": 0.4,
+     "emph": [
+      "ME"
+     ]
+    },
+    {
+     "text": "Then I heard three knocks at the front door.",
+     "gap": 0.6
+    },
+    {
+     "text": "And a voice whispered… ‘Hey, let me in.’",
+     "tts": "And a voice whispered...",
+     "gap": 2.6,
+     "split": {
+      "text": "Hey, let me in.",
+      "style": "whisper",
+      "gap": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Duplicate",
+   "start": 39,
+   "end": 54,
+   "lines": [
+    {
+     "text": "I checked the server list.",
+     "at": 39.6
+    },
+    {
+     "text": "The other player was still online.",
+     "gap": 0.4
+    },
+    {
+     "text": "His username was exactly the same as mine.",
+     "gap": 0.45
+    },
+    {
+     "text": "Suddenly, a message appeared.",
+     "gap": 0.7
+    },
+    {
+     "text": "‘Don’t trust the person outside.’",
+     "tts": "Don't trust... the person outside.",
+     "gap": 0.5,
+     "style": "message",
+     "emph": [
+      "DON’T",
+      "TRUST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The Window",
+   "start": 54,
+   "end": 73,
+   "lines": [
+    {
+     "text": "I slowly walked towards the window.",
+     "at": 54.6
+    },
+    {
+     "text": "And what I saw made absolutely no sense.",
+     "gap": 0.7
+    },
+    {
+     "text": "There was another version of ME standing outside.",
+     "gap": 0.7,
+     "emph": [
+      "ME"
+     ]
+    },
+    {
+     "text": "He looked directly at me and started smiling.",
+     "gap": 0.8
+    },
+    {
+     "text": "Then he typed one message…",
+     "tts": "Then he typed... one message...",
+     "gap": 0.7
+    },
+    {
+     "text": "‘You’re not supposed to be inside.’",
+     "tts": "You're not supposed to be inside.",
+     "gap": 2.2,
+     "style": "message"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "The Final Reveal",
+   "start": 73,
+   "end": 90,
+   "lines": [
+    {
+     "text": "I immediately ran towards the exit.",
+     "at": 73.1
+    },
+    {
+     "text": "But the front door was already open.",
+     "gap": 0.25
+    },
+    {
+     "text": "Behind me, the computer screen suddenly turned on.",
+     "gap": 0.35
+    },
+    {
+     "text": "One final message appeared…",
+     "tts": "One final message appeared...",
+     "gap": 0.25
+    },
+    {
+     "text": "‘Player 2 has joined the server.’",
+     "tts": "Player two has joined the server.",
+     "gap": 0.25,
+     "style": "message",
+     "emph": [
+      "PLAYER",
+      "2"
+     ]
+    },
+    {
+     "text": "And then… I heard my own voice behind me.",
+     "tts": "And then... I heard my own voice behind me.",
+     "gap": 0.35
+    },
+    {
+     "text": "Welcome home.",
+     "gap": 0.7,
+     "style": "own_voice",
+     "emph": [
+      "WELCOME",
+      "HOME"
+     ]
+    }
+   ]
+  }
+ ]
+}
