@@ -103,7 +103,7 @@ export const Grade: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   const whips = [cue("mug"), cue("quiz"), cue("notif"), cue("awesome")];
   const whip = whips.reduce((m, f) => Math.max(m, 1 - Math.min(1, Math.abs(t - f + 0.02) / 0.1)), 0);
   const reveal = t >= cue("reveal") && t < cue("reveal") + 0.35 ? 1 - (t - cue("reveal")) / 0.35 : 0;
-  const red = ramp(t, cue("blackout") + 0.4, cue("blackout") + 1.2) * (1 - ramp(t, cue("reveal"), cue("reveal") + 0.3)) * 0.14;
+  const red = ramp(t, cue("blackout") + 0.4, cue("blackout") + 1.2) * (1 - ramp(t, cue("reveal"), cue("reveal") + 0.3)) * 0.07;
   const dips = SCENE_STARTS.slice(1).filter((s) => s !== 29).reduce((m, s) => Math.max(m, 1 - Math.min(1, Math.abs(t - s) / 0.1)), 0);
   const black = Math.max(ramp(t, cue("black") - 0.05, cue("black") + 0.05) * 0.86, dips * 0.8);
   const shift = glitch * 14 * (r() - 0.5) * 2;

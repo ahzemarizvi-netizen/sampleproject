@@ -70,7 +70,7 @@ export const Phone: React.FC<{ pos: V3; rot: V3; mode: PhoneMode; lt: number; bu
       <mesh material={mat} position={[0, 0, 0.0047]}>
         <planeGeometry args={[0.072, 0.15]} />
       </mesh>
-      {mode !== "off" && mode !== "ghost" && <pointLight position={[0, 0, 0.12]} color={mode === "warn" || mode === "countdown" ? "#b26bff" : "#9ad8ff"} intensity={0.9} distance={1.2} decay={2} />}
+      {mode !== "off" && mode !== "ghost" && <pointLight position={[0, 0, 0.12]} color={mode === "warn" || mode === "countdown" ? "#b26bff" : "#9ad8ff"} intensity={0.3} distance={1.2} decay={2} />}
     </group>
   );
 };

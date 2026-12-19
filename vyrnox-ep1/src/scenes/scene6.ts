@@ -20,7 +20,7 @@ export const scene6 = (t: number, w: World) => {
   w.hall = 0;
   w.doorOpen = 0;
   w.holo = { mode: "off", lt: 0, alpha: 0 };
-  w.exposure = 1.75;
+  w.exposure = 1.5;
   w.lights = { key: 0.12, red: 1 - 0.6 * ramp(t, rev, rev + 0.3), futureGlow: ramp(t, rev - 0.05, rev + 0.12) * (1 + 0.15 * Math.sin(t * 17)) };
 
   // raises the phone from his lap as it lights up
@@ -63,13 +63,14 @@ export const scene6 = (t: number, w: World) => {
   f.face.mouthOpen = 0.15 * talk(t, "x2");
   f.breath = t * 1.6;
 
-  w.echo = { strength: 0.8 * fear * (1 - shock), color: "#ff3b6b" };
+  w.echo = { strength: 0.45 * fear * (1 - shock), color: "#ff3b6b" };
 
   const h = headPos(w);
   const fh = headOf(f);
   w.cam = shots(t, [
     // over the shoulder: the phone lights up in his hands
-    [53, (_t, lt) => ({ pos: phonePov(w.phone.pos, w.phone.rot, keys(lt, [[0, 0.36], [2.5, 0.3]])), look: w.phone.pos, fov: 30, roll: 0.05 })],
+    [53, (_t, lt) => ({ pos: around([R.chair[0], h[1], R.chair[2]], Math.PI - 0.15, keys(lt, [[0, 1.5], [0.6, 1.42]]), 0.05), look: [h[0], h[1] - 0.2, h[2]], fov: 30, roll: 0 })],
+    [53.6, (_t, lt) => ({ pos: phonePov(w.phone.pos, w.phone.rot, keys(lt, [[0, 0.36], [2.5, 0.3]])), look: w.phone.pos, fov: 30, roll: 0.05 })],
     // the real voice: terrified close-up, the phone glowing under his face
     [real - 0.15, (_t, lt) => ({ pos: around([R.chair[0], h[1], R.chair[2]], Math.PI + 0.1, keys(lt, [[0, 1.45], [2.9, 1.2]], (x) => x), -0.05), look: [h[0], h[1] - 0.12, h[2]], fov: 28, roll: keys(lt, [[0, 0.02], [2.9, -0.03]]) })],
     // reveal: two of him — Future Alex leans in over his shoulder
