@@ -35,7 +35,7 @@ Extra pool: `#robloxhorror #part2 #creepypasta #animation #3danimation #storytim
 - `renders/thumbnail-1080x1920.png` — vertical cover (Shorts "Add cover").
 - `renders/thumbnail-1280x720.png` — wide version for channel pages / community posts.
 
-Design: a real frame from Scene 5 (Alex at the desk, the monitor showing the sender profile "Alex — ⚠ SAME AS YOU"), heavy vignette, the hook **"HE USED MY NAME…"** and a purple **PART 2** badge. Everything shown happens in the video.
+Design: a real frame from Scene 4 (Alex's frightened face lit red by the monitor as he reads "WHY ARE YOU STILL INSIDE?"), heavy vignette, the hook **"HE USED MY NAME…"** and a purple **PART 2** badge. Everything shown happens in the video.
 
 ## Pinned comment
 > Would you open the bedroom door? 🚪 Part 3?
