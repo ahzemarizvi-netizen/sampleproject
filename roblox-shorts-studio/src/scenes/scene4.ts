@@ -45,7 +45,7 @@ export const scene4 = (t: number, w: World) => {
   // monitor zooms are Alex's point of view: hide his body so it never blocks the lens
   if ((t >= dup - 0.25 && t < ln("4_3").start - 0.2) || (t >= warn - 0.1 && t < turn - 0.3)) a.visible = false;
   w.cam = shots(t, [
-    [39, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx + 0.85, 2.25, mz + 2.2]], [4.4, [mx + 0.5, 2.1, mz + 1.75]]]), look: vkeys(lt, [[0, [mx, 1.5, mz]], [4.4, screen]]), fov: 40, roll: 0 })],
+    [39, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx + 1.35, 2.2, mz + 2.1]], [4.4, [mx + 0.95, 2.08, mz + 1.65]]]), look: vkeys(lt, [[0, [mx, 1.5, mz]], [4.4, screen]]), fov: 40, roll: 0 })],
     [dup - 0.25, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx, my + 0.06, mz + 2.1]], [2.2, [mx, my, mz + 1.3]]], (x) => 1 - Math.pow(1 - x, 4)), look: screen, fov: keys(lt, [[0, 40], [2.2, 34]]), roll: 0 })],
     [ln("4_3").start - 0.2, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx + 0.1, 2.12, mz - 0.28]], [2.4, [mx + 0.05, 2.1, mz - 0.15]]]), look: [mx + 0.05, 2.0, mz + 1.05] as V3, fov: 34, roll: 0 })],
     [warn - 0.1, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx, my + 0.1, mz + 2.2]], [2.6, [mx, my, mz + 1.25]]], (x) => 1 - Math.pow(1 - x, 3)), look: screen, fov: keys(lt, [[0, 42], [2.6, 33]]), roll: keys(lt, [[0, 0.04], [2.6, 0]]) })],

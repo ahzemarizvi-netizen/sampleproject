@@ -49,6 +49,7 @@ npm run voice:fetch        # downloads the CC BY 4.0 Piper LibriTTS voice into .
 npm run build:audio        # voice → timeline → score/SFX/mix
 npm run stills             # quick contact sheet of preview frames in out/stills/sheet.png
 npm run render             # full 1080x1920 MP4 → renders/one-rule-final-1080x1920.mp4
+npm run finalize           # yuv420p TV-range BT.709 + faststart for YouTube
 npm run thumbnail          # thumbnails → renders/
 npm run verify             # ffprobe/ffmpeg QC (duration, codecs, loudness, black/frozen frames)
 npm run studio             # interactive Remotion Studio for scrubbing/tweaking

@@ -4,13 +4,13 @@ import { cue, noise1, ramp, type V3 } from "../lib/time";
 import { ln, talk } from "./lines";
 import { shots, type World } from "./types";
 
-export const CLONE_INSIDE: V3 = [-0.85, 0, 0.15];
-const STOP: V3 = [0, 0, 2.25];
+export const CLONE_INSIDE: V3 = [-1.3, 0, 0.3];
+const STOP: V3 = [0, 0, 1.7];
 
 /** SCENE 6 — THE FINAL REVEAL (73–90 s): run, open door, screen on, Player 2, turn around, clone. */
 export const scene6 = (t: number, w: World) => {
   const a = w.alex;
-  const run = path(t, [[73.3, [2.3, 0, 1.2]], [74.2, [0.9, 0, 1.75]], [75.1, STOP]], 1.15);
+  const run = path(t, [[73.3, [2.3, 0, 1.0]], [74.2, [1.0, 0, 1.35]], [75.1, STOP]], 1.15);
   a.pos = run.pos;
   a.phase = run.phase;
   a.gait = run.speed * 1.0;
@@ -61,19 +61,21 @@ export const scene6 = (t: number, w: World) => {
   w.lights.lamp = 0.9;
   w.lights.porch = 0;
   w.fog = 0.05;
+  w.lights.doorKey = t < screenOn ? 0.6 : 0;
+  w.exposure = t < cue("s6_msg") ? 2.0 : 1.7;
 
   const [mx, my, mz] = L.monitor.pos;
   w.cam = shots(t, [
-    [73, (_t, lt) => ({ pos: vkeys(lt, [[0, [-0.4, 1.25, 3.55]], [2.35, [-0.25, 1.5, 3.4]]]), look: [a.pos[0], 1.5, a.pos[2]] as V3, fov: 42, roll: keys(lt, [[0, -0.04], [2.35, 0]]) })],
+    [73, (_t, lt) => ({ pos: vkeys(lt, [[0, [0.95, 1.7, 3.62]], [2.35, [0.75, 1.75, 3.5]]]), look: [a.pos[0], 1.75, a.pos[2]] as V3, fov: 42, roll: keys(lt, [[0, -0.04], [2.35, 0]]) })],
     [ln("6_1").start, (_t, lt) => ({ pos: vkeys(lt, [[0, [1.25, 1.75, 0.5]], [3.3, [1.05, 1.7, 1.05]]]), look: [-0.3, 1.45, 7] as V3, fov: 40, roll: 0 })],
     [screenOn - 0.15, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx + 1.2, 1.65, mz + 2.6]], [3.0, [mx + 0.6, 1.5, mz + 1.6]]]), look: [mx, my, mz] as V3, fov: 40, roll: 0 })],
     [cue("s6_msg") - 0.1, (_t, lt) => ({ pos: vkeys(lt, [[0, [mx, my + 0.05, mz + 1.2]], [2.9, [mx, my, mz + 0.7]]], (x) => 1 - Math.pow(1 - x, 3)), look: [mx, my, mz] as V3, fov: 36, roll: 0 })],
-    [turnStart - 0.25, (_t, lt) => ({ pos: vkeys(lt, [[0, [0.25, 2.0, 3.75]], [2.2, [0.3, 2.05, 3.55]]]), look: vkeys(lt, [[0, [0, 2.0, 2.25]], [2.2, [-0.3, 2.0, 1.6]]]), fov: 36, roll: 0 })],
+    [turnStart - 0.25, (_t, lt) => ({ pos: vkeys(lt, [[0, [0.25, 2.0, 3.7]], [2.2, [0.8, 2.1, 3.65]]]), look: vkeys(lt, [[0, [0, 2.0, 1.7]], [2.2, [-1.1, 1.9, 0.5]]]), fov: 36, roll: 0 })],
     [cue("s6_reveal"), (_t, lt) => {
       const e = (1 - Math.pow(1 - Math.min(1, lt / 2.7), 2)) * 2.7;
       return {
-        pos: vkeys(e, [[0, [0.85, 2.1, 2.9]], [1.0, [0.75, 2.08, 2.0]], [2.7, [-0.52, 2.04, 1.15]]], (x) => x),
-        look: vkeys(lt, [[0, [-0.75, 2.0, 0.2]], [2.7, [-0.84, 2.0, 0.18]]]),
+        pos: vkeys(e, [[0, [0.85, 2.1, 2.9]], [1.0, [-0.6, 2.08, 2.6]], [2.7, [-1.0, 2.04, 1.3]]], (x) => x),
+        look: vkeys(lt, [[0, [-1.2, 2.0, 0.35]], [2.7, [-1.15, 2.0, 0.5]]]),
         fov: keys(lt, [[0, 36], [2.7, 30]]),
         roll: 0,
       };

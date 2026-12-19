@@ -39,6 +39,8 @@ export const scene3 = (t: number, w: World) => {
   w.lights.lamp = 0.5;
   w.screen.mode = "off";
   w.fog = 0.045;
+  // the door shots are lit by a practical near the door and lifted in exposure
+  if (t >= k1 - 0.45) { w.lights.doorKey = 1; w.exposure = 2.1; }
 
   w.cam = shots(t, [
     [24, (_t, lt) => ({ pos: vkeys(lt, [[0, [0.35, 2.25, -11.2]], [3.4, [0.2, 2.0, -9.6]]]), look: vkeys(lt, [[0, [0, 1.6, -2.5]], [3.4, [0, 1.75, -4]]]), fov: 42, roll: 0 })],

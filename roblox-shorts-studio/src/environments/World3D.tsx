@@ -18,8 +18,10 @@ const DUST_BOX: [V3, V3] = [[-5.5, 0.3, -11.5], [5.5, 3.2, 3.8]];
 
 const PORTRAIT_FOV = 1.6;
 
-const CameraRig: React.FC<{ cam: World["cam"] }> = ({ cam }) => {
+const CameraRig: React.FC<{ cam: World["cam"]; exposure: number }> = ({ cam, exposure }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
+  const gl = useThree((s) => s.gl);
+  gl.toneMappingExposure = exposure;
   camera.position.set(...cam.pos);
   camera.up.set(0, 1, 0);
   camera.lookAt(...cam.look);
@@ -128,7 +130,7 @@ export const World3D: React.FC<{ w: World; t: number }> = ({ w, t }) => {
   return (
     <>
       <Atmos fog={w.fog} />
-      <CameraRig cam={w.cam} />
+      <CameraRig cam={w.cam} exposure={w.exposure} />
       <hemisphereLight args={["#4a5f8e", "#1a140e", 1.6]} />
       <ambientLight color="#26304a" intensity={0.6} />
       <primitive object={moonTarget} />
@@ -160,6 +162,10 @@ export const World3D: React.FC<{ w: World; t: number }> = ({ w, t }) => {
       <primitive object={lampTarget} />
       <spotLight position={lampHead} target={lampTarget} angle={0.62} penumbra={0.55} distance={14} decay={1.4} color="#ffd6a0" intensity={45 * lt.lamp} castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0008} />
       <pointLight position={[1.1, 2.7, L.frontZ + 0.5]} color="#ffb060" intensity={2.5 * lt.porch * flicker} distance={6} decay={1.8} />
+      {/* practical key on the inside of the front door (knock / whisper shots) */}
+      <pointLight position={[0.6, 2.7, 2.4]} color="#ffb877" intensity={7 * lt.doorKey * flicker} distance={6} decay={1.6} />
+      {/* soft spill from the house windows onto the clone's face in the yard */}
+      <pointLight position={[L.cloneYard[0] - 0.6, 2.3, L.cloneYard[2] - 1.6]} color="#c9d4ff" intensity={4 * lt.cloneFill} distance={4} decay={1.6} />
       {/* cool moon fill pouring in through the open front door */}
       <pointLight position={[0.3, 2.1, L.frontZ + 0.6]} color="#9fb4ff" intensity={9 * doorOpen * lt.moon} distance={9} decay={1.5} />
       <pointLight position={[L.spawn[0], 1.2, L.spawn[2]]} color="#5ad1ff" intensity={14 * lt.spawn} distance={8} decay={1.6} />

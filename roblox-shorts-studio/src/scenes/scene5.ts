@@ -59,7 +59,9 @@ export const scene5 = (t: number, w: World) => {
   // lamp is dead until the reveal, then flickers on
   const fl = noise1(t * 18, 2) > 0.2 ? 1 : 0.25;
   w.lights.lamp = t < reveal ? 0.0 : t < reveal + 0.5 ? fl : 1;
-  w.lights.bulb = 0.45;
+  w.lights.bulb = 0.7;
+  w.lights.cloneFill = t >= reveal ? 1 : 0;
+  w.exposure = t < reveal ? 1.9 : 1.6;
   w.lights.hall = 0.3;
   w.lights.monitor = 0.5;
   w.screen.mode = "warn";

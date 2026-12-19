@@ -15,6 +15,7 @@
     "preview": "node scripts/render.mjs --preview",
     "render": "node scripts/render.mjs",
     "thumbnail": "node scripts/thumbnail.mjs",
+    "finalize": "bash scripts/finalize.sh",
     "verify": "bash scripts/verify.sh renders/one-rule-final-1080x1920.mp4",
     "typecheck": "tsc --noEmit"
   },

@@ -49,7 +49,7 @@ export const Subtitles: React.FC<{ t: number }> = ({ t }) => {
               key={i}
               style={{
                 display: "inline-block",
-                margin: "0 20px",
+                margin: "0 26px",
                 color,
                 opacity: spoken ? 1 : 0.55,
                 transform: active ? "scale(1.1) translateY(-4px)" : "scale(1)",
