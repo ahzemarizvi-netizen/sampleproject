@@ -62,7 +62,7 @@ export const scene3 = (t: number, w: World) => {
     [gr - 0.02, (_t, lt) => ({ pos: vkeys(lt, [[0, [-2.0, 1.55, 1.35]], [2.6, [-2.55, 1.65, 1.25]]], (x) => 1 - Math.pow(1 - x, 2)), look: [-4.6, 1.85, 1.15], fov: 38, roll: keys(lt, [[0, 0.06], [2.6, 0.02]]) })],
     [22.0, (_t, lt) => ({ pos: around(h, a.rotY + 0.25, keys(lt, [[0, 1.6], [2.0, 1.4]]), 0.0), look: [h[0], h[1] - 0.12, h[2]], fov: 30, roll: 0 })],
     [24.05, (_t, lt) => ({ pos: vkeys(lt, [[0, [-2.7, 1.6, 0.9]], [1.0, [-2.9, 1.65, 1.0]]]), look: [-4.6, 1.9, 1.15], fov: 34, roll: -0.04 })],
-    [run, (_t, lt) => ({ pos: vkeys(lt, [[0, [2.6, 2.05, 3.65]], [2.2, [2.7, 2.0, 3.55]]]), look: vkeys(lt, [[0, [a.pos[0], 1.6, a.pos[2]]], [1.0, [DOOR_C[0] - 0.4, 1.6, DOOR_C[2]]]]), fov: 46, roll: 0 })],
+    [run, (_t, lt) => ({ pos: vkeys(lt, [[0, [2.6, 2.05, 3.4]], [2.2, [2.85, 2.0, 3.2]]]), look: vkeys(lt, [[0, [a.pos[0], 1.6, a.pos[2]]], [1.0, [DOOR_C[0] - 0.4, 1.6, DOOR_C[2]]]]), fov: 46, roll: 0 })],
     // from the hallway: he bursts through
     [27.45, (_t, lt) => ({ pos: vkeys(lt, [[0, [CORRIDOR_MID_X + 0.55, 1.9, 4.6]], [1.6, [CORRIDOR_MID_X + 0.4, 1.85, 4.4]]]), look: [a.pos[0], 1.5, a.pos[2]], fov: 40, roll: 0 })],
   ]);

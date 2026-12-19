@@ -49,7 +49,7 @@ export const scene6 = (t: number, w: World) => {
 
   const h = headPos(w);
   w.cam = shots(t, [
-    [53, (_t, lt) => ({ pos: around(h, a.rotY + 0.3, keys(lt, [[0, 2.6], [3.3, 2.25]], (x) => x), -0.02), look: [h[0], h[1] - 0.1, h[2]], fov: 30, roll: 0 })],
+    [53, (_t, lt) => ({ pos: around(h, a.rotY + 0.3, keys(lt, [[0, 1.95], [3.3, 1.7]], (x) => x), -0.02), look: [h[0], h[1] - 0.1, h[2]], fov: 30, roll: 0 })],
     [lost, (_t, lt) => ({ pos: phonePov(w.phone.pos, w.phone.rot, keys(lt, [[0, 0.34], [0.9, 0.3]])), look: w.phone.pos, fov: 30, roll: 0.05 })],
     // behind him: the long hall, the window, and it
     [57.3, (_t, lt) => ({ pos: vkeys(lt, [[0, [6.25, 2.3, 7.3]], [2.3, [6.05, 2.2, 7.85]]], (x) => 1 - Math.pow(1 - x, 2)), look: vkeys(lt, [[0, [CORRIDOR_MID_X, 1.6, 12.5]], [2.3, [CORRIDOR_MID_X, 1.9, 12.6]]]), fov: keys(lt, [[0, 36], [2.3, 30]]), roll: 0 })],

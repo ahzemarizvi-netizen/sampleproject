@@ -1,0 +1,189 @@
+{
+ "voice": {
+  "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx",
+  "speaker": 846,
+  "length_scale": 1.0,
+  "noise_scale": 0.6,
+  "noise_w": 0.75
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Welcome Home",
+   "start": 0,
+   "end": 5,
+   "lines": [
+    {
+     "text": "Welcome home.",
+     "at": 0.35,
+     "style": "own_voice",
+     "emph": [
+      "WELCOME",
+      "HOME"
+     ]
+    },
+    {
+     "text": "I spun around… but he was gone.",
+     "tts": "I spun around... but he was gone.",
+     "gap": 0.35,
+     "emph": [
+      "GONE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Door Camera",
+   "start": 5,
+   "end": 12,
+   "lines": [
+    {
+     "text": "I checked the front door camera.",
+     "at": 5.3,
+     "emph": [
+      "CAMERA"
+     ]
+    },
+    {
+     "text": "Nothing. Nobody was outside.",
+     "tts": "Nothing... Nobody was outside.",
+     "gap": 1.2,
+     "emph": [
+      "NOBODY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Silence",
+   "start": 12,
+   "end": 20,
+   "lines": [
+    {
+     "text": "I went back to my computer.",
+     "at": 12.4
+    },
+    {
+     "text": "The whole house was completely silent…",
+     "tts": "The whole house was completely silent...",
+     "gap": 0.6,
+     "emph": [
+      "SILENT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Message",
+   "start": 20,
+   "end": 28,
+   "lines": [
+    {
+     "text": "Then a new message appeared in the chat.",
+     "at": 20.3,
+     "emph": [
+      "MESSAGE"
+     ]
+    },
+    {
+     "text": "‘Why are you still inside?’",
+     "tts": "Why are you still inside?",
+     "gap": 0.9,
+     "style": "message",
+     "emph": [
+      "STILL",
+      "INSIDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The Sender",
+   "start": 28,
+   "end": 36,
+   "lines": [
+    {
+     "text": "I checked who sent it.",
+     "at": 28.4
+    },
+    {
+     "text": "The username… was exactly the same as mine.",
+     "tts": "The username... was exactly the same as mine.",
+     "gap": 0.8,
+     "emph": [
+      "SAME",
+      "MINE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Moving By Itself",
+   "start": 36,
+   "end": 44,
+   "lines": [
+    {
+     "text": "Then my character started moving… by itself.",
+     "tts": "Then my character started moving... by itself.",
+     "at": 36.3,
+     "emph": [
+      "BY",
+      "ITSELF"
+     ]
+    },
+    {
+     "text": "I wasn’t touching anything.",
+     "gap": 0.6,
+     "emph": [
+      "ANYTHING"
+     ],
+     "tts": "I wasn't touching anything."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "The Other You",
+   "start": 44,
+   "end": 52,
+   "lines": [
+    {
+     "text": "Right at the front door, it stopped.",
+     "at": 44.3
+    },
+    {
+     "text": "‘Don’t let the other you enter.’",
+     "tts": "Don't let the other you enter.",
+     "gap": 1.0,
+     "style": "message",
+     "emph": [
+      "OTHER",
+      "YOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Three Knocks",
+   "start": 52,
+   "end": 60,
+   "lines": [
+    {
+     "text": "Then came three slow knocks… from my bedroom door.",
+     "tts": "Then came three slow knocks... from my bedroom door.",
+     "at": 52.2,
+     "emph": [
+      "BEDROOM",
+      "DOOR"
+     ]
+    }
+   ]
+  }
+ ]
+}

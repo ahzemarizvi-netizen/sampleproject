@@ -1,0 +1,764 @@
+{
+ "fps": 30,
+ "duration": 60.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Welcome Home",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": 2,
+   "title": "The Door Camera",
+   "start": 5,
+   "end": 12
+  },
+  {
+   "id": 3,
+   "title": "Silence",
+   "start": 12,
+   "end": 20
+  },
+  {
+   "id": 4,
+   "title": "The Message",
+   "start": 20,
+   "end": 28
+  },
+  {
+   "id": 5,
+   "title": "The Sender",
+   "start": 28,
+   "end": 36
+  },
+  {
+   "id": 6,
+   "title": "Moving By Itself",
+   "start": 36,
+   "end": 44
+  },
+  {
+   "id": 7,
+   "title": "The Other You",
+   "start": 44,
+   "end": 52
+  },
+  {
+   "id": 8,
+   "title": "Three Knocks",
+   "start": 52,
+   "end": 60
+  }
+ ],
+ "lines": [
+  {
+   "id": "1_0",
+   "scene": 1,
+   "start": 0.35,
+   "end": 1.139,
+   "text": "Welcome home.",
+   "style": "own_voice",
+   "words": [
+    {
+     "w": "Welcome",
+     "s": 0.35,
+     "e": 0.829,
+     "hot": true
+    },
+    {
+     "w": "home.",
+     "s": 0.829,
+     "e": 1.139,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "1_1",
+   "scene": 1,
+   "start": 1.489,
+   "end": 3.785,
+   "text": "I spun around… but he was gone.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 1.489,
+     "e": 1.683,
+     "hot": false
+    },
+    {
+     "w": "spun",
+     "s": 1.683,
+     "e": 1.989,
+     "hot": false
+    },
+    {
+     "w": "around…",
+     "s": 1.989,
+     "e": 2.405,
+     "hot": false
+    },
+    {
+     "w": "but",
+     "s": 2.405,
+     "e": 3.035,
+     "hot": false
+    },
+    {
+     "w": "he",
+     "s": 3.035,
+     "e": 3.23,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 3.23,
+     "e": 3.48,
+     "hot": false
+    },
+    {
+     "w": "gone.",
+     "s": 3.48,
+     "e": 3.785,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "2_0",
+   "scene": 2,
+   "start": 5.3,
+   "end": 6.856,
+   "text": "I checked the front door camera.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 5.3,
+     "e": 5.451,
+     "hot": false
+    },
+    {
+     "w": "checked",
+     "s": 5.451,
+     "e": 5.819,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 5.819,
+     "e": 6.013,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 6.013,
+     "e": 6.294,
+     "hot": false
+    },
+    {
+     "w": "door",
+     "s": 6.294,
+     "e": 6.532,
+     "hot": false
+    },
+    {
+     "w": "camera.",
+     "s": 6.532,
+     "e": 6.856,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "2_1",
+   "scene": 2,
+   "start": 8.056,
+   "end": 10.189,
+   "text": "Nothing. Nobody was outside.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Nothing.",
+     "s": 8.056,
+     "e": 8.95,
+     "hot": false
+    },
+    {
+     "w": "Nobody",
+     "s": 8.95,
+     "e": 9.403,
+     "hot": true
+    },
+    {
+     "w": "was",
+     "s": 9.403,
+     "e": 9.675,
+     "hot": false
+    },
+    {
+     "w": "outside.",
+     "s": 9.675,
+     "e": 10.189,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_0",
+   "scene": 3,
+   "start": 12.4,
+   "end": 13.77,
+   "text": "I went back to my computer.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 12.4,
+     "e": 12.555,
+     "hot": false
+    },
+    {
+     "w": "went",
+     "s": 12.555,
+     "e": 12.798,
+     "hot": false
+    },
+    {
+     "w": "back",
+     "s": 12.798,
+     "e": 13.041,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 13.041,
+     "e": 13.195,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 13.195,
+     "e": 13.35,
+     "hot": false
+    },
+    {
+     "w": "computer.",
+     "s": 13.35,
+     "e": 13.77,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_1",
+   "scene": 3,
+   "start": 14.37,
+   "end": 16.251,
+   "text": "The whole house was completely silent…",
+   "style": "narration",
+   "words": [
+    {
+     "w": "The",
+     "s": 14.37,
+     "e": 14.576,
+     "hot": false
+    },
+    {
+     "w": "whole",
+     "s": 14.576,
+     "e": 14.875,
+     "hot": false
+    },
+    {
+     "w": "house",
+     "s": 14.875,
+     "e": 15.173,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 15.173,
+     "e": 15.379,
+     "hot": false
+    },
+    {
+     "w": "completely",
+     "s": 15.379,
+     "e": 15.907,
+     "hot": false
+    },
+    {
+     "w": "silent…",
+     "s": 15.907,
+     "e": 16.251,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "4_0",
+   "scene": 4,
+   "start": 20.3,
+   "end": 22.378,
+   "text": "Then a new message appeared in the chat.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 20.3,
+     "e": 20.554,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 20.554,
+     "e": 20.716,
+     "hot": false
+    },
+    {
+     "w": "new",
+     "s": 20.716,
+     "e": 20.923,
+     "hot": false
+    },
+    {
+     "w": "message",
+     "s": 20.923,
+     "e": 21.316,
+     "hot": true
+    },
+    {
+     "w": "appeared",
+     "s": 21.316,
+     "e": 21.755,
+     "hot": false
+    },
+    {
+     "w": "in",
+     "s": 21.755,
+     "e": 21.916,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 21.916,
+     "e": 22.124,
+     "hot": false
+    },
+    {
+     "w": "chat.",
+     "s": 22.124,
+     "e": 22.378,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_1",
+   "scene": 4,
+   "start": 23.278,
+   "end": 24.567,
+   "text": "‘Why are you still inside?’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Why",
+     "s": 23.278,
+     "e": 23.489,
+     "hot": false
+    },
+    {
+     "w": "are",
+     "s": 23.489,
+     "e": 23.7,
+     "hot": false
+    },
+    {
+     "w": "you",
+     "s": 23.7,
+     "e": 23.911,
+     "hot": false
+    },
+    {
+     "w": "still",
+     "s": 23.911,
+     "e": 24.215,
+     "hot": true
+    },
+    {
+     "w": "inside?’",
+     "s": 24.215,
+     "e": 24.567,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_0",
+   "scene": 5,
+   "start": 28.4,
+   "end": 29.526,
+   "text": "I checked who sent it.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 28.4,
+     "e": 28.555,
+     "hot": false
+    },
+    {
+     "w": "checked",
+     "s": 28.555,
+     "e": 28.93,
+     "hot": false
+    },
+    {
+     "w": "who",
+     "s": 28.93,
+     "e": 29.129,
+     "hot": false
+    },
+    {
+     "w": "sent",
+     "s": 29.129,
+     "e": 29.371,
+     "hot": false
+    },
+    {
+     "w": "it.",
+     "s": 29.371,
+     "e": 29.526,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_1",
+   "scene": 5,
+   "start": 30.326,
+   "end": 33.211,
+   "text": "The username… was exactly the same as mine.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "The",
+     "s": 30.326,
+     "e": 30.571,
+     "hot": false
+    },
+    {
+     "w": "username…",
+     "s": 30.571,
+     "e": 31.088,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 31.088,
+     "e": 31.713,
+     "hot": false
+    },
+    {
+     "w": "exactly",
+     "s": 31.713,
+     "e": 32.176,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 32.176,
+     "e": 32.421,
+     "hot": false
+    },
+    {
+     "w": "same",
+     "s": 32.421,
+     "e": 32.721,
+     "hot": true
+    },
+    {
+     "w": "as",
+     "s": 32.721,
+     "e": 32.911,
+     "hot": false
+    },
+    {
+     "w": "mine.",
+     "s": 32.911,
+     "e": 33.211,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "6_0",
+   "scene": 6,
+   "start": 36.3,
+   "end": 39.106,
+   "text": "Then my character started moving… by itself.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 36.3,
+     "e": 36.587,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 36.587,
+     "e": 36.77,
+     "hot": false
+    },
+    {
+     "w": "character",
+     "s": 36.77,
+     "e": 37.317,
+     "hot": false
+    },
+    {
+     "w": "started",
+     "s": 37.317,
+     "e": 37.761,
+     "hot": false
+    },
+    {
+     "w": "moving…",
+     "s": 37.761,
+     "e": 38.532,
+     "hot": false
+    },
+    {
+     "w": "by",
+     "s": 38.532,
+     "e": 38.715,
+     "hot": true
+    },
+    {
+     "w": "itself.",
+     "s": 38.715,
+     "e": 39.106,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "6_1",
+   "scene": 6,
+   "start": 39.706,
+   "end": 41.064,
+   "text": "I wasn’t touching anything.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 39.706,
+     "e": 39.87,
+     "hot": false
+    },
+    {
+     "w": "wasn’t",
+     "s": 39.87,
+     "e": 40.174,
+     "hot": false
+    },
+    {
+     "w": "touching",
+     "s": 40.174,
+     "e": 40.619,
+     "hot": false
+    },
+    {
+     "w": "anything.",
+     "s": 40.619,
+     "e": 41.064,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "7_0",
+   "scene": 7,
+   "start": 44.3,
+   "end": 45.844,
+   "text": "Right at the front door, it stopped.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Right",
+     "s": 44.3,
+     "e": 44.561,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 44.561,
+     "e": 44.701,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 44.701,
+     "e": 44.882,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 44.882,
+     "e": 45.142,
+     "hot": false
+    },
+    {
+     "w": "door,",
+     "s": 45.142,
+     "e": 45.363,
+     "hot": false
+    },
+    {
+     "w": "it",
+     "s": 45.363,
+     "e": 45.503,
+     "hot": false
+    },
+    {
+     "w": "stopped.",
+     "s": 45.503,
+     "e": 45.844,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "7_1",
+   "scene": 7,
+   "start": 46.844,
+   "end": 48.144,
+   "text": "‘Don’t let the other you enter.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Don’t",
+     "s": 46.844,
+     "e": 47.067,
+     "hot": false
+    },
+    {
+     "w": "let",
+     "s": 47.067,
+     "e": 47.25,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 47.25,
+     "e": 47.433,
+     "hot": false
+    },
+    {
+     "w": "other",
+     "s": 47.433,
+     "e": 47.697,
+     "hot": true
+    },
+    {
+     "w": "you",
+     "s": 47.697,
+     "e": 47.88,
+     "hot": true
+    },
+    {
+     "w": "enter.’",
+     "s": 47.88,
+     "e": 48.144,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "8_0",
+   "scene": 8,
+   "start": 52.2,
+   "end": 55.146,
+   "text": "Then came three slow knocks… from my bedroom door.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 52.2,
+     "e": 52.464,
+     "hot": false
+    },
+    {
+     "w": "came",
+     "s": 52.464,
+     "e": 52.728,
+     "hot": false
+    },
+    {
+     "w": "three",
+     "s": 52.728,
+     "e": 53.039,
+     "hot": false
+    },
+    {
+     "w": "slow",
+     "s": 53.039,
+     "e": 53.303,
+     "hot": false
+    },
+    {
+     "w": "knocks…",
+     "s": 53.303,
+     "e": 53.663,
+     "hot": false
+    },
+    {
+     "w": "from",
+     "s": 53.663,
+     "e": 54.307,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 54.307,
+     "e": 54.475,
+     "hot": false
+    },
+    {
+     "w": "bedroom",
+     "s": 54.475,
+     "e": 54.882,
+     "hot": true
+    },
+    {
+     "w": "door.",
+     "s": 54.882,
+     "e": 55.146,
+     "hot": true
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "welcome": 0.35,
+  "spin": 1.339,
+  "s2_panel": 6.05,
+  "s2_feed": 7.006,
+  "s2_feedEnd": 11.05,
+  "s3_walk": 12.15,
+  "s3_flicker": 17.151,
+  "s4_msg": 22.928,
+  "s5_sender": 31.276,
+  "s6_move": 36.2,
+  "s6_arrive": 44.15,
+  "s7_msg": 46.544,
+  "s8_knock1": 55.496,
+  "s8_knock2": 56.446,
+  "s8_knock3": 57.396,
+  "black": 59.35
+ }
+}
