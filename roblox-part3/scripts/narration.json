@@ -1,0 +1,44 @@
+{
+ "voice": {
+  "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx",
+  "speaker": 846,
+  "length_scale": 1.0,
+  "noise_scale": 0.6,
+  "noise_w": 0.75
+ },
+ "scenes": [
+  { "id": 1, "title": "The Open Door", "start": 0, "end": 5, "lines": [
+   { "text": "The bedroom door was open…", "tts": "The bedroom door was open...", "at": 0.35, "emph": ["OPEN"] },
+   { "text": "and something was watching me.", "gap": 0.25, "emph": ["WATCHING"] }
+  ]},
+  { "id": 2, "title": "The Other Me", "start": 5, "end": 12, "lines": [
+   { "text": "It stepped into the light.", "at": 5.3, "emph": ["LIGHT"] },
+   { "text": "It was me.", "gap": 0.45, "emph": ["ME"] },
+   { "text": "‘You’re not supposed to be inside.’", "tts": "You're not supposed to be inside.", "gap": 0.5, "style": "own_voice", "emph": ["INSIDE"] }
+  ]},
+  { "id": 3, "title": "Lights Out", "start": 12, "end": 20, "lines": [
+   { "text": "It walked towards me.", "at": 12.4, "emph": ["TOWARDS"] },
+   { "text": "And with every step… the lights went out.", "tts": "And with every step... the lights went out.", "gap": 0.6, "emph": ["LIGHTS", "OUT"] }
+  ]},
+  { "id": 4, "title": "The Rule", "start": 20, "end": 28, "lines": [
+   { "text": "My back hit the front door.", "at": 20.3, "emph": ["FRONT", "DOOR"] },
+   { "text": "‘Never open the front door after midnight.’", "tts": "Never open the front door after midnight.", "gap": 0.9, "style": "message", "emph": ["NEVER", "MIDNIGHT"] }
+  ]},
+  { "id": 5, "title": "Breaking The Rule", "start": 28, "end": 36, "lines": [
+   { "text": "It was right in front of me…", "tts": "It was right in front of me...", "at": 28.3, "emph": ["RIGHT"] },
+   { "text": "so I broke the rule.", "gap": 0.7, "emph": ["BROKE", "RULE"] }
+  ]},
+  { "id": 6, "title": "Outside", "start": 36, "end": 44, "lines": [
+   { "text": "I stepped outside… and the door slammed shut.", "tts": "I stepped outside... and the door slammed shut.", "at": 36.3, "emph": ["SLAMMED", "SHUT"] },
+   { "text": "Through the window… he waved at me.", "tts": "Through the window... he waved at me.", "gap": 0.7, "emph": ["WAVED"] }
+  ]},
+  { "id": 7, "title": "Left The Game", "start": 44, "end": 52, "lines": [
+   { "text": "Then the chat said… I had left the game.", "tts": "Then the chat said... I had left the game.", "at": 44.4, "emph": ["LEFT", "GAME"] },
+   { "text": "And my name… was gone.", "tts": "And my name... was gone.", "gap": 0.9, "emph": ["NAME", "GONE"] }
+  ]},
+  { "id": 8, "title": "Let Me In", "start": 52, "end": 60, "lines": [
+   { "text": "‘Hey, let me in.’", "tts": "Hey, let me in.", "at": 54.75, "style": "whisper", "reuse": "../roblox-shorts-studio/public/audio/vo/3_3b.wav", "emph": ["LET", "ME", "IN"] },
+   { "text": "The whisper at the door… was me.", "tts": "The whisper at the door... was me.", "gap": 0.6, "emph": ["ME"] }
+  ]}
+ ]
+}

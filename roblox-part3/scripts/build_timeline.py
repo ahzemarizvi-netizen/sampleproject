@@ -1,0 +1,111 @@
+"""Lay narration lines onto the 60 s timeline and derive every shared cue.
+
+Inputs : scripts/narration.json, scripts/vo_durations.json
+Outputs: src/data/timeline.json (read by the Remotion composition and build_audio.py)
+         subtitles/one-rule-part3.srt, subtitles/one-rule-part3.words.srt, docs/voiceover-timed.md
+"""
+import json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+cfg = json.load(open(os.path.join(ROOT, "scripts/narration.json")))
+durs = json.load(open(os.path.join(ROOT, "scripts/vo_durations.json")))
+DURATION = 60.0
+EMPH_GLOBAL = {"ME"}  # always yellow when spoken as a capitalised word
+
+def clean(w):
+    return re.sub(r"[^\w’']", "", w).upper()
+
+def word_times(text, start, spans, emph):
+    words = text.replace("…", "… ").split()
+    weights = [max(2, len(re.sub(r"\W", "", w))) + 1.5 for w in words]
+    speech = sum(b - a for a, b in spans)
+    total = sum(weights)
+    out, acc = [], 0.0
+    def at(x):  # speech-time -> clip time, skipping pauses
+        for a, b in spans:
+            if x <= b - a + 1e-6:
+                return a + x
+            x -= b - a
+        return spans[-1][1]
+    for w, wt in zip(words, weights):
+        s = at(acc / total * speech); acc += wt
+        e = at(acc / total * speech)
+        c = clean(w)
+        hot = c in emph or (c in EMPH_GLOBAL and w.strip("‘’.,…!?:").isupper())
+        out.append({"w": w, "s": round(start + s, 3), "e": round(start + e, 3), "hot": hot})
+    return out
+
+lines, t = [], 0.0
+for sc in cfg["scenes"]:
+    for i, l in enumerate(sc["lines"]):
+        seq = [(f"{sc['id']}_{i}", l)]
+        if "split" in l:
+            seq.append((f"{sc['id']}_{i}b", l["split"]))
+        for k, (key, item) in enumerate(seq):
+            if k == 0 and "at" in item:
+                t = item["at"]
+            else:
+                t += item.get("gap", 0.4)
+            d = durs[key]
+            text = item["text"] if k or "split" not in l else item["text"].split("‘")[0].strip()
+            emph = {e.upper() for e in item.get("emph", [])}
+            entry = {"id": key, "scene": sc["id"], "start": round(t, 3), "end": round(t + d["dur"], 3),
+                     "text": text, "style": item.get("style", "narration"),
+                     "words": word_times(text, t, d["spans"], emph)}
+            lines.append(entry)
+            t += d["dur"]
+        if t > sc["end"] - 0.15:
+            raise SystemExit(f"scene {sc['id']} overflows: ends {t:.2f} > {sc['end']}")
+
+L = {l["id"]: l for l in lines}
+def part(id_, k):  # start time of the k-th spoken part of a line (parts are split by "...")
+    return L[id_]["start"] + durs[id_]["spans"][k][0]
+l31 = L["3_1"]
+cues = {
+    "s2_step": 5.25,                                  # the other one steps out of the dark doorway
+    "s2_speak": L["2_2"]["start"],
+    "s3_walk": 12.3,
+    "s3_off1": part("3_1", 1) + 0.05,                 # "...the lights" — the lights die, one by one
+    "s3_off2": part("3_1", 1) + 0.75,
+    "s3_off3": l31["end"] + 0.9,
+    "s4_hit": L["4_0"]["start"] + 0.45,               # his back hits the door
+    "s4_rule": L["4_1"]["start"] - 0.35,              # the rule card
+    "s5_reach": L["5_1"]["start"] - 0.1,
+    "s5_open": L["5_1"]["end"] + 0.45,                # he opens the front door
+    "s6_turn": part("6_0", 1) - 0.25,
+    "s6_slam": part("6_0", 1) + 0.55,                 # "...and the door — SLAM"
+    "s6_wave": part("6_1", 1) + 0.2,
+    "s7_left": part("7_0", 0) + durs["7_0"]["spans"][0][1] + 0.05,   # "Then the chat said…" → [SERVER] Alex left
+    "s7_name": part("7_1", 1) + 0.1,                  # "…was gone": his name tag scrambles
+    "s8_knock1": 52.45,
+    "s8_knock2": 53.3,
+    "s8_knock3": 54.15,
+    "s8_whisper": L["8_0"]["start"],
+    "black": 59.35,
+}
+scenes = [{k: s[k] for k in ("id", "title", "start", "end")} for s in cfg["scenes"]]
+os.makedirs(os.path.join(ROOT, "src/data"), exist_ok=True)
+json.dump({"fps": 30, "duration": DURATION, "scenes": scenes, "lines": lines, "cues": {k: round(v, 3) for k, v in cues.items()}},
+          open(os.path.join(ROOT, "src/data/timeline.json"), "w"), indent=1, ensure_ascii=False)
+
+def ts(x):
+    ms = int(round(x * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+os.makedirs(os.path.join(ROOT, "subtitles"), exist_ok=True)
+with open(os.path.join(ROOT, "subtitles/one-rule-part3.srt"), "w") as f:
+    for n, l in enumerate(lines, 1):
+        f.write(f"{n}\n{ts(l['start'])} --> {ts(l['end'] + 0.25)}\n{l['text']}\n\n")
+with open(os.path.join(ROOT, "subtitles/one-rule-part3.words.srt"), "w") as f:
+    for n, w in enumerate([w for l in lines for w in l["words"]], 1):
+        f.write(f"{n}\n{ts(w['s'])} --> {ts(w['e'])}\n{w['w']}\n\n")
+with open(os.path.join(ROOT, "docs/voiceover-timed.md"), "w") as f:
+    f.write("# Timed voiceover script\n\nGenerated by `scripts/build_timeline.py`. Times are seconds in the final 60 s cut.\n\n")
+    for sc in scenes:
+        f.write(f"## Scene {sc['id']} — {sc['title']} ({sc['start']}–{sc['end']} s)\n\n| Start | End | Style | Line |\n|---|---|---|---|\n")
+        for l in lines:
+            if l["scene"] == sc["id"]:
+                f.write(f"| {l['start']:.2f} | {l['end']:.2f} | {l['style']} | {l['text']} |\n")
+        f.write("\n")
+print("lines:", len(lines), "last line ends", lines[-1]["end"])
+for k, v in cues.items(): print(f"  {k:15s} {v:6.2f}")

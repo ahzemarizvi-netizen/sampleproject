@@ -1,0 +1,38 @@
+{
+  "name": "roblox-one-rule-part3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinematic Roblox-inspired 3D YouTube Short \u2014 \"I joined a Roblox server with just one rule\u2026 Part 3\"",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "voice:fetch": "bash scripts/fetch_voice.sh",
+    "voice": "python3 scripts/generate_voice.py",
+    "timeline": "python3 scripts/build_timeline.py",
+    "audio": "python3 scripts/build_audio.py",
+    "build:audio": "npm run voice && npm run timeline && npm run audio",
+    "stills": "node scripts/stills.mjs",
+    "preview": "node scripts/render.mjs --preview",
+    "render": "node scripts/render.mjs",
+    "thumbnail": "node scripts/thumbnail.mjs",
+    "finalize": "bash scripts/finalize.sh",
+    "verify": "bash scripts/verify.sh renders/one-rule-part3-final-1080x1920.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "@remotion/three": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3"
+  }
+}
