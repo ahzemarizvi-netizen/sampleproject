@@ -1,0 +1,36 @@
+{
+ "voices": {
+  "narr": { "speaker": 846, "length_scale": 0.95 },
+  "mystery": { "speaker": 342, "length_scale": 1.2 }
+ },
+ "voice": { "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx", "noise_scale": 0.6, "noise_w": 0.75 },
+ "scenes": [
+  { "id": 1, "title": "Previously", "start": 0, "end": 7, "lines": [
+   { "id": "n1", "text": "Last time, a voice told Alex…", "tts": "Last time... a voice told Alex...", "at": 0.3, "emph2": ["VOICE"] },
+   { "id": "x0", "voice": "mystery", "style": "future", "text": "“Don’t turn around.”", "tts": "Don't turn around.", "gap": 0.25, "emph2": ["DON’T", "TURN", "AROUND.”"] },
+   { "id": "n2", "text": "So he turned around.", "gap": 0.35, "emph": ["TURNED", "AROUND."] }
+  ]},
+  { "id": 2, "title": "Nobody There", "start": 7, "end": 17, "lines": [
+   { "id": "n3", "text": "Nobody. Just the dark.", "tts": "Nobody... Just the dark.", "at": 7.2, "emph2": ["DARK."] },
+   { "id": "x1", "voice": "mystery", "style": "future", "text": "“The window. Get away from the window.”", "tts": "The window... Get away from the window.", "at": 10.4, "emph": ["WINDOW.”"], "emph2": ["AWAY"] },
+   { "id": "n4", "text": "Ten seconds later…", "tts": "Ten seconds later...", "gap": 0.9, "emph2": ["LATER…"] }
+  ]},
+  { "id": 3, "title": "The Static", "start": 17, "end": 29, "lines": [
+   { "id": "n5", "text": "Something was outside. Something made of static.", "tts": "Something was outside... Something made of static.", "at": 20.4, "emph": ["STATIC."], "emph2": ["OUTSIDE."] },
+   { "id": "x2", "voice": "mystery", "style": "near", "text": "“Run. Now.”", "tts": "Run! Now!", "gap": 0.9, "emph2": ["RUN.", "NOW.”"] }
+  ]},
+  { "id": 4, "title": "The Hallway", "start": 29, "end": 41, "lines": [
+   { "id": "n6", "text": "He ran. The voice stayed ten seconds ahead.", "tts": "He ran... The voice stayed ten seconds ahead.", "at": 29.4, "emph": ["TEN", "SECONDS"], "emph2": ["RAN."] },
+   { "id": "x3", "voice": "mystery", "style": "near", "text": "“Left. Hide. Don’t breathe.”", "tts": "Left... Hide... Don't breathe.", "gap": 0.8, "emph2": ["HIDE.", "BREATHE.”"] }
+  ]},
+  { "id": 5, "title": "Footsteps", "start": 41, "end": 53, "lines": [
+   { "id": "n7", "text": "Footsteps… from ten seconds in the future.", "tts": "Footsteps... from ten seconds in the future.", "at": 41.3, "emph": ["TEN", "SECONDS"], "emph2": ["FOOTSTEPS…"] },
+   { "id": "n8", "text": "Ten seconds to stay perfectly still.", "at": 45.4, "emph": ["STILL."] },
+   { "id": "n9", "text": "It walked right past him.", "at": 50.4, "emph2": ["PAST"] }
+  ]},
+  { "id": 6, "title": "No Signal", "start": 53, "end": 60, "lines": [
+   { "id": "x4", "voice": "mystery", "style": "near", "text": "“Alex… it’s not after you. It’s after m—”", "tts": "Alex... it's not after you. It's after", "at": 53.3, "emph2": ["NOT"] },
+   { "id": "n10", "text": "And Alex couldn’t hear the future anymore.", "tts": "And Alex couldn't hear the future anymore.", "gap": 0.5, "emph": ["FUTURE"], "emph2": ["ANYMORE."] }
+  ]}
+ ]
+}
