@@ -1,0 +1,821 @@
+{
+ "fps": 30,
+ "duration": 60.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Hook",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": 2,
+   "title": "Mom",
+   "start": 7,
+   "end": 17
+  },
+  {
+   "id": 3,
+   "title": "The Phone",
+   "start": 17,
+   "end": 29
+  },
+  {
+   "id": 4,
+   "title": "The Montage",
+   "start": 29,
+   "end": 41
+  },
+  {
+   "id": 5,
+   "title": "Don't Turn Around",
+   "start": 41,
+   "end": 53
+  },
+  {
+   "id": 6,
+   "title": "Ten Seconds",
+   "start": 53,
+   "end": 60
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "scene": 1,
+   "voice": "narr",
+   "style": "narration",
+   "start": 0.25,
+   "end": 3.16,
+   "text": "This is Alex. And Alex can hear the future.",
+   "words": [
+    {
+     "w": "This",
+     "s": 0.25,
+     "e": 0.549,
+     "hot": 0
+    },
+    {
+     "w": "is",
+     "s": 0.549,
+     "e": 0.74,
+     "hot": 0
+    },
+    {
+     "w": "Alex.",
+     "s": 0.74,
+     "e": 1.039,
+     "hot": 2
+    },
+    {
+     "w": "And",
+     "s": 1.039,
+     "e": 1.284,
+     "hot": 0
+    },
+    {
+     "w": "Alex",
+     "s": 1.284,
+     "e": 1.963,
+     "hot": 0
+    },
+    {
+     "w": "can",
+     "s": 1.963,
+     "e": 2.208,
+     "hot": 0
+    },
+    {
+     "w": "hear",
+     "s": 2.208,
+     "e": 2.507,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 2.507,
+     "e": 2.752,
+     "hot": 0
+    },
+    {
+     "w": "future.",
+     "s": 2.752,
+     "e": 3.16,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "scene": 1,
+   "voice": "mom",
+   "style": "future",
+   "start": 3.35,
+   "end": 4.7,
+   "text": "“Alex! Dinner’s ready!”",
+   "words": [
+    {
+     "w": "“Alex!",
+     "s": 3.35,
+     "e": 3.712,
+     "hot": 0
+    },
+    {
+     "w": "Dinner’s",
+     "s": 3.712,
+     "e": 4.272,
+     "hot": 0
+    },
+    {
+     "w": "ready!”",
+     "s": 4.272,
+     "e": 4.7,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "scene": 1,
+   "voice": "narr",
+   "style": "narration",
+   "start": 4.95,
+   "end": 6.651,
+   "text": "Exactly ten seconds of it.",
+   "words": [
+    {
+     "w": "Exactly",
+     "s": 4.95,
+     "e": 5.457,
+     "hot": 0
+    },
+    {
+     "w": "ten",
+     "s": 5.457,
+     "e": 5.726,
+     "hot": 1
+    },
+    {
+     "w": "seconds",
+     "s": 5.726,
+     "e": 6.233,
+     "hot": 1
+    },
+    {
+     "w": "of",
+     "s": 6.233,
+     "e": 6.442,
+     "hot": 0
+    },
+    {
+     "w": "it.",
+     "s": 6.442,
+     "e": 6.651,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 7.3,
+   "end": 9.925,
+   "text": "His mom’s voice… but the hallway was empty.",
+   "words": [
+    {
+     "w": "His",
+     "s": 7.3,
+     "e": 7.524,
+     "hot": 0
+    },
+    {
+     "w": "mom’s",
+     "s": 7.524,
+     "e": 7.799,
+     "hot": 0
+    },
+    {
+     "w": "voice…",
+     "s": 7.799,
+     "e": 8.123,
+     "hot": 0
+    },
+    {
+     "w": "but",
+     "s": 8.123,
+     "e": 8.348,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 8.348,
+     "e": 8.952,
+     "hot": 0
+    },
+    {
+     "w": "hallway",
+     "s": 8.952,
+     "e": 9.376,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 9.376,
+     "e": 9.601,
+     "hot": 0
+    },
+    {
+     "w": "empty.",
+     "s": 9.601,
+     "e": 9.925,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 10.525,
+   "end": 11.628,
+   "text": "Ten seconds later…",
+   "words": [
+    {
+     "w": "Ten",
+     "s": 10.525,
+     "e": 10.78,
+     "hot": 0
+    },
+    {
+     "w": "seconds",
+     "s": 10.78,
+     "e": 11.26,
+     "hot": 0
+    },
+    {
+     "w": "later…",
+     "s": 11.26,
+     "e": 11.628,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "scene": 2,
+   "voice": "mom",
+   "style": "room",
+   "start": 13.35,
+   "end": 14.612,
+   "text": "“Alex! Dinner’s ready!”",
+   "words": [
+    {
+     "w": "“Alex!",
+     "s": 13.35,
+     "e": 13.689,
+     "hot": 0
+    },
+    {
+     "w": "Dinner’s",
+     "s": 13.689,
+     "e": 14.212,
+     "hot": 0
+    },
+    {
+     "w": "ready!”",
+     "s": 14.212,
+     "e": 14.612,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 14.962,
+   "end": 15.786,
+   "text": "Word for word.",
+   "words": [
+    {
+     "w": "Word",
+     "s": 14.962,
+     "e": 15.254,
+     "hot": 1
+    },
+    {
+     "w": "for",
+     "s": 15.254,
+     "e": 15.494,
+     "hot": 1
+    },
+    {
+     "w": "word.",
+     "s": 15.494,
+     "e": 15.786,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 17.3,
+   "end": 18.74,
+   "text": "Then his phone started ringing.",
+   "words": [
+    {
+     "w": "Then",
+     "s": 17.3,
+     "e": 17.536,
+     "hot": 0
+    },
+    {
+     "w": "his",
+     "s": 17.536,
+     "e": 17.73,
+     "hot": 0
+    },
+    {
+     "w": "phone",
+     "s": 17.73,
+     "e": 18.009,
+     "hot": 0
+    },
+    {
+     "w": "started",
+     "s": 18.009,
+     "e": 18.375,
+     "hot": 0
+    },
+    {
+     "w": "ringing.",
+     "s": 18.375,
+     "e": 18.74,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 19.84,
+   "end": 22.112,
+   "text": "But the screen was completely dark.",
+   "words": [
+    {
+     "w": "But",
+     "s": 19.84,
+     "e": 20.064,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 20.064,
+     "e": 20.288,
+     "hot": 0
+    },
+    {
+     "w": "screen",
+     "s": 20.288,
+     "e": 21.042,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 21.042,
+     "e": 21.266,
+     "hot": 0
+    },
+    {
+     "w": "completely",
+     "s": 21.266,
+     "e": 21.838,
+     "hot": 0
+    },
+    {
+     "w": "dark.",
+     "s": 21.838,
+     "e": 22.112,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 22.612,
+   "end": 24.962,
+   "text": "No call. No message. Nothing.",
+   "words": [
+    {
+     "w": "No",
+     "s": 22.612,
+     "e": 22.846,
+     "hot": 0
+    },
+    {
+     "w": "call.",
+     "s": 22.846,
+     "e": 23.213,
+     "hot": 0
+    },
+    {
+     "w": "No",
+     "s": 23.213,
+     "e": 23.447,
+     "hot": 0
+    },
+    {
+     "w": "message.",
+     "s": 23.447,
+     "e": 24.014,
+     "hot": 0
+    },
+    {
+     "w": "Nothing.",
+     "s": 24.014,
+     "e": 24.962,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 26.7,
+   "end": 27.315,
+   "text": "Until…",
+   "words": [
+    {
+     "w": "Until…",
+     "s": 26.7,
+     "e": 27.315,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 29.45,
+   "end": 30.298,
+   "text": "Falling mugs.",
+   "words": [
+    {
+     "w": "Falling",
+     "s": 29.45,
+     "e": 29.965,
+     "hot": 0
+    },
+    {
+     "w": "mugs.",
+     "s": 29.965,
+     "e": 30.298,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 32.0,
+   "end": 32.72,
+   "text": "Pop quizzes.",
+   "words": [
+    {
+     "w": "Pop",
+     "s": 32.0,
+     "e": 32.249,
+     "hot": 0
+    },
+    {
+     "w": "quizzes.",
+     "s": 32.249,
+     "e": 32.72,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 34.55,
+   "end": 35.636,
+   "text": "Every notification.",
+   "words": [
+    {
+     "w": "Every",
+     "s": 34.55,
+     "e": 34.903,
+     "hot": 0
+    },
+    {
+     "w": "notification.",
+     "s": 34.903,
+     "e": 35.636,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 37.0,
+   "end": 39.74,
+   "text": "He was never wrong. And honestly? It was awesome.",
+   "words": [
+    {
+     "w": "He",
+     "s": 37.0,
+     "e": 37.186,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 37.186,
+     "e": 37.426,
+     "hot": 0
+    },
+    {
+     "w": "never",
+     "s": 37.426,
+     "e": 37.771,
+     "hot": 1
+    },
+    {
+     "w": "wrong.",
+     "s": 37.771,
+     "e": 38.117,
+     "hot": 1
+    },
+    {
+     "w": "And",
+     "s": 38.117,
+     "e": 38.357,
+     "hot": 0
+    },
+    {
+     "w": "honestly?",
+     "s": 38.357,
+     "e": 38.862,
+     "hot": 0
+    },
+    {
+     "w": "It",
+     "s": 38.862,
+     "e": 39.048,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 39.048,
+     "e": 39.288,
+     "hot": 0
+    },
+    {
+     "w": "awesome.",
+     "s": 39.288,
+     "e": 39.74,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 41.3,
+   "end": 42.101,
+   "text": "Until tonight.",
+   "words": [
+    {
+     "w": "Until",
+     "s": 41.3,
+     "e": 41.647,
+     "hot": 0
+    },
+    {
+     "w": "tonight.",
+     "s": 41.647,
+     "e": 42.101,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "scene": 5,
+   "voice": "mystery",
+   "style": "future",
+   "start": 44.4,
+   "end": 46.634,
+   "text": "“Alex… don’t turn around.”",
+   "words": [
+    {
+     "w": "“Alex…",
+     "s": 44.4,
+     "e": 44.825,
+     "hot": 0
+    },
+    {
+     "w": "don’t",
+     "s": 44.825,
+     "e": 45.63,
+     "hot": 2
+    },
+    {
+     "w": "turn",
+     "s": 45.63,
+     "e": 46.055,
+     "hot": 2
+    },
+    {
+     "w": "around.”",
+     "s": 46.055,
+     "e": 46.634,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 47.934,
+   "end": 50.957,
+   "text": "That voice came from ten seconds in the future.",
+   "words": [
+    {
+     "w": "That",
+     "s": 47.934,
+     "e": 48.216,
+     "hot": 0
+    },
+    {
+     "w": "voice",
+     "s": 48.216,
+     "e": 48.55,
+     "hot": 0
+    },
+    {
+     "w": "came",
+     "s": 48.55,
+     "e": 49.212,
+     "hot": 0
+    },
+    {
+     "w": "from",
+     "s": 49.212,
+     "e": 49.494,
+     "hot": 0
+    },
+    {
+     "w": "ten",
+     "s": 49.494,
+     "e": 49.725,
+     "hot": 1
+    },
+    {
+     "w": "seconds",
+     "s": 49.725,
+     "e": 50.162,
+     "hot": 1
+    },
+    {
+     "w": "in",
+     "s": 50.162,
+     "e": 50.341,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 50.341,
+     "e": 50.572,
+     "hot": 0
+    },
+    {
+     "w": "future.",
+     "s": 50.572,
+     "e": 50.957,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "scene": 6,
+   "voice": "narr",
+   "style": "narration",
+   "start": 53.15,
+   "end": 54.23,
+   "text": "Then his phone lit up.",
+   "words": [
+    {
+     "w": "Then",
+     "s": 53.15,
+     "e": 53.392,
+     "hot": 0
+    },
+    {
+     "w": "his",
+     "s": 53.392,
+     "e": 53.591,
+     "hot": 0
+    },
+    {
+     "w": "phone",
+     "s": 53.591,
+     "e": 53.877,
+     "hot": 0
+    },
+    {
+     "w": "lit",
+     "s": 53.877,
+     "e": 54.076,
+     "hot": 0
+    },
+    {
+     "w": "up.",
+     "s": 54.076,
+     "e": 54.23,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "scene": 6,
+   "voice": "mystery",
+   "style": "near",
+   "start": 54.4,
+   "end": 56.591,
+   "text": "“Alex… don’t turn around.”",
+   "words": [
+    {
+     "w": "“Alex…",
+     "s": 54.4,
+     "e": 54.815,
+     "hot": 0
+    },
+    {
+     "w": "don’t",
+     "s": 54.815,
+     "e": 55.61,
+     "hot": 2
+    },
+    {
+     "w": "turn",
+     "s": 55.61,
+     "e": 56.025,
+     "hot": 2
+    },
+    {
+     "w": "around.”",
+     "s": 56.025,
+     "e": 56.591,
+     "hot": 0
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "momFuture": 3.35,
+  "momDoor": 11.65,
+  "momReal": 13.35,
+  "ringFuture": 18.4,
+  "ringReal": 28.4,
+  "mug": 29.25,
+  "quiz": 31.8,
+  "notif": 34.35,
+  "awesome": 36.85,
+  "blackout": 42.15,
+  "voiceFuture": 44.4,
+  "phoneOn": 53.85,
+  "voiceReal": 54.4,
+  "reveal": 57.35,
+  "black": 59.55
+ }
+}
