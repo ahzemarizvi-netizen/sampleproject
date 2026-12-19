@@ -7,12 +7,12 @@ import { loadFonts } from "./Fonts";
 
 loadFonts();
 
-/** Thumbnail: a real frame of Part 2 (the username reveal on the monitor, Alex beside it) + hook text. */
+/** Thumbnail: a real frame of Part 2 (Alex's face as he reads the message) + hook text. */
 export const Thumbnail: React.FC<{ width: number; height: number }> = ({ width, height }) => {
-  const t = 34.5;
+  const t = 26.5;
   const w = direct(t);
   w.alex.visible = true;
-  w.cam = { pos: [-2.55, 2.05, -0.75], look: [-3.55, 1.7, -2.3], fov: width > height ? 26 : 30, roll: 0 };
+  // the video's own reading close-up (scene 4)
   const portrait = height > width;
   return (
     <AbsoluteFill style={{ background: "#000", fontFamily: "Inter, sans-serif" }}>

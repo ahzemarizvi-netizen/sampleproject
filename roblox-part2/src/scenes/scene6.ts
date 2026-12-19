@@ -39,7 +39,7 @@ export const scene6 = (t: number, w: World) => {
     // medium at the desk: his body jerks away from the screen
     [36, (_t, lt) => ({ pos: vkeys(lt, [[0, [-2.2, 2.0, -0.4]], [2.5, [-2.1, 1.95, 0.0]]]), look: [a.pos[0], 1.5, a.pos[2]], fov: 40, roll: 0 })],
     // low frontal tracking: he walks at us, staring down at his own legs
-    [38.4, (_t, lt) => ({ pos: [a.pos[0] + 0.9 + lt * 0.05, 1.25, a.pos[2] + 2.7], look: [a.pos[0], 1.55, a.pos[2]], fov: 40, roll: 0.03 })],
+    [38.4, (_t, lt) => ({ pos: [a.pos[0] + 0.9 + lt * 0.05, 1.25, Math.min(a.pos[2] + 2.7, 3.65)], look: [a.pos[0], 1.55, a.pos[2]], fov: 40, roll: 0.03 })],
     // behind him: the front door getting closer
     [41.6, (_t, lt) => ({ pos: vkeys(lt, [[0, [-3.4, 2.35, -0.7]], [2.6, [-2.5, 2.3, 0.2]]]), look: [0.1, 1.4, 3.9], fov: 38, roll: 0 })],
   ]);
