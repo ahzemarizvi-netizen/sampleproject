@@ -7,14 +7,14 @@ import { loadFonts } from "./Fonts";
 
 loadFonts();
 
-/** Thumbnail: the Static pressed against the cracked window, Alex in the foreground. */
+/** Thumbnail: the Static pressed against the cracked window. */
 export const Thumbnail: React.FC<{ width: number; height: number }> = ({ width, height }) => {
   const t = 23.2;
   const w = direct(t);
   const wide = width > height;
-  if (wide) {
-    w.cam = { pos: [-1.6, 1.7, 1.6], look: [-4.6, 1.9, 1.15], fov: 30, roll: 0 };
-  }
+  w.cam = wide
+    ? { pos: [-1.6, 1.7, 1.6], look: [-4.6, 1.9, 1.15], fov: 30, roll: 0 }
+    : { pos: [-1.1, 1.75, 1.65], look: [-4.6, 1.85, 1.15], fov: 44, roll: 0 };
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <ThreeCanvas width={width} height={height} shadows={{ type: THREE.PCFSoftShadowMap, enabled: true }} camera={{ fov: 38, position: [0, 2, 4] }}
