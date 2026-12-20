@@ -127,6 +127,21 @@ Built-in emotes: `/e wave`, `/e point`, `/e cheer`, `/e laugh`, `/e dance`.
 
 ## 5. Sound effects (every funny moment)
 
+> **Chosen version (no music):** keep only the reaction hits:
+> - boom on "girlfriend"
+> - pop + small applause on "Congratulations / hired"
+> - boom + crash zoom after "Experience."
+> - rimshot on the chicken
+> - whoosh into "WHAT?!"
+> - record scratch + low boom on "YOU'RE FIRED!"
+> - whoosh into "WHY?!"
+> - crunch on "stock!"
+> - sad trombone after "lunch break"
+> - pops on YES / NO
+> - final whoosh into the loop
+>
+> Skip the rest of the table below (door chimes, beeps, footsteps, dial tones). That is `renders/job-mistake-1080x1920-nomusic.mp4`.
+
 | Time | SFX |
 |---|---|
 | 0.0 | Whoosh in |
@@ -164,6 +179,8 @@ In CapCut, use its Sounds library ("boom", "record scratch", "rimshot", "sad tro
 - Keep the bottom 20 % and the right edge clear. YouTube's buttons sit there.
 
 ## 7. Background music by mood
+
+> **Chosen version: no background music.** The voice and the reaction SFX carry the video. The table below is only for a music version.
 
 | Part | Mood | Ready-made version | If you pick a track yourself |
 |---|---|---|---|

@@ -107,3 +107,35 @@ def tick_run(d=1.2, g=0.2):
         x = tt(0.03); at = int(k * 0.09 * SR); o[at:at + len(x)] += np.sin(2 * np.pi * (3000 if k % 2 else 2400) * x) * np.exp(-x * 200); k += 1
     return o * g
 
+
+# ---- shop / comedy hits (used by build_audio.py and mix_nomusic.py)
+def chime(g=0.3):  # shop door: ding-dong
+    return np.concatenate([ding(1319, 0.35, g)[: int(0.3 * SR)], ding(1047, 0.9, g)])
+def beep(g=0.25):  # barcode scanner
+    x = tt(0.11); return np.sin(2 * np.pi * 2350 * x) * env(len(x), 0.003, 0.02) * g
+def rimshot(g=0.45):
+    o = np.zeros(int(1.3 * SR))
+    for at, f in [(0.0, 180), (0.16, 150)]:
+        x = tt(0.12); s = np.sin(2 * np.pi * f * x) * np.exp(-x * 30) + bpf(rng.normal(0, 1, len(x)), 1500, 6000) * np.exp(-x * 35) * 0.6
+        o[int(at * SR):int(at * SR) + len(x)] += s
+    x = tt(0.8); cym = bpf(rng.normal(0, 1, len(x)), 5000, 14000) * np.exp(-x * 5) * 0.5
+    o[int(0.36 * SR):int(0.36 * SR) + len(x)] += cym
+    return o * g
+def sad_trombone(g=0.3):
+    o = np.zeros(int(2.0 * SR))
+    for k, (m, d) in enumerate([(58, 0.35), (57, 0.35), (56, 0.35), (55, 0.9)]):
+        x = tt(d); vib = 1 + (0.012 * np.sin(2 * np.pi * 6 * x) if k == 3 else 0)
+        s = lp(signal.sawtooth(2 * np.pi * np.cumsum(NOTE(m) * vib) / SR), 1400) * env(len(x), 0.03, 0.15)
+        at = int(sum(dd for _, dd in [(58, 0.35), (57, 0.35), (56, 0.35)][:k]) * SR); o[at:at + len(x)] += s
+    return o * g
+def steps(n=6, rate=0.16, g=0.35):
+    o = np.zeros(int((n * rate + 0.2) * SR))
+    for s in range(n): th = thud(g); o[int(s * rate * SR):int(s * rate * SR) + len(th)] += th
+    return o
+def dial(g=0.2):
+    o = np.zeros(int(0.8 * SR))
+    for k in range(6):
+        x = tt(0.07); f1, f2 = [(697, 1209), (770, 1336), (852, 1477), (697, 1336), (941, 1336), (770, 1209)][k]
+        o[int(k * 0.11 * SR):int(k * 0.11 * SR) + len(x)] += (np.sin(2 * np.pi * f1 * x) + np.sin(2 * np.pi * f2 * x)) * env(len(x), 0.003, 0.01) * 0.5
+    return o * g
+
