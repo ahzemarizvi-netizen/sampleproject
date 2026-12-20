@@ -1,0 +1,949 @@
+{
+ "duration": 35.26,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "me",
+   "text": "In this town... getting a job is harder than getting a girlfriend.",
+   "start": 0.047,
+   "end": 2.8
+  },
+  {
+   "id": "n2",
+   "who": "me",
+   "text": "So I applied for a job at the local supermarket.",
+   "start": 3.272,
+   "end": 5.882
+  },
+  {
+   "id": "n3",
+   "who": "me",
+   "text": "The manager said,",
+   "start": 5.957,
+   "end": 6.703
+  },
+  {
+   "id": "m1",
+   "who": "manager",
+   "text": "Congratulations! You're hired!",
+   "start": 6.779,
+   "end": 8.44
+  },
+  {
+   "id": "me1",
+   "who": "me",
+   "text": "What's the salary?",
+   "start": 8.534,
+   "end": 9.373
+  },
+  {
+   "id": "m2",
+   "who": "manager",
+   "text": "Experience.",
+   "start": 9.543,
+   "end": 10.394
+  },
+  {
+   "id": "me2",
+   "who": "me",
+   "text": "Bro, I can't pay my bills with experience!",
+   "start": 11.102,
+   "end": 12.951
+  },
+  {
+   "id": "n4",
+   "who": "me",
+   "text": "So I started working...",
+   "start": 13.14,
+   "end": 14.19
+  },
+  {
+   "id": "n5",
+   "who": "me",
+   "text": "and my first customer walked in.",
+   "start": 14.303,
+   "end": 15.673
+  },
+  {
+   "id": "c1",
+   "who": "customer",
+   "text": "Excuse me, where are the eggs?",
+   "start": 15.768,
+   "end": 17.362
+  },
+  {
+   "id": "me3",
+   "who": "me",
+   "text": "In the chicken.",
+   "start": 17.475,
+   "end": 18.134
+  },
+  {
+   "id": "c2",
+   "who": "customer",
+   "text": "What?!",
+   "start": 18.7,
+   "end": 18.989
+  },
+  {
+   "id": "me4",
+   "who": "me",
+   "text": "I'm new here, bro!",
+   "start": 19.064,
+   "end": 19.982
+  },
+  {
+   "id": "n6",
+   "who": "me",
+   "text": "Suddenly, the manager came running!",
+   "start": 20.171,
+   "end": 21.541
+  },
+  {
+   "id": "m3",
+   "who": "manager",
+   "text": "You're fired!",
+   "start": 21.636,
+   "end": 22.226
+  },
+  {
+   "id": "me5",
+   "who": "me",
+   "text": "Why?!",
+   "start": 22.981,
+   "end": 23.314
+  },
+  {
+   "id": "m4",
+   "who": "manager",
+   "text": "You ate the stock!",
+   "start": 23.389,
+   "end": 24.479
+  },
+  {
+   "id": "me6",
+   "who": "me",
+   "text": "Bro, that was my lunch break!",
+   "start": 24.573,
+   "end": 25.876
+  },
+  {
+   "id": "n7",
+   "who": "me",
+   "text": "So guys, be honest...",
+   "start": 27.244,
+   "end": 28.552
+  },
+  {
+   "id": "n8",
+   "who": "me",
+   "text": "Would you work in this town for experience instead of money?",
+   "start": 28.628,
+   "end": 30.804
+  },
+  {
+   "id": "n9",
+   "who": "me",
+   "text": "Comment yes or no...",
+   "start": 30.899,
+   "end": 32.084
+  },
+  {
+   "id": "n10",
+   "who": "me",
+   "text": "and if you say yes, I'm sending you my manager's number!",
+   "start": 32.159,
+   "end": 34.264
+  }
+ ],
+ "words": [
+  {
+   "w": "in",
+   "start": 0.047,
+   "end": 0.231,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "this",
+   "start": 0.231,
+   "end": 0.519,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "town",
+   "start": 0.519,
+   "end": 0.807,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "getting",
+   "start": 0.958,
+   "end": 1.246,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "a",
+   "start": 1.246,
+   "end": 1.33,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "job",
+   "start": 1.33,
+   "end": 1.482,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "is",
+   "start": 1.482,
+   "end": 1.6,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "harder",
+   "start": 1.6,
+   "end": 1.854,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "than",
+   "start": 1.854,
+   "end": 2.04,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "getting",
+   "start": 2.04,
+   "end": 2.327,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "a",
+   "start": 2.327,
+   "end": 2.412,
+   "line": "h1",
+   "emph": false
+  },
+  {
+   "w": "girlfriend",
+   "start": 2.412,
+   "end": 2.8,
+   "line": "h1",
+   "emph": true
+  },
+  {
+   "w": "so",
+   "start": 3.272,
+   "end": 3.444,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "i",
+   "start": 3.444,
+   "end": 3.567,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "applied",
+   "start": 3.567,
+   "end": 3.986,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "for",
+   "start": 3.986,
+   "end": 4.208,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "a",
+   "start": 4.208,
+   "end": 4.331,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "job",
+   "start": 4.331,
+   "end": 4.552,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "at",
+   "start": 4.552,
+   "end": 4.725,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 4.725,
+   "end": 4.946,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "local",
+   "start": 4.946,
+   "end": 5.266,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "supermarket",
+   "start": 5.266,
+   "end": 5.882,
+   "line": "n2",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 5.957,
+   "end": 6.139,
+   "line": "n3",
+   "emph": false
+  },
+  {
+   "w": "manager",
+   "start": 6.139,
+   "end": 6.481,
+   "line": "n3",
+   "emph": false
+  },
+  {
+   "w": "said",
+   "start": 6.481,
+   "end": 6.703,
+   "line": "n3",
+   "emph": false
+  },
+  {
+   "w": "congratulations!",
+   "start": 6.779,
+   "end": 7.677,
+   "line": "m1",
+   "emph": false
+  },
+  {
+   "w": "you're",
+   "start": 7.677,
+   "end": 8.086,
+   "line": "m1",
+   "emph": false
+  },
+  {
+   "w": "hired!",
+   "start": 8.086,
+   "end": 8.44,
+   "line": "m1",
+   "emph": true
+  },
+  {
+   "w": "what's",
+   "start": 8.534,
+   "end": 8.857,
+   "line": "me1",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 8.857,
+   "end": 9.05,
+   "line": "me1",
+   "emph": false
+  },
+  {
+   "w": "salary?",
+   "start": 9.05,
+   "end": 9.373,
+   "line": "me1",
+   "emph": true
+  },
+  {
+   "w": "experience",
+   "start": 9.543,
+   "end": 10.394,
+   "line": "m2",
+   "emph": true
+  },
+  {
+   "w": "bro",
+   "start": 11.102,
+   "end": 11.287,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "i",
+   "start": 11.287,
+   "end": 11.39,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "can't",
+   "start": 11.39,
+   "end": 11.657,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "pay",
+   "start": 11.657,
+   "end": 11.842,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "my",
+   "start": 11.842,
+   "end": 11.985,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "bills",
+   "start": 11.985,
+   "end": 12.252,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "with",
+   "start": 12.252,
+   "end": 12.478,
+   "line": "me2",
+   "emph": false
+  },
+  {
+   "w": "experience!",
+   "start": 12.478,
+   "end": 12.951,
+   "line": "me2",
+   "emph": true
+  },
+  {
+   "w": "so",
+   "start": 13.14,
+   "end": 13.299,
+   "line": "n4",
+   "emph": false
+  },
+  {
+   "w": "i",
+   "start": 13.299,
+   "end": 13.414,
+   "line": "n4",
+   "emph": false
+  },
+  {
+   "w": "started",
+   "start": 13.414,
+   "end": 13.802,
+   "line": "n4",
+   "emph": false
+  },
+  {
+   "w": "working",
+   "start": 13.802,
+   "end": 14.19,
+   "line": "n4",
+   "emph": false
+  },
+  {
+   "w": "and",
+   "start": 14.303,
+   "end": 14.479,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "my",
+   "start": 14.479,
+   "end": 14.616,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "first",
+   "start": 14.616,
+   "end": 14.871,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "customer",
+   "start": 14.871,
+   "end": 15.243,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "walked",
+   "start": 15.243,
+   "end": 15.536,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "in",
+   "start": 15.536,
+   "end": 15.673,
+   "line": "n5",
+   "emph": false
+  },
+  {
+   "w": "excuse",
+   "start": 15.768,
+   "end": 16.141,
+   "line": "c1",
+   "emph": false
+  },
+  {
+   "w": "me",
+   "start": 16.141,
+   "end": 16.316,
+   "line": "c1",
+   "emph": false
+  },
+  {
+   "w": "where",
+   "start": 16.316,
+   "end": 16.64,
+   "line": "c1",
+   "emph": false
+  },
+  {
+   "w": "are",
+   "start": 16.64,
+   "end": 16.864,
+   "line": "c1",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 16.864,
+   "end": 17.088,
+   "line": "c1",
+   "emph": false
+  },
+  {
+   "w": "eggs?",
+   "start": 17.088,
+   "end": 17.362,
+   "line": "c1",
+   "emph": true
+  },
+  {
+   "w": "in",
+   "start": 17.475,
+   "end": 17.615,
+   "line": "me3",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 17.615,
+   "end": 17.795,
+   "line": "me3",
+   "emph": false
+  },
+  {
+   "w": "chicken",
+   "start": 17.795,
+   "end": 18.134,
+   "line": "me3",
+   "emph": true
+  },
+  {
+   "w": "what?!",
+   "start": 18.7,
+   "end": 18.989,
+   "line": "c2",
+   "emph": true
+  },
+  {
+   "w": "i'm",
+   "start": 19.064,
+   "end": 19.282,
+   "line": "me4",
+   "emph": false
+  },
+  {
+   "w": "new",
+   "start": 19.282,
+   "end": 19.499,
+   "line": "me4",
+   "emph": false
+  },
+  {
+   "w": "here",
+   "start": 19.499,
+   "end": 19.765,
+   "line": "me4",
+   "emph": false
+  },
+  {
+   "w": "bro!",
+   "start": 19.765,
+   "end": 19.982,
+   "line": "me4",
+   "emph": true
+  },
+  {
+   "w": "suddenly",
+   "start": 20.171,
+   "end": 20.527,
+   "line": "n6",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 20.527,
+   "end": 20.696,
+   "line": "n6",
+   "emph": false
+  },
+  {
+   "w": "manager",
+   "start": 20.696,
+   "end": 21.015,
+   "line": "n6",
+   "emph": false
+  },
+  {
+   "w": "came",
+   "start": 21.015,
+   "end": 21.222,
+   "line": "n6",
+   "emph": false
+  },
+  {
+   "w": "running!",
+   "start": 21.222,
+   "end": 21.541,
+   "line": "n6",
+   "emph": true
+  },
+  {
+   "w": "you're",
+   "start": 21.636,
+   "end": 21.952,
+   "line": "m3",
+   "emph": false
+  },
+  {
+   "w": "fired!",
+   "start": 21.952,
+   "end": 22.226,
+   "line": "m3",
+   "emph": true
+  },
+  {
+   "w": "why?!",
+   "start": 22.981,
+   "end": 23.314,
+   "line": "me5",
+   "emph": true
+  },
+  {
+   "w": "you",
+   "start": 23.389,
+   "end": 23.634,
+   "line": "m4",
+   "emph": false
+  },
+  {
+   "w": "ate",
+   "start": 23.634,
+   "end": 23.88,
+   "line": "m4",
+   "emph": false
+  },
+  {
+   "w": "the",
+   "start": 23.88,
+   "end": 24.125,
+   "line": "m4",
+   "emph": false
+  },
+  {
+   "w": "stock!",
+   "start": 24.125,
+   "end": 24.479,
+   "line": "m4",
+   "emph": true
+  },
+  {
+   "w": "bro",
+   "start": 24.573,
+   "end": 24.762,
+   "line": "me6",
+   "emph": false
+  },
+  {
+   "w": "that",
+   "start": 24.762,
+   "end": 24.993,
+   "line": "me6",
+   "emph": false
+  },
+  {
+   "w": "was",
+   "start": 24.993,
+   "end": 25.182,
+   "line": "me6",
+   "emph": false
+  },
+  {
+   "w": "my",
+   "start": 25.182,
+   "end": 25.33,
+   "line": "me6",
+   "emph": false
+  },
+  {
+   "w": "lunch",
+   "start": 25.33,
+   "end": 25.603,
+   "line": "me6",
+   "emph": true
+  },
+  {
+   "w": "break!",
+   "start": 25.603,
+   "end": 25.876,
+   "line": "me6",
+   "emph": false
+  },
+  {
+   "w": "so",
+   "start": 27.244,
+   "end": 27.473,
+   "line": "n7",
+   "emph": false
+  },
+  {
+   "w": "guys",
+   "start": 27.473,
+   "end": 27.833,
+   "line": "n7",
+   "emph": false
+  },
+  {
+   "w": "be",
+   "start": 27.833,
+   "end": 28.061,
+   "line": "n7",
+   "emph": false
+  },
+  {
+   "w": "honest",
+   "start": 28.061,
+   "end": 28.552,
+   "line": "n7",
+   "emph": false
+  },
+  {
+   "w": "would",
+   "start": 28.628,
+   "end": 28.844,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "you",
+   "start": 28.844,
+   "end": 28.993,
+   "line": "n8",
+   "emph": true
+  },
+  {
+   "w": "work",
+   "start": 28.993,
+   "end": 29.176,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "in",
+   "start": 29.176,
+   "end": 29.292,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "this",
+   "start": 29.292,
+   "end": 29.475,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "town",
+   "start": 29.475,
+   "end": 29.658,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "for",
+   "start": 29.658,
+   "end": 29.807,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "experience",
+   "start": 29.807,
+   "end": 30.19,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "instead",
+   "start": 30.19,
+   "end": 30.472,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "of",
+   "start": 30.472,
+   "end": 30.588,
+   "line": "n8",
+   "emph": false
+  },
+  {
+   "w": "money?",
+   "start": 30.588,
+   "end": 30.804,
+   "line": "n8",
+   "emph": true
+  },
+  {
+   "w": "comment",
+   "start": 30.899,
+   "end": 31.402,
+   "line": "n9",
+   "emph": false
+  },
+  {
+   "w": "yes",
+   "start": 31.402,
+   "end": 31.669,
+   "line": "n9",
+   "emph": true
+  },
+  {
+   "w": "or",
+   "start": 31.669,
+   "end": 31.876,
+   "line": "n9",
+   "emph": false
+  },
+  {
+   "w": "no",
+   "start": 31.876,
+   "end": 32.084,
+   "line": "n9",
+   "emph": true
+  },
+  {
+   "w": "and",
+   "start": 32.159,
+   "end": 32.316,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "if",
+   "start": 32.316,
+   "end": 32.438,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "you",
+   "start": 32.438,
+   "end": 32.594,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "say",
+   "start": 32.594,
+   "end": 32.751,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "yes",
+   "start": 32.751,
+   "end": 32.907,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "i'm",
+   "start": 32.907,
+   "end": 33.064,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "sending",
+   "start": 33.064,
+   "end": 33.36,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "you",
+   "start": 33.36,
+   "end": 33.516,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "my",
+   "start": 33.516,
+   "end": 33.638,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "manager's",
+   "start": 33.638,
+   "end": 34.003,
+   "line": "n10",
+   "emph": false
+  },
+  {
+   "w": "number!",
+   "start": 34.003,
+   "end": 34.264,
+   "line": "n10",
+   "emph": true
+  }
+ ],
+ "freeze": [
+  21.756,
+  22.931
+ ]
+}

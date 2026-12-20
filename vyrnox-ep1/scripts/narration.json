@@ -1,0 +1,42 @@
+{
+ "voices": {
+  "narr": { "speaker": 846, "length_scale": 0.95 },
+  "mom": { "speaker": 9, "length_scale": 1.0 },
+  "mystery": { "speaker": 342, "length_scale": 1.25 }
+ },
+ "voice": { "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx", "noise_scale": 0.6, "noise_w": 0.75 },
+ "scenes": [
+  { "id": 1, "title": "The Hook", "start": 0, "end": 7, "lines": [
+   { "id": "n1", "text": "This is Alex. And Alex can hear the future.", "tts": "This is Alex... And Alex can hear the future.", "at": 0.25, "emph": ["FUTURE."], "emph2": ["ALEX."] },
+   { "id": "m1", "voice": "mom", "style": "future", "text": "“Alex! Dinner’s ready!”", "tts": "Alex! Dinner's ready!", "at": 3.35 },
+   { "id": "n2", "text": "Exactly ten seconds of it.", "gap": 0.25, "emph": ["TEN", "SECONDS"] }
+  ]},
+  { "id": 2, "title": "Mom", "start": 7, "end": 17, "lines": [
+   { "id": "n3", "text": "His mom’s voice… but the hallway was empty.", "tts": "His mom's voice... but the hallway was empty.", "at": 7.3, "emph": ["EMPTY."] },
+   { "id": "n4", "text": "Ten seconds later…", "tts": "Ten seconds later...", "gap": 0.6, "emph2": ["LATER…"] },
+   { "id": "m2", "voice": "mom", "style": "room", "text": "“Alex! Dinner’s ready!”", "tts": "Alex! Dinner's ready!", "at": 13.35 },
+   { "id": "n5", "text": "Word for word.", "gap": 0.35, "emph": ["WORD", "FOR"] }
+  ]},
+  { "id": 3, "title": "The Phone", "start": 17, "end": 29, "lines": [
+   { "id": "n6", "text": "Then his phone started ringing.", "at": 17.3, "emph2": ["RINGING."] },
+   { "id": "n7", "text": "But the screen was completely dark.", "tts": "But the screen... was completely dark.", "gap": 1.1, "emph": ["DARK."] },
+   { "id": "n8", "text": "No call. No message. Nothing.", "tts": "No call. No message... Nothing.", "gap": 0.5 },
+   { "id": "n9", "text": "Until…", "tts": "Until...", "at": 26.7, "emph2": ["UNTIL…"] }
+  ]},
+  { "id": 4, "title": "The Montage", "start": 29, "end": 41, "lines": [
+   { "id": "n10", "text": "Falling mugs.", "at": 29.45, "emph": ["MUGS."] },
+   { "id": "n11", "text": "Pop quizzes.", "at": 32.0, "emph": ["QUIZZES."] },
+   { "id": "n12", "text": "Every notification.", "at": 34.55, "emph": ["NOTIFICATION."] },
+   { "id": "n13", "text": "He was never wrong. And honestly? It was awesome.", "tts": "He was never wrong! And honestly? It was awesome.", "at": 37.0, "emph": ["NEVER", "WRONG."], "emph2": ["AWESOME."] }
+  ]},
+  { "id": 5, "title": "Don't Turn Around", "start": 41, "end": 53, "lines": [
+   { "id": "n14", "text": "Until tonight.", "at": 41.3, "emph2": ["TONIGHT."] },
+   { "id": "x1", "voice": "mystery", "style": "future", "text": "“Alex… don’t turn around.”", "tts": "Alex... don't turn around.", "at": 44.4, "emph2": ["DON’T", "TURN", "AROUND.”"] },
+   { "id": "n15", "text": "That voice came from ten seconds in the future.", "tts": "That voice... came from ten seconds in the future.", "gap": 1.3, "emph": ["TEN", "SECONDS"], "emph2": ["FUTURE."] }
+  ]},
+  { "id": 6, "title": "Ten Seconds", "start": 53, "end": 60, "lines": [
+   { "id": "n16", "text": "Then his phone lit up.", "at": 53.15 },
+   { "id": "x2", "voice": "mystery", "style": "near", "text": "“Alex… don’t turn around.”", "tts": "Alex... don't turn around.", "at": 54.4, "emph2": ["DON’T", "TURN", "AROUND.”"] }
+  ]}
+ ]
+}

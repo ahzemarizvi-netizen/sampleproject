@@ -1,0 +1,708 @@
+{
+ "fps": 30,
+ "duration": 60.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Previously",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": 2,
+   "title": "Nobody There",
+   "start": 7,
+   "end": 17
+  },
+  {
+   "id": 3,
+   "title": "The Static",
+   "start": 17,
+   "end": 29
+  },
+  {
+   "id": 4,
+   "title": "The Hallway",
+   "start": 29,
+   "end": 41
+  },
+  {
+   "id": 5,
+   "title": "Footsteps",
+   "start": 41,
+   "end": 53
+  },
+  {
+   "id": 6,
+   "title": "No Signal",
+   "start": 53,
+   "end": 60
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "scene": 1,
+   "voice": "narr",
+   "style": "narration",
+   "start": 0.3,
+   "end": 3.118,
+   "text": "Last time, a voice told Alex…",
+   "words": [
+    {
+     "w": "Last",
+     "s": 0.3,
+     "e": 0.719,
+     "hot": 0
+    },
+    {
+     "w": "time,",
+     "s": 0.719,
+     "e": 1.518,
+     "hot": 0
+    },
+    {
+     "w": "a",
+     "s": 1.518,
+     "e": 1.785,
+     "hot": 0
+    },
+    {
+     "w": "voice",
+     "s": 1.785,
+     "e": 2.28,
+     "hot": 2
+    },
+    {
+     "w": "told",
+     "s": 2.28,
+     "e": 2.699,
+     "hot": 0
+    },
+    {
+     "w": "Alex…",
+     "s": 2.699,
+     "e": 3.118,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x0",
+   "scene": 1,
+   "voice": "mystery",
+   "style": "future",
+   "start": 3.368,
+   "end": 4.464,
+   "text": "“Don’t turn around.”",
+   "words": [
+    {
+     "w": "“Don’t",
+     "s": 3.368,
+     "e": 3.694,
+     "hot": 2
+    },
+    {
+     "w": "turn",
+     "s": 3.694,
+     "e": 4.02,
+     "hot": 2
+    },
+    {
+     "w": "around.”",
+     "s": 4.02,
+     "e": 4.464,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "scene": 1,
+   "voice": "narr",
+   "style": "narration",
+   "start": 4.814,
+   "end": 5.917,
+   "text": "So he turned around.",
+   "words": [
+    {
+     "w": "So",
+     "s": 4.814,
+     "e": 4.989,
+     "hot": 0
+    },
+    {
+     "w": "he",
+     "s": 4.989,
+     "e": 5.165,
+     "hot": 0
+    },
+    {
+     "w": "turned",
+     "s": 5.165,
+     "e": 5.541,
+     "hot": 1
+    },
+    {
+     "w": "around.",
+     "s": 5.541,
+     "e": 5.917,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 7.2,
+   "end": 8.845,
+   "text": "Nobody. Just the dark.",
+   "words": [
+    {
+     "w": "Nobody.",
+     "s": 7.2,
+     "e": 7.612,
+     "hot": 0
+    },
+    {
+     "w": "Just",
+     "s": 7.612,
+     "e": 8.295,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 8.295,
+     "e": 8.543,
+     "hot": 0
+    },
+    {
+     "w": "dark.",
+     "s": 8.543,
+     "e": 8.845,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "scene": 2,
+   "voice": "mystery",
+   "style": "future",
+   "start": 10.4,
+   "end": 12.42,
+   "text": "“The window. Get away from the window.”",
+   "words": [
+    {
+     "w": "“The",
+     "s": 10.4,
+     "e": 10.587,
+     "hot": 0
+    },
+    {
+     "w": "window.",
+     "s": 10.587,
+     "e": 11.278,
+     "hot": 0
+    },
+    {
+     "w": "Get",
+     "s": 11.278,
+     "e": 11.465,
+     "hot": 0
+    },
+    {
+     "w": "away",
+     "s": 11.465,
+     "e": 11.693,
+     "hot": 2
+    },
+    {
+     "w": "from",
+     "s": 11.693,
+     "e": 11.922,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 11.922,
+     "e": 12.109,
+     "hot": 0
+    },
+    {
+     "w": "window.”",
+     "s": 12.109,
+     "e": 12.42,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 13.32,
+   "end": 14.632,
+   "text": "Ten seconds later…",
+   "words": [
+    {
+     "w": "Ten",
+     "s": 13.32,
+     "e": 13.623,
+     "hot": 0
+    },
+    {
+     "w": "seconds",
+     "s": 13.623,
+     "e": 14.195,
+     "hot": 0
+    },
+    {
+     "w": "later…",
+     "s": 14.195,
+     "e": 14.632,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 20.4,
+   "end": 23.172,
+   "text": "Something was outside. Something made of static.",
+   "words": [
+    {
+     "w": "Something",
+     "s": 20.4,
+     "e": 20.897,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 20.897,
+     "e": 21.11,
+     "hot": 0
+    },
+    {
+     "w": "outside.",
+     "s": 21.11,
+     "e": 21.513,
+     "hot": 2
+    },
+    {
+     "w": "Something",
+     "s": 21.513,
+     "e": 22.39,
+     "hot": 0
+    },
+    {
+     "w": "made",
+     "s": 22.39,
+     "e": 22.651,
+     "hot": 0
+    },
+    {
+     "w": "of",
+     "s": 22.651,
+     "e": 22.817,
+     "hot": 0
+    },
+    {
+     "w": "static.",
+     "s": 22.817,
+     "e": 23.172,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "scene": 3,
+   "voice": "mystery",
+   "style": "near",
+   "start": 24.072,
+   "end": 25.015,
+   "text": "“Run. Now.”",
+   "words": [
+    {
+     "w": "“Run.",
+     "s": 24.072,
+     "e": 24.543,
+     "hot": 2
+    },
+    {
+     "w": "Now.”",
+     "s": 24.543,
+     "e": 25.015,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 29.4,
+   "end": 32.462,
+   "text": "He ran. The voice stayed ten seconds ahead.",
+   "words": [
+    {
+     "w": "He",
+     "s": 29.4,
+     "e": 29.604,
+     "hot": 0
+    },
+    {
+     "w": "ran.",
+     "s": 29.604,
+     "e": 29.866,
+     "hot": 2
+    },
+    {
+     "w": "The",
+     "s": 29.866,
+     "e": 30.509,
+     "hot": 0
+    },
+    {
+     "w": "voice",
+     "s": 30.509,
+     "e": 30.888,
+     "hot": 0
+    },
+    {
+     "w": "stayed",
+     "s": 30.888,
+     "e": 31.325,
+     "hot": 0
+    },
+    {
+     "w": "ten",
+     "s": 31.325,
+     "e": 31.587,
+     "hot": 1
+    },
+    {
+     "w": "seconds",
+     "s": 31.587,
+     "e": 32.083,
+     "hot": 1
+    },
+    {
+     "w": "ahead.",
+     "s": 32.083,
+     "e": 32.462,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "scene": 4,
+   "voice": "mystery",
+   "style": "near",
+   "start": 33.262,
+   "end": 35.843,
+   "text": "“Left. Hide. Don’t breathe.”",
+   "words": [
+    {
+     "w": "“Left.",
+     "s": 33.262,
+     "e": 33.663,
+     "hot": 0
+    },
+    {
+     "w": "Hide.",
+     "s": 33.663,
+     "e": 34.443,
+     "hot": 2
+    },
+    {
+     "w": "Don’t",
+     "s": 34.443,
+     "e": 35.224,
+     "hot": 0
+    },
+    {
+     "w": "breathe.”",
+     "s": 35.224,
+     "e": 35.843,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 41.3,
+   "end": 44.014,
+   "text": "Footsteps… from ten seconds in the future.",
+   "words": [
+    {
+     "w": "Footsteps…",
+     "s": 41.3,
+     "e": 41.851,
+     "hot": 2
+    },
+    {
+     "w": "from",
+     "s": 41.851,
+     "e": 42.519,
+     "hot": 0
+    },
+    {
+     "w": "ten",
+     "s": 42.519,
+     "e": 42.755,
+     "hot": 1
+    },
+    {
+     "w": "seconds",
+     "s": 42.755,
+     "e": 43.201,
+     "hot": 1
+    },
+    {
+     "w": "in",
+     "s": 43.201,
+     "e": 43.385,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 43.385,
+     "e": 43.621,
+     "hot": 0
+    },
+    {
+     "w": "future.",
+     "s": 43.621,
+     "e": 44.014,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 45.4,
+   "end": 47.385,
+   "text": "Ten seconds to stay perfectly still.",
+   "words": [
+    {
+     "w": "Ten",
+     "s": 45.4,
+     "e": 45.629,
+     "hot": 0
+    },
+    {
+     "w": "seconds",
+     "s": 45.629,
+     "e": 46.062,
+     "hot": 0
+    },
+    {
+     "w": "to",
+     "s": 46.062,
+     "e": 46.24,
+     "hot": 0
+    },
+    {
+     "w": "stay",
+     "s": 46.24,
+     "e": 46.52,
+     "hot": 0
+    },
+    {
+     "w": "perfectly",
+     "s": 46.52,
+     "e": 47.054,
+     "hot": 0
+    },
+    {
+     "w": "still.",
+     "s": 47.054,
+     "e": 47.385,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 50.4,
+   "end": 51.647,
+   "text": "It walked right past him.",
+   "words": [
+    {
+     "w": "It",
+     "s": 50.4,
+     "e": 50.559,
+     "hot": 0
+    },
+    {
+     "w": "walked",
+     "s": 50.559,
+     "e": 50.899,
+     "hot": 0
+    },
+    {
+     "w": "right",
+     "s": 50.899,
+     "e": 51.194,
+     "hot": 0
+    },
+    {
+     "w": "past",
+     "s": 51.194,
+     "e": 51.443,
+     "hot": 2
+    },
+    {
+     "w": "him.",
+     "s": 51.443,
+     "e": 51.647,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "scene": 6,
+   "voice": "mystery",
+   "style": "near",
+   "start": 53.3,
+   "end": 56.63,
+   "text": "“Alex… it’s not after you. It’s after m—”",
+   "words": [
+    {
+     "w": "“Alex…",
+     "s": 53.3,
+     "e": 53.706,
+     "hot": 0
+    },
+    {
+     "w": "it’s",
+     "s": 53.706,
+     "e": 54.037,
+     "hot": 0
+    },
+    {
+     "w": "not",
+     "s": 54.037,
+     "e": 54.749,
+     "hot": 2
+    },
+    {
+     "w": "after",
+     "s": 54.749,
+     "e": 55.229,
+     "hot": 0
+    },
+    {
+     "w": "you.",
+     "s": 55.229,
+     "e": 55.561,
+     "hot": 0
+    },
+    {
+     "w": "It’s",
+     "s": 55.561,
+     "e": 55.892,
+     "hot": 0
+    },
+    {
+     "w": "after",
+     "s": 55.892,
+     "e": 56.372,
+     "hot": 0
+    },
+    {
+     "w": "m—”",
+     "s": 56.372,
+     "e": 56.63,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "scene": 6,
+   "voice": "narr",
+   "style": "narration",
+   "start": 57.13,
+   "end": 59.197,
+   "text": "And Alex couldn’t hear the future anymore.",
+   "words": [
+    {
+     "w": "And",
+     "s": 57.13,
+     "e": 57.339,
+     "hot": 0
+    },
+    {
+     "w": "Alex",
+     "s": 57.339,
+     "e": 57.594,
+     "hot": 0
+    },
+    {
+     "w": "couldn’t",
+     "s": 57.594,
+     "e": 57.989,
+     "hot": 0
+    },
+    {
+     "w": "hear",
+     "s": 57.989,
+     "e": 58.245,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 58.245,
+     "e": 58.454,
+     "hot": 0
+    },
+    {
+     "w": "future",
+     "s": 58.454,
+     "e": 58.802,
+     "hot": 1
+    },
+    {
+     "w": "anymore.",
+     "s": 58.802,
+     "e": 59.197,
+     "hot": 2
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "spin": 5.264,
+  "glassFuture": 9.4,
+  "glassReal": 19.4,
+  "run": 25.115,
+  "doorForce": 26.4,
+  "hall": 28.2,
+  "hide": 35.4,
+  "stepsFuture": 39.0,
+  "stepsReal": 49.0,
+  "signalLost": 56.38,
+  "black": 59.55
+ }
+}

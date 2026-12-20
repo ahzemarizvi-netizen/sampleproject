@@ -1,0 +1,64 @@
+1
+00:00:00,400 --> 00:00:02,345
+I was locked out of my own house.
+
+2
+00:00:02,445 --> 00:00:04,228
+And nobody knew my name.
+
+3
+00:00:05,300 --> 00:00:07,323
+I tried the door… locked.
+
+4
+00:00:07,973 --> 00:00:09,938
+And the window… was empty.
+
+5
+00:00:12,400 --> 00:00:13,439
+Then I saw it.
+
+6
+00:00:13,689 --> 00:00:16,585
+The spawn point… where I first joined the game.
+
+7
+00:00:20,300 --> 00:00:22,175
+Behind me, the front door opened.
+
+8
+00:00:22,525 --> 00:00:24,273
+‘Where are you going, Alex?’
+
+9
+00:00:28,300 --> 00:00:31,650
+If I respawned… the game would give me back my name.
+
+10
+00:00:31,850 --> 00:00:33,100
+So I pressed reset.
+
+11
+00:00:36,900 --> 00:00:39,167
+I came back… with my name.
+
+12
+00:00:39,517 --> 00:00:41,485
+But there could only be one Alex.
+
+13
+00:00:44,500 --> 00:00:45,539
+‘Welcome… home…’
+
+14
+00:00:46,039 --> 00:00:48,332
+The other me broke apart into static.
+
+15
+00:00:48,532 --> 00:00:50,013
+And the house went dark.
+
+16
+00:00:52,400 --> 00:00:55,375
+I left the server… and I never joined it again.
+

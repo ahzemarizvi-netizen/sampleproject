@@ -1,0 +1,893 @@
+{
+ "duration": 42.77,
+ "words": [
+  {
+   "w": "in",
+   "start": 0.0,
+   "end": 0.238
+  },
+  {
+   "w": "this",
+   "start": 0.238,
+   "end": 0.476
+  },
+  {
+   "w": "town",
+   "start": 0.476,
+   "end": 0.713
+  },
+  {
+   "w": "everyone",
+   "start": 0.855,
+   "end": 1.367
+  },
+  {
+   "w": "knows",
+   "start": 1.367,
+   "end": 1.573
+  },
+  {
+   "w": "me",
+   "start": 1.573,
+   "end": 1.779
+  },
+  {
+   "w": "as",
+   "start": 1.779,
+   "end": 1.985
+  },
+  {
+   "w": "the",
+   "start": 1.985,
+   "end": 2.191
+  },
+  {
+   "w": "guy",
+   "start": 2.191,
+   "end": 2.397
+  },
+  {
+   "w": "who",
+   "start": 2.397,
+   "end": 2.604
+  },
+  {
+   "w": "got",
+   "start": 2.604,
+   "end": 2.81
+  },
+  {
+   "w": "locked",
+   "start": 2.81,
+   "end": 3.169
+  },
+  {
+   "w": "in",
+   "start": 3.169,
+   "end": 3.375
+  },
+  {
+   "w": "the",
+   "start": 3.375,
+   "end": 3.581
+  },
+  {
+   "w": "school",
+   "start": 3.581,
+   "end": 3.787
+  },
+  {
+   "w": "bathroom",
+   "start": 3.787,
+   "end": 4.146
+  },
+  {
+   "w": "for",
+   "start": 4.146,
+   "end": 4.352
+  },
+  {
+   "w": "three",
+   "start": 4.352,
+   "end": 4.558
+  },
+  {
+   "w": "hours",
+   "start": 4.558,
+   "end": 4.764
+  },
+  {
+   "w": "totally",
+   "start": 4.906,
+   "end": 5.358
+  },
+  {
+   "w": "normal",
+   "start": 5.358,
+   "end": 5.675
+  },
+  {
+   "w": "i",
+   "start": 5.816,
+   "end": 6.005
+  },
+  {
+   "w": "just",
+   "start": 6.005,
+   "end": 6.194
+  },
+  {
+   "w": "wanted",
+   "start": 6.194,
+   "end": 6.523
+  },
+  {
+   "w": "a",
+   "start": 6.523,
+   "end": 6.712
+  },
+  {
+   "w": "quiet",
+   "start": 6.712,
+   "end": 6.901
+  },
+  {
+   "w": "snack",
+   "start": 6.901,
+   "end": 7.09
+  },
+  {
+   "w": "then",
+   "start": 7.231,
+   "end": 7.456
+  },
+  {
+   "w": "the",
+   "start": 7.456,
+   "end": 7.681
+  },
+  {
+   "w": "janitor",
+   "start": 7.681,
+   "end": 8.238
+  },
+  {
+   "w": "walks",
+   "start": 8.238,
+   "end": 8.463
+  },
+  {
+   "w": "in",
+   "start": 8.463,
+   "end": 8.687
+  },
+  {
+   "w": "sees",
+   "start": 8.829,
+   "end": 9.04
+  },
+  {
+   "w": "me",
+   "start": 9.04,
+   "end": 9.252
+  },
+  {
+   "w": "eating",
+   "start": 9.252,
+   "end": 9.62
+  },
+  {
+   "w": "chips",
+   "start": 9.62,
+   "end": 9.832
+  },
+  {
+   "w": "on",
+   "start": 9.832,
+   "end": 10.043
+  },
+  {
+   "w": "the",
+   "start": 10.043,
+   "end": 10.255
+  },
+  {
+   "w": "sink",
+   "start": 10.255,
+   "end": 10.466
+  },
+  {
+   "w": "and",
+   "start": 10.466,
+   "end": 10.678
+  },
+  {
+   "w": "says",
+   "start": 10.678,
+   "end": 10.889
+  },
+  {
+   "w": "nice",
+   "start": 11.031,
+   "end": 11.306
+  },
+  {
+   "w": "setup",
+   "start": 11.306,
+   "end": 11.786
+  },
+  {
+   "w": "honestly?",
+   "start": 11.927,
+   "end": 12.427
+  },
+  {
+   "w": "best",
+   "start": 12.569,
+   "end": 12.778
+  },
+  {
+   "w": "review",
+   "start": 12.778,
+   "end": 13.142
+  },
+  {
+   "w": "i",
+   "start": 13.142,
+   "end": 13.352
+  },
+  {
+   "w": "ever",
+   "start": 13.352,
+   "end": 13.716
+  },
+  {
+   "w": "got",
+   "start": 13.716,
+   "end": 13.925
+  },
+  {
+   "w": "next",
+   "start": 14.067,
+   "end": 14.256
+  },
+  {
+   "w": "day",
+   "start": 14.256,
+   "end": 14.445
+  },
+  {
+   "w": "the",
+   "start": 14.445,
+   "end": 14.635
+  },
+  {
+   "w": "whole",
+   "start": 14.776,
+   "end": 15.164
+  },
+  {
+   "w": "school",
+   "start": 15.164,
+   "end": 15.387
+  },
+  {
+   "w": "asks",
+   "start": 15.387,
+   "end": 15.61
+  },
+  {
+   "w": "where",
+   "start": 15.61,
+   "end": 15.832
+  },
+  {
+   "w": "i",
+   "start": 15.832,
+   "end": 16.055
+  },
+  {
+   "w": "was",
+   "start": 16.055,
+   "end": 16.278
+  },
+  {
+   "w": "and",
+   "start": 16.278,
+   "end": 16.501
+  },
+  {
+   "w": "i",
+   "start": 16.501,
+   "end": 16.724
+  },
+  {
+   "w": "just",
+   "start": 16.724,
+   "end": 16.946
+  },
+  {
+   "w": "said",
+   "start": 16.946,
+   "end": 17.169
+  },
+  {
+   "w": "business",
+   "start": 17.311,
+   "end": 17.674
+  },
+  {
+   "w": "meeting",
+   "start": 17.674,
+   "end": 17.929
+  },
+  {
+   "w": "nobody",
+   "start": 18.07,
+   "end": 18.451
+  },
+  {
+   "w": "questioned",
+   "start": 18.451,
+   "end": 18.831
+  },
+  {
+   "w": "it",
+   "start": 18.831,
+   "end": 18.984
+  },
+  {
+   "w": "in",
+   "start": 19.126,
+   "end": 19.335
+  },
+  {
+   "w": "this",
+   "start": 19.335,
+   "end": 19.543
+  },
+  {
+   "w": "town",
+   "start": 19.543,
+   "end": 19.752
+  },
+  {
+   "w": "that's",
+   "start": 19.894,
+   "end": 20.143
+  },
+  {
+   "w": "a",
+   "start": 20.143,
+   "end": 20.392
+  },
+  {
+   "w": "real",
+   "start": 20.392,
+   "end": 20.642
+  },
+  {
+   "w": "thing",
+   "start": 20.642,
+   "end": 20.891
+  },
+  {
+   "w": "by",
+   "start": 21.033,
+   "end": 21.266
+  },
+  {
+   "w": "friday",
+   "start": 21.266,
+   "end": 21.673
+  },
+  {
+   "w": "three",
+   "start": 21.814,
+   "end": 22.008
+  },
+  {
+   "w": "kids",
+   "start": 22.008,
+   "end": 22.201
+  },
+  {
+   "w": "started",
+   "start": 22.201,
+   "end": 22.537
+  },
+  {
+   "w": "their",
+   "start": 22.537,
+   "end": 22.731
+  },
+  {
+   "w": "own",
+   "start": 22.731,
+   "end": 22.924
+  },
+  {
+   "w": "business",
+   "start": 22.924,
+   "end": 23.404
+  },
+  {
+   "w": "meetings",
+   "start": 23.404,
+   "end": 23.74
+  },
+  {
+   "w": "in",
+   "start": 23.74,
+   "end": 23.934
+  },
+  {
+   "w": "the",
+   "start": 23.934,
+   "end": 24.127
+  },
+  {
+   "w": "bathroom",
+   "start": 24.127,
+   "end": 24.463
+  },
+  {
+   "w": "we",
+   "start": 24.605,
+   "end": 24.766
+  },
+  {
+   "w": "had",
+   "start": 24.766,
+   "end": 24.926
+  },
+  {
+   "w": "an",
+   "start": 24.926,
+   "end": 25.087
+  },
+  {
+   "w": "agenda",
+   "start": 25.087,
+   "end": 25.486
+  },
+  {
+   "w": "we",
+   "start": 25.627,
+   "end": 25.902
+  },
+  {
+   "w": "had",
+   "start": 25.902,
+   "end": 26.177
+  },
+  {
+   "w": "snacks",
+   "start": 26.177,
+   "end": 26.451
+  },
+  {
+   "w": "we",
+   "start": 26.593,
+   "end": 26.757
+  },
+  {
+   "w": "even",
+   "start": 26.757,
+   "end": 27.043
+  },
+  {
+   "w": "had",
+   "start": 27.043,
+   "end": 27.208
+  },
+  {
+   "w": "a",
+   "start": 27.208,
+   "end": 27.372
+  },
+  {
+   "w": "guy",
+   "start": 27.372,
+   "end": 27.536
+  },
+  {
+   "w": "named",
+   "start": 27.536,
+   "end": 27.822
+  },
+  {
+   "w": "greg",
+   "start": 27.822,
+   "end": 27.987
+  },
+  {
+   "w": "who",
+   "start": 27.987,
+   "end": 28.151
+  },
+  {
+   "w": "took",
+   "start": 28.151,
+   "end": 28.315
+  },
+  {
+   "w": "minutes",
+   "start": 28.315,
+   "end": 28.723
+  },
+  {
+   "w": "and",
+   "start": 28.864,
+   "end": 29.047
+  },
+  {
+   "w": "i",
+   "start": 29.047,
+   "end": 29.23
+  },
+  {
+   "w": "have",
+   "start": 29.23,
+   "end": 29.413
+  },
+  {
+   "w": "no",
+   "start": 29.413,
+   "end": 29.596
+  },
+  {
+   "w": "idea",
+   "start": 29.596,
+   "end": 29.914
+  },
+  {
+   "w": "who",
+   "start": 29.914,
+   "end": 30.097
+  },
+  {
+   "w": "invited",
+   "start": 30.097,
+   "end": 30.551
+  },
+  {
+   "w": "greg",
+   "start": 30.551,
+   "end": 30.734
+  },
+  {
+   "w": "then",
+   "start": 30.875,
+   "end": 31.073
+  },
+  {
+   "w": "the",
+   "start": 31.073,
+   "end": 31.27
+  },
+  {
+   "w": "principal",
+   "start": 31.27,
+   "end": 31.76
+  },
+  {
+   "w": "found",
+   "start": 31.76,
+   "end": 31.958
+  },
+  {
+   "w": "out",
+   "start": 31.958,
+   "end": 32.155
+  },
+  {
+   "w": "and",
+   "start": 32.155,
+   "end": 32.353
+  },
+  {
+   "w": "gave",
+   "start": 32.353,
+   "end": 32.55
+  },
+  {
+   "w": "me",
+   "start": 32.55,
+   "end": 32.748
+  },
+  {
+   "w": "an",
+   "start": 32.748,
+   "end": 32.945
+  },
+  {
+   "w": "award",
+   "start": 32.945,
+   "end": 33.289
+  },
+  {
+   "w": "for",
+   "start": 33.289,
+   "end": 33.487
+  },
+  {
+   "w": "leadership",
+   "start": 33.487,
+   "end": 33.977
+  },
+  {
+   "w": "in",
+   "start": 34.118,
+   "end": 34.323
+  },
+  {
+   "w": "this",
+   "start": 34.323,
+   "end": 34.528
+  },
+  {
+   "w": "town",
+   "start": 34.528,
+   "end": 34.733
+  },
+  {
+   "w": "that's",
+   "start": 34.875,
+   "end": 35.109
+  },
+  {
+   "w": "just",
+   "start": 35.109,
+   "end": 35.344
+  },
+  {
+   "w": "tuesday",
+   "start": 35.344,
+   "end": 35.753
+  },
+  {
+   "w": "anyway",
+   "start": 35.894,
+   "end": 36.275
+  },
+  {
+   "w": "i'm",
+   "start": 36.417,
+   "end": 36.611
+  },
+  {
+   "w": "now",
+   "start": 36.611,
+   "end": 36.806
+  },
+  {
+   "w": "vice",
+   "start": 36.806,
+   "end": 37.0
+  },
+  {
+   "w": "president",
+   "start": 37.0,
+   "end": 37.483
+  },
+  {
+   "w": "of",
+   "start": 37.483,
+   "end": 37.678
+  },
+  {
+   "w": "the",
+   "start": 37.678,
+   "end": 37.873
+  },
+  {
+   "w": "snack",
+   "start": 37.873,
+   "end": 38.067
+  },
+  {
+   "w": "club",
+   "start": 38.067,
+   "end": 38.262
+  },
+  {
+   "w": "and",
+   "start": 38.403,
+   "end": 38.654
+  },
+  {
+   "w": "yes",
+   "start": 38.654,
+   "end": 38.905
+  },
+  {
+   "w": "the",
+   "start": 39.046,
+   "end": 39.271
+  },
+  {
+   "w": "bathroom",
+   "start": 39.271,
+   "end": 39.663
+  },
+  {
+   "w": "is",
+   "start": 39.663,
+   "end": 39.888
+  },
+  {
+   "w": "our",
+   "start": 39.888,
+   "end": 40.112
+  },
+  {
+   "w": "headquarters",
+   "start": 40.112,
+   "end": 40.671
+  },
+  {
+   "w": "totally",
+   "start": 40.812,
+   "end": 41.263
+  },
+  {
+   "w": "normal",
+   "start": 41.263,
+   "end": 41.579
+  }
+ ],
+ "phrases": [
+  {
+   "text": "In this town,",
+   "start": 0.0,
+   "end": 0.713
+  },
+  {
+   "text": "everyone knows me as the guy who got locked in the school bathroom for three hours.",
+   "start": 0.855,
+   "end": 4.764
+  },
+  {
+   "text": "Totally normal.",
+   "start": 4.906,
+   "end": 5.675
+  },
+  {
+   "text": "I just wanted a quiet snack.",
+   "start": 5.816,
+   "end": 7.09
+  },
+  {
+   "text": "Then the janitor walks in,",
+   "start": 7.231,
+   "end": 8.687
+  },
+  {
+   "text": "sees me eating chips on the sink,",
+   "start": 8.829,
+   "end": 10.466
+  },
+  {
+   "text": "and says,",
+   "start": 10.466,
+   "end": 10.889
+  },
+  {
+   "text": "nice setup.",
+   "start": 11.031,
+   "end": 11.786
+  },
+  {
+   "text": "Honestly?",
+   "start": 11.927,
+   "end": 12.427
+  },
+  {
+   "text": "Best review I ever got.",
+   "start": 12.569,
+   "end": 13.925
+  },
+  {
+   "text": "Next day the whole school asks where I was,",
+   "start": 14.067,
+   "end": 16.278
+  },
+  {
+   "text": "and I just said,",
+   "start": 16.278,
+   "end": 17.169
+  },
+  {
+   "text": "business meeting.",
+   "start": 17.311,
+   "end": 17.929
+  },
+  {
+   "text": "Nobody questioned it.",
+   "start": 18.07,
+   "end": 18.984
+  },
+  {
+   "text": "In this town,",
+   "start": 19.126,
+   "end": 19.752
+  },
+  {
+   "text": "that's a real thing.",
+   "start": 19.894,
+   "end": 20.891
+  },
+  {
+   "text": "By Friday,",
+   "start": 21.033,
+   "end": 21.673
+  },
+  {
+   "text": "three kids started their own business meetings in the bathroom.",
+   "start": 21.814,
+   "end": 24.463
+  },
+  {
+   "text": "We had an agenda.",
+   "start": 24.605,
+   "end": 25.486
+  },
+  {
+   "text": "We had snacks.",
+   "start": 25.627,
+   "end": 26.451
+  },
+  {
+   "text": "We even had a guy named Greg who took minutes,",
+   "start": 26.593,
+   "end": 28.723
+  },
+  {
+   "text": "and I have no idea who invited Greg.",
+   "start": 28.864,
+   "end": 30.734
+  },
+  {
+   "text": "Then the principal found out and gave me an award for leadership.",
+   "start": 30.875,
+   "end": 33.977
+  },
+  {
+   "text": "In this town,",
+   "start": 34.118,
+   "end": 34.733
+  },
+  {
+   "text": "that's just Tuesday.",
+   "start": 34.875,
+   "end": 35.753
+  },
+  {
+   "text": "Anyway,",
+   "start": 35.894,
+   "end": 36.275
+  },
+  {
+   "text": "I'm now vice president of the snack club,",
+   "start": 36.417,
+   "end": 38.262
+  },
+  {
+   "text": "and yes,",
+   "start": 38.403,
+   "end": 38.905
+  },
+  {
+   "text": "the bathroom is our headquarters.",
+   "start": 39.046,
+   "end": 40.671
+  },
+  {
+   "text": "Totally normal.",
+   "start": 40.812,
+   "end": 41.579
+  }
+ ],
+ "segments": 29
+}

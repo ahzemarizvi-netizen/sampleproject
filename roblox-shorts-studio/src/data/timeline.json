@@ -1,0 +1,1616 @@
+{
+ "fps": 30,
+ "duration": 90.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Server",
+   "start": 0,
+   "end": 10
+  },
+  {
+   "id": 2,
+   "title": "The Rules",
+   "start": 10,
+   "end": 24
+  },
+  {
+   "id": 3,
+   "title": "The Photographs",
+   "start": 24,
+   "end": 39
+  },
+  {
+   "id": 4,
+   "title": "The Duplicate",
+   "start": 39,
+   "end": 54
+  },
+  {
+   "id": 5,
+   "title": "The Window",
+   "start": 54,
+   "end": 73
+  },
+  {
+   "id": 6,
+   "title": "The Final Reveal",
+   "start": 73,
+   "end": 90
+  }
+ ],
+ "lines": [
+  {
+   "id": "1_0",
+   "scene": 1,
+   "start": 0.25,
+   "end": 5.127,
+   "text": "I joined a random Roblox server at 3 AM… but something was seriously wrong.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.25,
+     "e": 0.437,
+     "hot": false
+    },
+    {
+     "w": "joined",
+     "s": 0.437,
+     "e": 0.839,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 0.839,
+     "e": 1.026,
+     "hot": false
+    },
+    {
+     "w": "random",
+     "s": 1.026,
+     "e": 1.428,
+     "hot": false
+    },
+    {
+     "w": "Roblox",
+     "s": 1.428,
+     "e": 1.829,
+     "hot": false
+    },
+    {
+     "w": "server",
+     "s": 1.829,
+     "e": 2.231,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 2.231,
+     "e": 2.418,
+     "hot": false
+    },
+    {
+     "w": "3",
+     "s": 2.418,
+     "e": 2.606,
+     "hot": false
+    },
+    {
+     "w": "AM…",
+     "s": 2.606,
+     "e": 2.793,
+     "hot": false
+    },
+    {
+     "w": "but",
+     "s": 2.793,
+     "e": 3.034,
+     "hot": false
+    },
+    {
+     "w": "something",
+     "s": 3.034,
+     "e": 3.976,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 3.976,
+     "e": 4.217,
+     "hot": false
+    },
+    {
+     "w": "seriously",
+     "s": 4.217,
+     "e": 4.779,
+     "hot": false
+    },
+    {
+     "w": "wrong.",
+     "s": 4.779,
+     "e": 5.127,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "1_1",
+   "scene": 1,
+   "start": 5.477,
+   "end": 9.456,
+   "text": "There was only ONE player online. And somehow… he already knew my name.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "There",
+     "s": 5.477,
+     "e": 5.787,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 5.787,
+     "e": 6.001,
+     "hot": false
+    },
+    {
+     "w": "only",
+     "s": 6.001,
+     "e": 6.264,
+     "hot": false
+    },
+    {
+     "w": "ONE",
+     "s": 6.264,
+     "e": 6.478,
+     "hot": true
+    },
+    {
+     "w": "player",
+     "s": 6.478,
+     "e": 6.836,
+     "hot": true
+    },
+    {
+     "w": "online.",
+     "s": 6.836,
+     "e": 7.193,
+     "hot": false
+    },
+    {
+     "w": "And",
+     "s": 7.193,
+     "e": 7.408,
+     "hot": false
+    },
+    {
+     "w": "somehow…",
+     "s": 7.408,
+     "e": 7.813,
+     "hot": false
+    },
+    {
+     "w": "he",
+     "s": 7.813,
+     "e": 8.36,
+     "hot": false
+    },
+    {
+     "w": "already",
+     "s": 8.36,
+     "e": 8.765,
+     "hot": false
+    },
+    {
+     "w": "knew",
+     "s": 8.765,
+     "e": 9.027,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 9.027,
+     "e": 9.194,
+     "hot": false
+    },
+    {
+     "w": "name.",
+     "s": 9.194,
+     "e": 9.456,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "2_0",
+   "scene": 2,
+   "start": 10.5,
+   "end": 13.774,
+   "text": "As soon as I spawned, a message appeared on my screen.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "As",
+     "s": 10.5,
+     "e": 10.689,
+     "hot": false
+    },
+    {
+     "w": "soon",
+     "s": 10.689,
+     "e": 10.987,
+     "hot": false
+    },
+    {
+     "w": "as",
+     "s": 10.987,
+     "e": 11.176,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 11.176,
+     "e": 11.366,
+     "hot": false
+    },
+    {
+     "w": "spawned,",
+     "s": 11.366,
+     "e": 11.826,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 11.826,
+     "e": 12.015,
+     "hot": false
+    },
+    {
+     "w": "message",
+     "s": 12.015,
+     "e": 12.475,
+     "hot": false
+    },
+    {
+     "w": "appeared",
+     "s": 12.475,
+     "e": 12.989,
+     "hot": false
+    },
+    {
+     "w": "on",
+     "s": 12.989,
+     "e": 13.179,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 13.179,
+     "e": 13.368,
+     "hot": false
+    },
+    {
+     "w": "screen.",
+     "s": 13.368,
+     "e": 13.774,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "2_1",
+   "scene": 2,
+   "start": 14.224,
+   "end": 16.534,
+   "text": "‘Welcome to your new home. Follow the rules.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Welcome",
+     "s": 14.224,
+     "e": 14.651,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 14.651,
+     "e": 14.827,
+     "hot": false
+    },
+    {
+     "w": "your",
+     "s": 14.827,
+     "e": 15.103,
+     "hot": false
+    },
+    {
+     "w": "new",
+     "s": 15.103,
+     "e": 15.329,
+     "hot": false
+    },
+    {
+     "w": "home.",
+     "s": 15.329,
+     "e": 15.605,
+     "hot": true
+    },
+    {
+     "w": "Follow",
+     "s": 15.605,
+     "e": 15.982,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 15.982,
+     "e": 16.208,
+     "hot": false
+    },
+    {
+     "w": "rules.’",
+     "s": 16.208,
+     "e": 16.534,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "2_2",
+   "scene": 2,
+   "start": 17.034,
+   "end": 19.899,
+   "text": "‘Rule number one: Never open the front door after midnight.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Rule",
+     "s": 17.034,
+     "e": 17.254,
+     "hot": true
+    },
+    {
+     "w": "number",
+     "s": 17.254,
+     "e": 17.555,
+     "hot": true
+    },
+    {
+     "w": "one:",
+     "s": 17.555,
+     "e": 17.735,
+     "hot": true
+    },
+    {
+     "w": "Never",
+     "s": 17.735,
+     "e": 18.376,
+     "hot": false
+    },
+    {
+     "w": "open",
+     "s": 18.376,
+     "e": 18.596,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 18.596,
+     "e": 18.777,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 18.777,
+     "e": 19.037,
+     "hot": false
+    },
+    {
+     "w": "door",
+     "s": 19.037,
+     "e": 19.258,
+     "hot": false
+    },
+    {
+     "w": "after",
+     "s": 19.258,
+     "e": 19.518,
+     "hot": false
+    },
+    {
+     "w": "midnight.’",
+     "s": 19.518,
+     "e": 19.899,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "2_3",
+   "scene": 2,
+   "start": 20.399,
+   "end": 22.346,
+   "text": "I thought it was just some stupid joke.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 20.399,
+     "e": 20.554,
+     "hot": false
+    },
+    {
+     "w": "thought",
+     "s": 20.554,
+     "e": 20.93,
+     "hot": false
+    },
+    {
+     "w": "it",
+     "s": 20.93,
+     "e": 21.085,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 21.085,
+     "e": 21.284,
+     "hot": false
+    },
+    {
+     "w": "just",
+     "s": 21.284,
+     "e": 21.527,
+     "hot": false
+    },
+    {
+     "w": "some",
+     "s": 21.527,
+     "e": 21.771,
+     "hot": false
+    },
+    {
+     "w": "stupid",
+     "s": 21.771,
+     "e": 22.103,
+     "hot": false
+    },
+    {
+     "w": "joke.",
+     "s": 22.103,
+     "e": 22.346,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_0",
+   "scene": 3,
+   "start": 24.4,
+   "end": 27.094,
+   "text": "I explored the house and found a room full of photographs.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 24.4,
+     "e": 24.544,
+     "hot": false
+    },
+    {
+     "w": "explored",
+     "s": 24.544,
+     "e": 24.935,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 24.935,
+     "e": 25.12,
+     "hot": false
+    },
+    {
+     "w": "house",
+     "s": 25.12,
+     "e": 25.387,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 25.387,
+     "e": 25.572,
+     "hot": false
+    },
+    {
+     "w": "found",
+     "s": 25.572,
+     "e": 25.84,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 25.84,
+     "e": 25.983,
+     "hot": false
+    },
+    {
+     "w": "room",
+     "s": 25.983,
+     "e": 26.21,
+     "hot": false
+    },
+    {
+     "w": "full",
+     "s": 26.21,
+     "e": 26.436,
+     "hot": false
+    },
+    {
+     "w": "of",
+     "s": 26.436,
+     "e": 26.58,
+     "hot": false
+    },
+    {
+     "w": "photographs.",
+     "s": 26.58,
+     "e": 27.094,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_1",
+   "scene": 3,
+   "start": 27.494,
+   "end": 29.813,
+   "text": "But every single picture showed ME.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "But",
+     "s": 27.494,
+     "e": 27.724,
+     "hot": false
+    },
+    {
+     "w": "every",
+     "s": 27.724,
+     "e": 28.055,
+     "hot": false
+    },
+    {
+     "w": "single",
+     "s": 28.055,
+     "e": 28.438,
+     "hot": false
+    },
+    {
+     "w": "picture",
+     "s": 28.438,
+     "e": 29.252,
+     "hot": false
+    },
+    {
+     "w": "showed",
+     "s": 29.252,
+     "e": 29.634,
+     "hot": false
+    },
+    {
+     "w": "ME.",
+     "s": 29.634,
+     "e": 29.813,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "3_2",
+   "scene": 3,
+   "start": 30.413,
+   "end": 32.236,
+   "text": "Then I heard three knocks at the front door.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 30.413,
+     "e": 30.616,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 30.616,
+     "e": 30.744,
+     "hot": false
+    },
+    {
+     "w": "heard",
+     "s": 30.744,
+     "e": 30.984,
+     "hot": false
+    },
+    {
+     "w": "three",
+     "s": 30.984,
+     "e": 31.223,
+     "hot": false
+    },
+    {
+     "w": "knocks",
+     "s": 31.223,
+     "e": 31.499,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 31.499,
+     "e": 31.628,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 31.628,
+     "e": 31.794,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 31.794,
+     "e": 32.033,
+     "hot": false
+    },
+    {
+     "w": "door.",
+     "s": 32.033,
+     "e": 32.236,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_3",
+   "scene": 3,
+   "start": 34.836,
+   "end": 36.02,
+   "text": "And a voice whispered…",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 34.836,
+     "e": 35.049,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 35.049,
+     "e": 35.215,
+     "hot": false
+    },
+    {
+     "w": "voice",
+     "s": 35.215,
+     "e": 35.523,
+     "hot": false
+    },
+    {
+     "w": "whispered…",
+     "s": 35.523,
+     "e": 36.02,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_3b",
+   "scene": 3,
+   "start": 36.37,
+   "end": 37.427,
+   "text": "Hey, let me in.",
+   "style": "whisper",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 36.37,
+     "e": 36.667,
+     "hot": false
+    },
+    {
+     "w": "let",
+     "s": 36.667,
+     "e": 36.965,
+     "hot": false
+    },
+    {
+     "w": "me",
+     "s": 36.965,
+     "e": 37.196,
+     "hot": false
+    },
+    {
+     "w": "in.",
+     "s": 37.196,
+     "e": 37.427,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_0",
+   "scene": 4,
+   "start": 39.6,
+   "end": 40.865,
+   "text": "I checked the server list.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 39.6,
+     "e": 39.75,
+     "hot": false
+    },
+    {
+     "w": "checked",
+     "s": 39.75,
+     "e": 40.115,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 40.115,
+     "e": 40.308,
+     "hot": false
+    },
+    {
+     "w": "server",
+     "s": 40.308,
+     "e": 40.629,
+     "hot": false
+    },
+    {
+     "w": "list.",
+     "s": 40.629,
+     "e": 40.865,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_1",
+   "scene": 4,
+   "start": 41.265,
+   "end": 43.065,
+   "text": "The other player was still online.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "The",
+     "s": 41.265,
+     "e": 41.484,
+     "hot": false
+    },
+    {
+     "w": "other",
+     "s": 41.484,
+     "e": 41.8,
+     "hot": false
+    },
+    {
+     "w": "player",
+     "s": 41.8,
+     "e": 42.165,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 42.165,
+     "e": 42.384,
+     "hot": false
+    },
+    {
+     "w": "still",
+     "s": 42.384,
+     "e": 42.7,
+     "hot": false
+    },
+    {
+     "w": "online.",
+     "s": 42.7,
+     "e": 43.065,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_2",
+   "scene": 4,
+   "start": 43.515,
+   "end": 45.651,
+   "text": "His username was exactly the same as mine.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "His",
+     "s": 43.515,
+     "e": 43.724,
+     "hot": false
+    },
+    {
+     "w": "username",
+     "s": 43.724,
+     "e": 44.165,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 44.165,
+     "e": 44.374,
+     "hot": false
+    },
+    {
+     "w": "exactly",
+     "s": 44.374,
+     "e": 44.769,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 44.769,
+     "e": 44.978,
+     "hot": false
+    },
+    {
+     "w": "same",
+     "s": 44.978,
+     "e": 45.233,
+     "hot": false
+    },
+    {
+     "w": "as",
+     "s": 45.233,
+     "e": 45.396,
+     "hot": false
+    },
+    {
+     "w": "mine.",
+     "s": 45.396,
+     "e": 45.651,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_3",
+   "scene": 4,
+   "start": 46.351,
+   "end": 48.288,
+   "text": "Suddenly, a message appeared.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Suddenly,",
+     "s": 46.351,
+     "e": 46.945,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 46.945,
+     "e": 47.163,
+     "hot": false
+    },
+    {
+     "w": "message",
+     "s": 47.163,
+     "e": 47.694,
+     "hot": false
+    },
+    {
+     "w": "appeared.",
+     "s": 47.694,
+     "e": 48.288,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_4",
+   "scene": 4,
+   "start": 48.788,
+   "end": 51.273,
+   "text": "‘Don’t trust the person outside.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Don’t",
+     "s": 48.788,
+     "e": 49.144,
+     "hot": true
+    },
+    {
+     "w": "trust",
+     "s": 49.144,
+     "e": 49.565,
+     "hot": true
+    },
+    {
+     "w": "the",
+     "s": 49.565,
+     "e": 50.237,
+     "hot": false
+    },
+    {
+     "w": "person",
+     "s": 50.237,
+     "e": 50.722,
+     "hot": false
+    },
+    {
+     "w": "outside.’",
+     "s": 50.722,
+     "e": 51.273,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_0",
+   "scene": 5,
+   "start": 54.6,
+   "end": 56.411,
+   "text": "I slowly walked towards the window.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 54.6,
+     "e": 54.763,
+     "hot": false
+    },
+    {
+     "w": "slowly",
+     "s": 54.763,
+     "e": 55.111,
+     "hot": false
+    },
+    {
+     "w": "walked",
+     "s": 55.111,
+     "e": 55.459,
+     "hot": false
+    },
+    {
+     "w": "towards",
+     "s": 55.459,
+     "e": 55.854,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 55.854,
+     "e": 56.063,
+     "hot": false
+    },
+    {
+     "w": "window.",
+     "s": 56.063,
+     "e": 56.411,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_1",
+   "scene": 5,
+   "start": 57.111,
+   "end": 59.257,
+   "text": "And what I saw made absolutely no sense.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 57.111,
+     "e": 57.326,
+     "hot": false
+    },
+    {
+     "w": "what",
+     "s": 57.326,
+     "e": 57.588,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 57.588,
+     "e": 57.755,
+     "hot": false
+    },
+    {
+     "w": "saw",
+     "s": 57.755,
+     "e": 57.969,
+     "hot": false
+    },
+    {
+     "w": "made",
+     "s": 57.969,
+     "e": 58.232,
+     "hot": false
+    },
+    {
+     "w": "absolutely",
+     "s": 58.232,
+     "e": 58.78,
+     "hot": false
+    },
+    {
+     "w": "no",
+     "s": 58.78,
+     "e": 58.947,
+     "hot": false
+    },
+    {
+     "w": "sense.",
+     "s": 58.947,
+     "e": 59.257,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_2",
+   "scene": 5,
+   "start": 59.957,
+   "end": 62.012,
+   "text": "There was another version of ME standing outside.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "There",
+     "s": 59.957,
+     "e": 60.209,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 60.209,
+     "e": 60.384,
+     "hot": false
+    },
+    {
+     "w": "another",
+     "s": 60.384,
+     "e": 60.713,
+     "hot": false
+    },
+    {
+     "w": "version",
+     "s": 60.713,
+     "e": 61.043,
+     "hot": false
+    },
+    {
+     "w": "of",
+     "s": 61.043,
+     "e": 61.178,
+     "hot": false
+    },
+    {
+     "w": "ME",
+     "s": 61.178,
+     "e": 61.314,
+     "hot": true
+    },
+    {
+     "w": "standing",
+     "s": 61.314,
+     "e": 61.682,
+     "hot": false
+    },
+    {
+     "w": "outside.",
+     "s": 61.682,
+     "e": 62.012,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_3",
+   "scene": 5,
+   "start": 62.812,
+   "end": 65.064,
+   "text": "He looked directly at me and started smiling.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "He",
+     "s": 62.812,
+     "e": 62.973,
+     "hot": false
+    },
+    {
+     "w": "looked",
+     "s": 62.973,
+     "e": 63.318,
+     "hot": false
+    },
+    {
+     "w": "directly",
+     "s": 63.318,
+     "e": 63.754,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 63.754,
+     "e": 63.915,
+     "hot": false
+    },
+    {
+     "w": "me",
+     "s": 63.915,
+     "e": 64.076,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 64.076,
+     "e": 64.283,
+     "hot": false
+    },
+    {
+     "w": "started",
+     "s": 64.283,
+     "e": 64.673,
+     "hot": false
+    },
+    {
+     "w": "smiling.",
+     "s": 64.673,
+     "e": 65.064,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_4",
+   "scene": 5,
+   "start": 65.764,
+   "end": 67.827,
+   "text": "Then he typed one message…",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 65.764,
+     "e": 66.089,
+     "hot": false
+    },
+    {
+     "w": "he",
+     "s": 66.089,
+     "e": 66.295,
+     "hot": false
+    },
+    {
+     "w": "typed",
+     "s": 66.295,
+     "e": 67.059,
+     "hot": false
+    },
+    {
+     "w": "one",
+     "s": 67.059,
+     "e": 67.325,
+     "hot": false
+    },
+    {
+     "w": "message…",
+     "s": 67.325,
+     "e": 67.827,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_5",
+   "scene": 5,
+   "start": 70.027,
+   "end": 71.687,
+   "text": "‘You’re not supposed to be inside.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘You’re",
+     "s": 70.027,
+     "e": 70.335,
+     "hot": false
+    },
+    {
+     "w": "not",
+     "s": 70.335,
+     "e": 70.549,
+     "hot": false
+    },
+    {
+     "w": "supposed",
+     "s": 70.549,
+     "e": 70.999,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 70.999,
+     "e": 71.165,
+     "hot": false
+    },
+    {
+     "w": "be",
+     "s": 71.165,
+     "e": 71.331,
+     "hot": false
+    },
+    {
+     "w": "inside.’",
+     "s": 71.331,
+     "e": 71.687,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_0",
+   "scene": 6,
+   "start": 73.1,
+   "end": 75.097,
+   "text": "I immediately ran towards the exit.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 73.1,
+     "e": 73.279,
+     "hot": false
+    },
+    {
+     "w": "immediately",
+     "s": 73.279,
+     "e": 73.919,
+     "hot": false
+    },
+    {
+     "w": "ran",
+     "s": 73.919,
+     "e": 74.15,
+     "hot": false
+    },
+    {
+     "w": "towards",
+     "s": 74.15,
+     "e": 74.585,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 74.585,
+     "e": 74.815,
+     "hot": false
+    },
+    {
+     "w": "exit.",
+     "s": 74.815,
+     "e": 75.097,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_1",
+   "scene": 6,
+   "start": 75.347,
+   "end": 77.202,
+   "text": "But the front door was already open.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "But",
+     "s": 75.347,
+     "e": 75.558,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 75.558,
+     "e": 75.77,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 75.77,
+     "e": 76.075,
+     "hot": false
+    },
+    {
+     "w": "door",
+     "s": 76.075,
+     "e": 76.333,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 76.333,
+     "e": 76.545,
+     "hot": false
+    },
+    {
+     "w": "already",
+     "s": 76.545,
+     "e": 76.944,
+     "hot": false
+    },
+    {
+     "w": "open.",
+     "s": 76.944,
+     "e": 77.202,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_2",
+   "scene": 6,
+   "start": 77.552,
+   "end": 79.909,
+   "text": "Behind me, the computer screen suddenly turned on.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Behind",
+     "s": 77.552,
+     "e": 77.886,
+     "hot": false
+    },
+    {
+     "w": "me,",
+     "s": 77.886,
+     "e": 78.041,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 78.041,
+     "e": 78.241,
+     "hot": false
+    },
+    {
+     "w": "computer",
+     "s": 78.241,
+     "e": 78.664,
+     "hot": false
+    },
+    {
+     "w": "screen",
+     "s": 78.664,
+     "e": 78.997,
+     "hot": false
+    },
+    {
+     "w": "suddenly",
+     "s": 78.997,
+     "e": 79.42,
+     "hot": false
+    },
+    {
+     "w": "turned",
+     "s": 79.42,
+     "e": 79.753,
+     "hot": false
+    },
+    {
+     "w": "on.",
+     "s": 79.753,
+     "e": 79.909,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_3",
+   "scene": 6,
+   "start": 80.159,
+   "end": 81.645,
+   "text": "One final message appeared…",
+   "style": "narration",
+   "words": [
+    {
+     "w": "One",
+     "s": 80.159,
+     "e": 80.39,
+     "hot": false
+    },
+    {
+     "w": "final",
+     "s": 80.39,
+     "e": 80.723,
+     "hot": false
+    },
+    {
+     "w": "message",
+     "s": 80.723,
+     "e": 81.158,
+     "hot": false
+    },
+    {
+     "w": "appeared…",
+     "s": 81.158,
+     "e": 81.645,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_4",
+   "scene": 6,
+   "start": 81.895,
+   "end": 83.439,
+   "text": "‘Player 2 has joined the server.’",
+   "style": "message",
+   "words": [
+    {
+     "w": "‘Player",
+     "s": 81.895,
+     "e": 82.226,
+     "hot": true
+    },
+    {
+     "w": "2",
+     "s": 82.226,
+     "e": 82.38,
+     "hot": true
+    },
+    {
+     "w": "has",
+     "s": 82.38,
+     "e": 82.579,
+     "hot": false
+    },
+    {
+     "w": "joined",
+     "s": 82.579,
+     "e": 82.91,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 82.91,
+     "e": 83.108,
+     "hot": false
+    },
+    {
+     "w": "server.’",
+     "s": 83.108,
+     "e": 83.439,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_5",
+   "scene": 6,
+   "start": 83.789,
+   "end": 86.282,
+   "text": "And then… I heard my own voice behind me.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 83.789,
+     "e": 83.998,
+     "hot": false
+    },
+    {
+     "w": "then…",
+     "s": 83.998,
+     "e": 84.253,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 84.253,
+     "e": 84.416,
+     "hot": false
+    },
+    {
+     "w": "heard",
+     "s": 84.416,
+     "e": 85.098,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 85.098,
+     "e": 85.26,
+     "hot": false
+    },
+    {
+     "w": "own",
+     "s": 85.26,
+     "e": 85.469,
+     "hot": false
+    },
+    {
+     "w": "voice",
+     "s": 85.469,
+     "e": 85.771,
+     "hot": false
+    },
+    {
+     "w": "behind",
+     "s": 85.771,
+     "e": 86.119,
+     "hot": false
+    },
+    {
+     "w": "me.",
+     "s": 86.119,
+     "e": 86.282,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "6_6",
+   "scene": 6,
+   "start": 86.982,
+   "end": 87.771,
+   "text": "Welcome home.",
+   "style": "own_voice",
+   "words": [
+    {
+     "w": "Welcome",
+     "s": 86.982,
+     "e": 87.461,
+     "hot": true
+    },
+    {
+     "w": "home.",
+     "s": 87.461,
+     "e": 87.771,
+     "hot": true
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "spawn": 0.0,
+  "s1_serverUi": 5.277,
+  "s2_doorOpen": 10.25,
+  "s2_msg1": 14.074,
+  "s2_msg2": 16.884,
+  "s2_doorPush": 17.634,
+  "s3_photosClose": 27.394,
+  "s3_knock1": 32.636,
+  "s3_knock2": 33.386,
+  "s3_knock3": 34.136,
+  "s3_whisper": 36.37,
+  "s4_list": 39.3,
+  "s4_dup": 43.715,
+  "s4_warn": 48.688,
+  "s5_window": 57.511,
+  "s5_reveal": 60.307,
+  "s5_turn": 62.912,
+  "s5_type": 68.027,
+  "s5_msg": 69.877,
+  "s6_run": 73.0,
+  "s6_door": 75.347,
+  "s6_screen": 78.652,
+  "s6_msg": 81.745,
+  "s6_turn": 84.689,
+  "s6_reveal": 86.632,
+  "black": 89.25
+ }
+}
