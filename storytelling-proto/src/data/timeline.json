@@ -1,0 +1,218 @@
+{
+ "duration": 10.92,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This town has one rule.",
+   "start": 0.25,
+   "end": 1.217
+  },
+  {
+   "id": "l2",
+   "text": "Never wake the giant duck.",
+   "start": 1.277,
+   "end": 2.607
+  },
+  {
+   "id": "l3",
+   "text": "I'm Milo.",
+   "start": 2.707,
+   "end": 3.371
+  },
+  {
+   "id": "l4",
+   "text": "Everybody tiptoes.",
+   "start": 3.451,
+   "end": 4.595
+  },
+  {
+   "id": "l5",
+   "text": "Even the mailman.",
+   "start": 4.655,
+   "end": 5.569
+  },
+  {
+   "id": "l6",
+   "text": "Then Grandpa sneezed.",
+   "start": 5.669,
+   "end": 6.892
+  },
+  {
+   "id": "sn",
+   "text": "Ahh... ahh... CHOO!",
+   "start": 6.942,
+   "end": 8.379
+  },
+  {
+   "id": "l7",
+   "text": "And the duck squeaked.",
+   "start": 8.499,
+   "end": 9.522
+  }
+ ],
+ "words": [
+  {
+   "w": "this",
+   "start": 0.25,
+   "end": 0.459,
+   "line": "l1"
+  },
+  {
+   "w": "town",
+   "start": 0.459,
+   "end": 0.667,
+   "line": "l1"
+  },
+  {
+   "w": "has",
+   "start": 0.667,
+   "end": 0.838,
+   "line": "l1"
+  },
+  {
+   "w": "one",
+   "start": 0.838,
+   "end": 1.008,
+   "line": "l1"
+  },
+  {
+   "w": "rule",
+   "start": 1.008,
+   "end": 1.217,
+   "line": "l1"
+  },
+  {
+   "w": "never",
+   "start": 1.277,
+   "end": 1.58,
+   "line": "l2"
+  },
+  {
+   "w": "wake",
+   "start": 1.58,
+   "end": 1.837,
+   "line": "l2"
+  },
+  {
+   "w": "the",
+   "start": 1.837,
+   "end": 2.047,
+   "line": "l2"
+  },
+  {
+   "w": "giant",
+   "start": 2.047,
+   "end": 2.35,
+   "line": "l2"
+  },
+  {
+   "w": "duck",
+   "start": 2.35,
+   "end": 2.607,
+   "line": "l2"
+  },
+  {
+   "w": "i'm",
+   "start": 2.707,
+   "end": 3.006,
+   "line": "l3"
+  },
+  {
+   "w": "milo",
+   "start": 3.006,
+   "end": 3.371,
+   "line": "l3"
+  },
+  {
+   "w": "everybody",
+   "start": 3.451,
+   "end": 4.083,
+   "line": "l4"
+  },
+  {
+   "w": "tiptoes",
+   "start": 4.083,
+   "end": 4.595,
+   "line": "l4"
+  },
+  {
+   "w": "even",
+   "start": 4.655,
+   "end": 4.927,
+   "line": "l5"
+  },
+  {
+   "w": "the",
+   "start": 4.927,
+   "end": 5.149,
+   "line": "l5"
+  },
+  {
+   "w": "mailman",
+   "start": 5.149,
+   "end": 5.569,
+   "line": "l5"
+  },
+  {
+   "w": "then",
+   "start": 5.669,
+   "end": 5.968,
+   "line": "l6"
+  },
+  {
+   "w": "grandpa",
+   "start": 5.968,
+   "end": 6.43,
+   "line": "l6"
+  },
+  {
+   "w": "sneezed",
+   "start": 6.43,
+   "end": 6.892,
+   "line": "l6"
+  },
+  {
+   "w": "ah-choo!",
+   "start": 7.833,
+   "end": 8.379,
+   "line": "sn"
+  },
+  {
+   "w": "and",
+   "start": 8.499,
+   "end": 8.691,
+   "line": "l7"
+  },
+  {
+   "w": "the",
+   "start": 8.691,
+   "end": 8.883,
+   "line": "l7"
+  },
+  {
+   "w": "duck",
+   "start": 8.883,
+   "end": 9.117,
+   "line": "l7"
+  },
+  {
+   "w": "squeaked",
+   "start": 9.117,
+   "end": 9.522,
+   "line": "l7"
+  }
+ ],
+ "cues": {
+  "milo": 2.657,
+  "tiptoe": 3.4010000000000002,
+  "mailman": 4.605,
+  "grandpa": 5.619,
+  "inhale": 6.942,
+  "choo": 8.029,
+  "duck": 8.449,
+  "eye": 8.883,
+  "squeak": 9.167000000000002,
+  "boom": 9.917000000000002,
+  "end": 10.92
+ }
+}
