@@ -1,0 +1,8 @@
+node_modules
+.cache
+out
+renders/frames
+*.log
+public/audio/stems/*.wav
+public/music/*.wav
+renders/*.mp4.tmp
