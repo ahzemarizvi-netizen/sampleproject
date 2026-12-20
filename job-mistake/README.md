@@ -4,7 +4,7 @@ The user's own story, turned into a finished Short in the `storytelling-proto/` 
 
 | File | What |
 |---|---|
-| `renders/job-mistake-1080x1920.mp4` | the finished video, 1080×1920, 30 fps, H.264 + AAC 48 kHz, −14 LUFS |
+| `renders/job-mistake-1080x1920.mp4` | the finished video: 1080×1920, 30 fps, 1058 frames, H.264 + AAC 48 kHz, −14.1 LUFS, peak −1.8 dBFS (verified; first and last frame match, SSIM 0.98) |
 | `renders/job-mistake-full-audio.mp3` | the finished mix on its own (voices + music + SFX) |
 | `docs/production-plan.md` | the full plan: VO with timestamps, movements, cameras, CapCut steps, SFX, captions, music, hook, loop, title/description/hashtags/pinned comment |
 | `src/data/timeline.json` | line and word timings, plus the freeze-frame window |
