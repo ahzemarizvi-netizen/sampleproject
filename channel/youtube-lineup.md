@@ -1,7 +1,7 @@
 # YouTube upload lineup: all finished Shorts
 
 This file covers 9 finished Shorts in 3 series. Each one has a title, a copy-ready description, tags (paste them into the YouTube **Tags** box) and a pinned comment.
-Replace the `[link]` placeholders with the real video links after each upload.
+No links are needed: every description stands on its own.
 
 | # | Series | Part | Length | Upload this file | Cover (thumbnail) | Captions file |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Replace the `[link]` placeholders with the real video links after each upload.
 
 Not for upload: `storytelling-proto/` (the 10-second style test).
 
-**Playlists:** make one playlist per series and link it in every part:
+**Playlists (optional):** one playlist per series:
 - "I Joined a Roblox Server With Just One Rule (Full Story)"
 - "The Boy Who Can Hear the Future (Full Story)"
 - "In This Town 💀"
@@ -63,9 +63,6 @@ The house had ONE rule: never open the front door after midnight.
 
 Would you have opened the door? 👇
 
-▶ Part 2: [link]
-▶ Full story playlist: [link]
-
 #roblox #robloxstory #horrorstory #scarystory #shorts
 
 —
@@ -78,7 +75,7 @@ Narration voice: Piper TTS · LibriTTS voice (CC BY 4.0). Music, sound design an
 roblox, roblox story, roblox horror, roblox horror story, one rule, just one rule, roblox server, horror story, scary story, creepypasta, 3am story, doppelganger, animated horror, 3d animation, storytime, mystery, plot twist, part 1, shorts
 ```
 
-**Pinned comment:** Would you have opened the door? 🚪 Part 2 is out 👉 [link]
+**Pinned comment:** Would you have opened the door? 🚪
 
 ### 2 · Part 2
 
@@ -98,10 +95,6 @@ The sender's username was exactly the same as mine.
 
 Would you open the bedroom door? 👇
 
-▶ Part 1: [link]
-▶ Part 3: [link]
-▶ Full story playlist: [link]
-
 #roblox #robloxstory #horrorstory #scarystory #shorts
 
 —
@@ -114,7 +107,7 @@ Narration voice: Piper TTS · LibriTTS voice (CC BY 4.0). Music, sound design an
 roblox, roblox story, roblox horror, roblox horror story, one rule, just one rule, part 2, roblox chat, same username, horror story, scary story, creepypasta, doppelganger, animated horror, 3d animation, storytime, mystery, vyrnox, shorts
 ```
 
-**Pinned comment:** Would you open the bedroom door? 🚪 Part 3 👉 [link]
+**Pinned comment:** Would you open the bedroom door? 🚪
 
 ### 3 · Part 3
 
@@ -135,11 +128,6 @@ So I broke the rule.
 
 Would you have opened the door? 👇
 
-▶ Part 1: [link]
-▶ Part 2: [link]
-▶ Part 4 (final): [link]
-▶ Full story playlist: [link]
-
 #roblox #robloxstory #horrorstory #scarystory #shorts
 
 —
@@ -152,7 +140,7 @@ Narration voice: Piper TTS · LibriTTS voice (CC BY 4.0). Music, sound design an
 roblox, roblox story, roblox horror, roblox horror story, one rule, just one rule, part 3, broke the rule, locked out, horror story, scary story, creepypasta, doppelganger, plot twist, animated horror, 3d animation, storytime, vyrnox, shorts
 ```
 
-**Pinned comment:** Wait… was the whisper in Part 1 him the whole time? 🚪 Final part 👉 [link]
+**Pinned comment:** Wait… was the whisper in Part 1 him the whole time? 🚪
 
 ### 4 · Part 4 (final part)
 
@@ -175,11 +163,6 @@ But there could only be one Alex.
 
 Would you ever join that server again? 👇
 
-▶ Part 1: [link]
-▶ Part 2: [link]
-▶ Part 3: [link]
-▶ Full story playlist: [link]
-
 #roblox #robloxstory #horrorstory #scarystory #shorts
 
 —
@@ -192,7 +175,7 @@ Narration voice: Piper TTS · LibriTTS voice (CC BY 4.0). Music, sound design an
 roblox, roblox story, roblox horror, roblox horror story, one rule, just one rule, final part, the end, respawn, reset, horror story, scary story, creepypasta, doppelganger, plot twist, animated horror, 3d animation, vyrnox, shorts
 ```
 
-**Pinned comment:** He left the server… but who said "hi Sam"? 👀 Thanks for watching the whole story. Watch it from Part 1 👉 [link]
+**Pinned comment:** He left the server… but who said "hi Sam"? 👀 Thanks for watching the whole story.
 
 ---
 
@@ -214,9 +197,6 @@ Then one night, a voice from ten seconds ahead tells him: don't turn around. �
 
 VYRNØX · The Boy Who Can Hear the Future · Part 1: "The Boy Who Could Hear Tomorrow"
 
-▶ Part 2: [link]
-▶ Full story playlist: [link]
-
 What would YOU do with 10 seconds of the future? 👇
 
 #shorts #animation #storytime #3danimation #scifi #mystery
@@ -231,7 +211,7 @@ Blocky-avatar style original series. Not affiliated with or endorsed by Roblox C
 the boy who can hear the future, hear the future, 10 seconds into the future, vyrnox, part 1, 3d animation, blocky animation, animated story, sci-fi short, mystery, time loop, superpower, don't turn around, cliffhanger, storytime, shorts
 ```
 
-**Pinned comment:** What would YOU do with 10 seconds of the future? ⏱️ Part 2 👉 [link]
+**Pinned comment:** What would YOU do with 10 seconds of the future? ⏱️
 
 ### 6 · Part 2: "The Static"
 
@@ -250,10 +230,6 @@ Then he heard glass breaking… ten seconds before the window cracked. 😨
 
 VYRNØX · The Boy Who Can Hear the Future · Part 2: "The Static"
 
-▶ Part 1: [link]
-▶ Part 3 (final): [link]
-▶ Full story playlist: [link]
-
 Who do you think the voice is? 👇
 
 #shorts #animation #storytime #3danimation #horror #mystery
@@ -268,7 +244,7 @@ Blocky-avatar style original series. Not affiliated with or endorsed by Roblox C
 the boy who can hear the future, hear the future, the static, vyrnox, part 2, 3d animation, blocky animation, animated horror, horror short, sci-fi, mystery, signal lost, window crack, cliffhanger, storytime, shorts
 ```
 
-**Pinned comment:** "It's not after you. It's after m—" 👀 Who is it after? Final part 👉 [link]
+**Pinned comment:** "It's not after you. It's after m—" 👀 Who is it after?
 
 ### 7 · Part 3 (final): "The Last 10 Seconds"
 
@@ -288,10 +264,6 @@ Now the signal is back. And so is the Static.
 VYRNØX · The Boy Who Can Hear the Future · Part 3: "The Last 10 Seconds" (final part)
 Thanks for watching the whole story. 🙏
 
-▶ Part 1: [link]
-▶ Part 2: [link]
-▶ Full story playlist: [link]
-
 Would you have turned it off? 👇
 
 #shorts #animation #storytime #3danimation #horror #mystery
@@ -306,7 +278,7 @@ Blocky-avatar style original series. Not affiliated with or endorsed by Roblox C
 the boy who can hear the future, hear the future, the last 10 seconds, the static, vyrnox, final part, 3d animation, blocky animation, animated horror, sci-fi, mystery, emotional ending, sacrifice, storytime, shorts
 ```
 
-**Pinned comment:** Would you have turned it off? 📻 Thanks for watching all 3 parts. Start from Part 1 👉 [link]
+**Pinned comment:** Would you have turned it off? 📻 Thanks for watching all 3 parts.
 
 ---
 
@@ -329,8 +301,6 @@ By Friday we had an agenda, snacks, and a guy named Greg taking minutes.
 Nobody knows who invited Greg. 🤨
 
 Would you join the Snack Club? Comment YES or NO 👇
-
-▶ More In This Town: [playlist link]
 
 #roblox #robloxstory #inthistown #shorts #funny
 
@@ -363,8 +333,6 @@ A customer asked where the eggs were. I said: "In the chicken." 🐔
 Then I ate the stock. On my lunch break. 🥲
 
 Would YOU work for experience instead of money? Comment YES or NO 👇
-
-▶ More In This Town: [playlist link]
 
 #roblox #robloxstory #inthistown #shorts #funny
 
