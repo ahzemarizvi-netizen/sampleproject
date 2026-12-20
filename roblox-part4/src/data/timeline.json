@@ -1,0 +1,844 @@
+{
+ "fps": 30,
+ "duration": 60.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Locked Out",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": 2,
+   "title": "No Way Back In",
+   "start": 5,
+   "end": 12
+  },
+  {
+   "id": 3,
+   "title": "The Spawn Point",
+   "start": 12,
+   "end": 20
+  },
+  {
+   "id": 4,
+   "title": "It Follows",
+   "start": 20,
+   "end": 28
+  },
+  {
+   "id": 5,
+   "title": "Reset",
+   "start": 28,
+   "end": 36
+  },
+  {
+   "id": 6,
+   "title": "Only One Alex",
+   "start": 36,
+   "end": 44
+  },
+  {
+   "id": 7,
+   "title": "Static",
+   "start": 44,
+   "end": 52
+  },
+  {
+   "id": 8,
+   "title": "The End",
+   "start": 52,
+   "end": 60
+  }
+ ],
+ "lines": [
+  {
+   "id": "1_0",
+   "scene": 1,
+   "start": 0.4,
+   "end": 2.095,
+   "text": "I was locked out of my own house.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.4,
+     "e": 0.556,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 0.556,
+     "e": 0.757,
+     "hot": false
+    },
+    {
+     "w": "locked",
+     "s": 0.757,
+     "e": 1.091,
+     "hot": true
+    },
+    {
+     "w": "out",
+     "s": 1.091,
+     "e": 1.292,
+     "hot": true
+    },
+    {
+     "w": "of",
+     "s": 1.292,
+     "e": 1.448,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 1.448,
+     "e": 1.604,
+     "hot": false
+    },
+    {
+     "w": "own",
+     "s": 1.604,
+     "e": 1.805,
+     "hot": false
+    },
+    {
+     "w": "house.",
+     "s": 1.805,
+     "e": 2.095,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "1_1",
+   "scene": 1,
+   "start": 2.445,
+   "end": 3.978,
+   "text": "And nobody knew my name.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 2.445,
+     "e": 2.705,
+     "hot": false
+    },
+    {
+     "w": "nobody",
+     "s": 2.705,
+     "e": 3.139,
+     "hot": false
+    },
+    {
+     "w": "knew",
+     "s": 3.139,
+     "e": 3.457,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 3.457,
+     "e": 3.66,
+     "hot": false
+    },
+    {
+     "w": "name.",
+     "s": 3.66,
+     "e": 3.978,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "2_0",
+   "scene": 2,
+   "start": 5.3,
+   "end": 7.073,
+   "text": "I tried the door… locked.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 5.3,
+     "e": 5.477,
+     "hot": false
+    },
+    {
+     "w": "tried",
+     "s": 5.477,
+     "e": 5.807,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 5.807,
+     "e": 6.034,
+     "hot": false
+    },
+    {
+     "w": "door…",
+     "s": 6.034,
+     "e": 6.693,
+     "hot": false
+    },
+    {
+     "w": "locked.",
+     "s": 6.693,
+     "e": 7.073,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "2_1",
+   "scene": 2,
+   "start": 7.973,
+   "end": 9.688,
+   "text": "And the window… was empty.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 7.973,
+     "e": 8.191,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 8.191,
+     "e": 8.41,
+     "hot": false
+    },
+    {
+     "w": "window…",
+     "s": 8.41,
+     "e": 9.154,
+     "hot": false
+    },
+    {
+     "w": "was",
+     "s": 9.154,
+     "e": 9.372,
+     "hot": false
+    },
+    {
+     "w": "empty.",
+     "s": 9.372,
+     "e": 9.688,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "3_0",
+   "scene": 3,
+   "start": 12.4,
+   "end": 13.189,
+   "text": "Then I saw it.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Then",
+     "s": 12.4,
+     "e": 12.655,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 12.655,
+     "e": 12.818,
+     "hot": false
+    },
+    {
+     "w": "saw",
+     "s": 12.818,
+     "e": 13.027,
+     "hot": false
+    },
+    {
+     "w": "it.",
+     "s": 13.027,
+     "e": 13.189,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "3_1",
+   "scene": 3,
+   "start": 13.689,
+   "end": 16.335,
+   "text": "The spawn point… where I first joined the game.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "The",
+     "s": 13.689,
+     "e": 13.887,
+     "hot": false
+    },
+    {
+     "w": "spawn",
+     "s": 13.887,
+     "e": 14.173,
+     "hot": true
+    },
+    {
+     "w": "point…",
+     "s": 14.173,
+     "e": 14.459,
+     "hot": true
+    },
+    {
+     "w": "where",
+     "s": 14.459,
+     "e": 15.125,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 15.125,
+     "e": 15.279,
+     "hot": false
+    },
+    {
+     "w": "first",
+     "s": 15.279,
+     "e": 15.565,
+     "hot": false
+    },
+    {
+     "w": "joined",
+     "s": 15.565,
+     "e": 15.895,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 15.895,
+     "e": 16.093,
+     "hot": false
+    },
+    {
+     "w": "game.",
+     "s": 16.093,
+     "e": 16.335,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "4_0",
+   "scene": 4,
+   "start": 20.3,
+   "end": 21.925,
+   "text": "Behind me, the front door opened.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "Behind",
+     "s": 20.3,
+     "e": 20.648,
+     "hot": false
+    },
+    {
+     "w": "me,",
+     "s": 20.648,
+     "e": 20.811,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 20.811,
+     "e": 21.02,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 21.02,
+     "e": 21.321,
+     "hot": false
+    },
+    {
+     "w": "door",
+     "s": 21.321,
+     "e": 21.577,
+     "hot": false
+    },
+    {
+     "w": "opened.",
+     "s": 21.577,
+     "e": 21.925,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "4_1",
+   "scene": 4,
+   "start": 22.525,
+   "end": 24.023,
+   "text": "‘Where are you going, Alex?’",
+   "style": "own_voice",
+   "words": [
+    {
+     "w": "‘Where",
+     "s": 22.525,
+     "e": 22.879,
+     "hot": false
+    },
+    {
+     "w": "are",
+     "s": 22.879,
+     "e": 23.124,
+     "hot": false
+    },
+    {
+     "w": "you",
+     "s": 23.124,
+     "e": 23.369,
+     "hot": false
+    },
+    {
+     "w": "going,",
+     "s": 23.369,
+     "e": 23.723,
+     "hot": false
+    },
+    {
+     "w": "Alex?’",
+     "s": 23.723,
+     "e": 24.023,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "5_0",
+   "scene": 5,
+   "start": 28.3,
+   "end": 31.4,
+   "text": "If I respawned… the game would give me back my name.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "If",
+     "s": 28.3,
+     "e": 28.466,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 28.466,
+     "e": 28.631,
+     "hot": false
+    },
+    {
+     "w": "respawned…",
+     "s": 28.631,
+     "e": 29.128,
+     "hot": true
+    },
+    {
+     "w": "the",
+     "s": 29.128,
+     "e": 29.341,
+     "hot": false
+    },
+    {
+     "w": "game",
+     "s": 29.341,
+     "e": 29.981,
+     "hot": false
+    },
+    {
+     "w": "would",
+     "s": 29.981,
+     "e": 30.288,
+     "hot": false
+    },
+    {
+     "w": "give",
+     "s": 30.288,
+     "e": 30.549,
+     "hot": false
+    },
+    {
+     "w": "me",
+     "s": 30.549,
+     "e": 30.714,
+     "hot": false
+    },
+    {
+     "w": "back",
+     "s": 30.714,
+     "e": 30.974,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 30.974,
+     "e": 31.14,
+     "hot": false
+    },
+    {
+     "w": "name.",
+     "s": 31.14,
+     "e": 31.4,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "5_1",
+   "scene": 5,
+   "start": 31.85,
+   "end": 32.85,
+   "text": "So I pressed reset.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "So",
+     "s": 31.85,
+     "e": 32.009,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 32.009,
+     "e": 32.168,
+     "hot": false
+    },
+    {
+     "w": "pressed",
+     "s": 32.168,
+     "e": 32.555,
+     "hot": false
+    },
+    {
+     "w": "reset.",
+     "s": 32.555,
+     "e": 32.85,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "6_0",
+   "scene": 6,
+   "start": 36.9,
+   "end": 38.917,
+   "text": "I came back… with my name.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 36.9,
+     "e": 37.098,
+     "hot": false
+    },
+    {
+     "w": "came",
+     "s": 37.098,
+     "e": 37.408,
+     "hot": false
+    },
+    {
+     "w": "back…",
+     "s": 37.408,
+     "e": 37.718,
+     "hot": false
+    },
+    {
+     "w": "with",
+     "s": 37.718,
+     "e": 38.409,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 38.409,
+     "e": 38.607,
+     "hot": false
+    },
+    {
+     "w": "name.",
+     "s": 38.607,
+     "e": 38.917,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "6_1",
+   "scene": 6,
+   "start": 39.517,
+   "end": 41.235,
+   "text": "But there could only be one Alex.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "But",
+     "s": 39.517,
+     "e": 39.729,
+     "hot": false
+    },
+    {
+     "w": "there",
+     "s": 39.729,
+     "e": 40.035,
+     "hot": false
+    },
+    {
+     "w": "could",
+     "s": 40.035,
+     "e": 40.341,
+     "hot": false
+    },
+    {
+     "w": "only",
+     "s": 40.341,
+     "e": 40.6,
+     "hot": false
+    },
+    {
+     "w": "be",
+     "s": 40.6,
+     "e": 40.764,
+     "hot": false
+    },
+    {
+     "w": "one",
+     "s": 40.764,
+     "e": 40.976,
+     "hot": true
+    },
+    {
+     "w": "Alex.",
+     "s": 40.976,
+     "e": 41.235,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "7_0",
+   "scene": 7,
+   "start": 44.5,
+   "end": 45.289,
+   "text": "‘Welcome… home…’",
+   "style": "own_glitch",
+   "words": [
+    {
+     "w": "‘Welcome…",
+     "s": 44.5,
+     "e": 44.883,
+     "hot": true
+    },
+    {
+     "w": "home…",
+     "s": 44.883,
+     "e": 45.131,
+     "hot": true
+    },
+    {
+     "w": "’",
+     "s": 45.131,
+     "e": 45.289,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "id": "7_1",
+   "scene": 7,
+   "start": 46.039,
+   "end": 48.082,
+   "text": "The other me broke apart into static.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "The",
+     "s": 46.039,
+     "e": 46.266,
+     "hot": false
+    },
+    {
+     "w": "other",
+     "s": 46.266,
+     "e": 46.594,
+     "hot": false
+    },
+    {
+     "w": "me",
+     "s": 46.594,
+     "e": 46.77,
+     "hot": false
+    },
+    {
+     "w": "broke",
+     "s": 46.77,
+     "e": 47.098,
+     "hot": false
+    },
+    {
+     "w": "apart",
+     "s": 47.098,
+     "e": 47.426,
+     "hot": false
+    },
+    {
+     "w": "into",
+     "s": 47.426,
+     "e": 47.704,
+     "hot": false
+    },
+    {
+     "w": "static.",
+     "s": 47.704,
+     "e": 48.082,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "7_2",
+   "scene": 7,
+   "start": 48.532,
+   "end": 49.763,
+   "text": "And the house went dark.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "And",
+     "s": 48.532,
+     "e": 48.741,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 48.741,
+     "e": 48.95,
+     "hot": false
+    },
+    {
+     "w": "house",
+     "s": 48.95,
+     "e": 49.252,
+     "hot": false
+    },
+    {
+     "w": "went",
+     "s": 49.252,
+     "e": 49.508,
+     "hot": false
+    },
+    {
+     "w": "dark.",
+     "s": 49.508,
+     "e": 49.763,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "id": "8_0",
+   "scene": 8,
+   "start": 52.4,
+   "end": 55.125,
+   "text": "I left the server… and I never joined it again.",
+   "style": "narration",
+   "words": [
+    {
+     "w": "I",
+     "s": 52.4,
+     "e": 52.555,
+     "hot": false
+    },
+    {
+     "w": "left",
+     "s": 52.555,
+     "e": 52.798,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 52.798,
+     "e": 52.997,
+     "hot": false
+    },
+    {
+     "w": "server…",
+     "s": 52.997,
+     "e": 53.329,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 53.329,
+     "e": 53.908,
+     "hot": false
+    },
+    {
+     "w": "I",
+     "s": 53.908,
+     "e": 54.063,
+     "hot": false
+    },
+    {
+     "w": "never",
+     "s": 54.063,
+     "e": 54.351,
+     "hot": true
+    },
+    {
+     "w": "joined",
+     "s": 54.351,
+     "e": 54.683,
+     "hot": false
+    },
+    {
+     "w": "it",
+     "s": 54.683,
+     "e": 54.837,
+     "hot": false
+    },
+    {
+     "w": "again.",
+     "s": 54.837,
+     "e": 55.125,
+     "hot": false
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "s2_rattle": 5.45,
+  "s2_lock": 6.516,
+  "s2_window": 7.873,
+  "s3_beam": 12.6,
+  "s3_walk": 14.809,
+  "s4_open": 21.375,
+  "s4_speak": 22.525,
+  "s4_run": 24.273,
+  "s4_arrive": 26.9,
+  "s5_dialog": 29.964,
+  "s5_yes": 32.47,
+  "s5_reset": 32.8,
+  "s6_respawn": 36.3,
+  "s6_join": 36.75,
+  "s6_name": 38.239,
+  "s6_dup": 40.567,
+  "s7_speak": 44.5,
+  "s7_break": 45.639,
+  "s7_dark1": 49.082,
+  "s7_dark2": 49.482,
+  "s7_door": 50.013,
+  "s8_leave": 52.95,
+  "s8_left": 54.375,
+  "s8_join": 56.7,
+  "s8_hi": 57.7,
+  "black": 59.35
+ }
+}

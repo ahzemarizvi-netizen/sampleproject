@@ -1,0 +1,43 @@
+{
+ "voice": {
+  "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx",
+  "speaker": 846,
+  "length_scale": 1.0,
+  "noise_scale": 0.6,
+  "noise_w": 0.75
+ },
+ "scenes": [
+  { "id": 1, "title": "Locked Out", "start": 0, "end": 5, "lines": [
+   { "text": "I was locked out of my own house.", "at": 0.4, "emph": ["LOCKED", "OUT"] },
+   { "text": "And nobody knew my name.", "gap": 0.35, "emph": ["NAME"] }
+  ]},
+  { "id": 2, "title": "No Way Back In", "start": 5, "end": 12, "lines": [
+   { "text": "I tried the door… locked.", "tts": "I tried the door... Locked.", "at": 5.3, "emph": ["LOCKED"] },
+   { "text": "And the window… was empty.", "tts": "And the window... was empty.", "gap": 0.9, "emph": ["EMPTY"] }
+  ]},
+  { "id": 3, "title": "The Spawn Point", "start": 12, "end": 20, "lines": [
+   { "text": "Then I saw it.", "at": 12.4 },
+   { "text": "The spawn point… where I first joined the game.", "tts": "The spawn point... where I first joined the game.", "gap": 0.5, "emph": ["SPAWN", "POINT"] }
+  ]},
+  { "id": 4, "title": "It Follows", "start": 20, "end": 28, "lines": [
+   { "text": "Behind me, the front door opened.", "at": 20.3, "emph": ["OPENED"] },
+   { "text": "‘Where are you going, Alex?’", "tts": "Where are you going, Alex?", "gap": 0.6, "style": "own_voice", "emph": ["ALEX"] }
+  ]},
+  { "id": 5, "title": "Reset", "start": 28, "end": 36, "lines": [
+   { "text": "If I respawned… the game would give me back my name.", "tts": "If I respawned... the game would give me back my name.", "at": 28.3, "emph": ["RESPAWNED", "NAME"] },
+   { "text": "So I pressed reset.", "gap": 0.45, "emph": ["RESET"] }
+  ]},
+  { "id": 6, "title": "Only One Alex", "start": 36, "end": 44, "lines": [
+   { "text": "I came back… with my name.", "tts": "I came back... with my name.", "at": 36.9, "emph": ["NAME"] },
+   { "text": "But there could only be one Alex.", "gap": 0.6, "emph": ["ONE", "ALEX"] }
+  ]},
+  { "id": 7, "title": "Static", "start": 44, "end": 52, "lines": [
+   { "text": "‘Welcome… home…’", "tts": "Welcome home.", "at": 44.5, "style": "own_glitch", "reuse": "../roblox-shorts-studio/public/audio/vo/6_6.wav", "emph": ["WELCOME", "HOME"] },
+   { "text": "The other me broke apart into static.", "gap": 0.75, "emph": ["STATIC"] },
+   { "text": "And the house went dark.", "gap": 0.45, "emph": ["DARK"] }
+  ]},
+  { "id": 8, "title": "The End", "start": 52, "end": 60, "lines": [
+   { "text": "I left the server… and I never joined it again.", "tts": "I left the server... and I never joined it again.", "at": 52.4, "emph": ["NEVER"] }
+  ]}
+ ]
+}
