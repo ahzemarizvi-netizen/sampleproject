@@ -1,6 +1,17 @@
-# "Business meeting" — finished audio (42.8 s)
+# "Business meeting" — finished Short (42.8 s)
 
-Audio only (the user asked for no video this time).
+**Video:** `renders/snack-club-1080x1920.mp4` — 1080×1920, 30 fps, 1283 frames, H.264 High + AAC 48 kHz, −14.1 LUFS, peak −1.6 dBFS
+(verified with `npm run verify`: no black or frozen segments). Every shot is real-time 3D (Remotion + three.js), cut every 0.5–2 s,
+one-word lime captions from `src/data/timeline.json`, same style as `storytelling-proto/`.
+
+Sets: school street (marquee: WELCOME BACK! → HAPPY TUESDAY!), tiled school bathroom (sink, stalls, door clock, AGENDA whiteboard,
+bucket table), locker hallway (door sign BOYS → BUSINESS MEETING IN PROGRESS → SNACK CLUB HQ, IT'S FRIDAY! banner).
+Cast: Milo (chips, shades, VP badge, trophy), the janitor (mop), Greg (clipboard + pencil), the principal, four kids, two neighbours.
+Staging and cameras per phrase: `src/direct.ts`; sets: `src/World.tsx`.
+
+`npm run stills -- 1,5,9 out/s` previews frames, `npm run render && npm run finalize && npm run verify` rebuilds the video.
+
+## Audio
 
 | File | What |
 |---|---|
