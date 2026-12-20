@@ -1,0 +1,774 @@
+{
+ "fps": 30,
+ "duration": 60.0,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Previously",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": 2,
+   "title": "One Bar",
+   "start": 7,
+   "end": 17
+  },
+  {
+   "id": 3,
+   "title": "Through the Door",
+   "start": 17,
+   "end": 29
+  },
+  {
+   "id": 4,
+   "title": "Ten Seconds",
+   "start": 29,
+   "end": 41
+  },
+  {
+   "id": 5,
+   "title": "Power Off",
+   "start": 41,
+   "end": 53
+  },
+  {
+   "id": 6,
+   "title": "Right On Time",
+   "start": 53,
+   "end": 60
+  }
+ ],
+ "lines": [
+  {
+   "id": "x0",
+   "scene": 1,
+   "voice": "mystery",
+   "style": "near",
+   "start": 0.3,
+   "end": 3.63,
+   "text": "“Alex… it’s not after you. It’s after m—”",
+   "words": [
+    {
+     "w": "“Alex…",
+     "s": 0.3,
+     "e": 0.706,
+     "hot": 0
+    },
+    {
+     "w": "it’s",
+     "s": 0.706,
+     "e": 1.038,
+     "hot": 0
+    },
+    {
+     "w": "not",
+     "s": 1.038,
+     "e": 1.749,
+     "hot": 2
+    },
+    {
+     "w": "after",
+     "s": 1.749,
+     "e": 2.229,
+     "hot": 0
+    },
+    {
+     "w": "you.",
+     "s": 2.229,
+     "e": 2.561,
+     "hot": 0
+    },
+    {
+     "w": "It’s",
+     "s": 2.561,
+     "e": 2.893,
+     "hot": 0
+    },
+    {
+     "w": "after",
+     "s": 2.893,
+     "e": 3.372,
+     "hot": 0
+    },
+    {
+     "w": "m—”",
+     "s": 3.372,
+     "e": 3.63,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "scene": 1,
+   "voice": "narr",
+   "style": "narration",
+   "start": 4.03,
+   "end": 5.203,
+   "text": "Then the voice went silent.",
+   "words": [
+    {
+     "w": "Then",
+     "s": 4.03,
+     "e": 4.249,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 4.249,
+     "e": 4.428,
+     "hot": 0
+    },
+    {
+     "w": "voice",
+     "s": 4.428,
+     "e": 4.686,
+     "hot": 0
+    },
+    {
+     "w": "went",
+     "s": 4.686,
+     "e": 4.905,
+     "hot": 0
+    },
+    {
+     "w": "silent.",
+     "s": 4.905,
+     "e": 5.203,
+     "hot": 2
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "scene": 2,
+   "voice": "narr",
+   "style": "narration",
+   "start": 7.3,
+   "end": 8.716,
+   "text": "He ran back to his room.",
+   "words": [
+    {
+     "w": "He",
+     "s": 7.3,
+     "e": 7.484,
+     "hot": 0
+    },
+    {
+     "w": "ran",
+     "s": 7.484,
+     "e": 7.72,
+     "hot": 2
+    },
+    {
+     "w": "back",
+     "s": 7.72,
+     "e": 8.008,
+     "hot": 0
+    },
+    {
+     "w": "to",
+     "s": 8.008,
+     "e": 8.192,
+     "hot": 0
+    },
+    {
+     "w": "his",
+     "s": 8.192,
+     "e": 8.428,
+     "hot": 0
+    },
+    {
+     "w": "room.",
+     "s": 8.428,
+     "e": 8.716,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "scene": 2,
+   "voice": "mystery",
+   "style": "future",
+   "start": 11.7,
+   "end": 16.278,
+   "text": "“It’s after me… my voice. Every time you hear me, it finds you.”",
+   "words": [
+    {
+     "w": "“It’s",
+     "s": 11.7,
+     "e": 11.966,
+     "hot": 0
+    },
+    {
+     "w": "after",
+     "s": 11.966,
+     "e": 12.351,
+     "hot": 0
+    },
+    {
+     "w": "me…",
+     "s": 12.351,
+     "e": 12.938,
+     "hot": 2
+    },
+    {
+     "w": "my",
+     "s": 12.938,
+     "e": 13.145,
+     "hot": 0
+    },
+    {
+     "w": "voice.",
+     "s": 13.145,
+     "e": 13.53,
+     "hot": 2
+    },
+    {
+     "w": "Every",
+     "s": 13.53,
+     "e": 14.295,
+     "hot": 0
+    },
+    {
+     "w": "time",
+     "s": 14.295,
+     "e": 14.621,
+     "hot": 0
+    },
+    {
+     "w": "you",
+     "s": 14.621,
+     "e": 14.887,
+     "hot": 0
+    },
+    {
+     "w": "hear",
+     "s": 14.887,
+     "e": 15.213,
+     "hot": 0
+    },
+    {
+     "w": "me,",
+     "s": 15.213,
+     "e": 15.42,
+     "hot": 0
+    },
+    {
+     "w": "it",
+     "s": 15.42,
+     "e": 15.627,
+     "hot": 0
+    },
+    {
+     "w": "finds",
+     "s": 15.627,
+     "e": 16.012,
+     "hot": 1
+    },
+    {
+     "w": "you.”",
+     "s": 16.012,
+     "e": 16.278,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "scene": 3,
+   "voice": "narr",
+   "style": "narration",
+   "start": 17.3,
+   "end": 20.559,
+   "text": "The Static wasn’t hunting Alex. It was hunting the future.",
+   "words": [
+    {
+     "w": "The",
+     "s": 17.3,
+     "e": 17.512,
+     "hot": 0
+    },
+    {
+     "w": "Static",
+     "s": 17.512,
+     "e": 17.866,
+     "hot": 0
+    },
+    {
+     "w": "wasn’t",
+     "s": 17.866,
+     "e": 18.173,
+     "hot": 0
+    },
+    {
+     "w": "hunting",
+     "s": 18.173,
+     "e": 18.574,
+     "hot": 2
+    },
+    {
+     "w": "Alex.",
+     "s": 18.574,
+     "e": 18.834,
+     "hot": 0
+    },
+    {
+     "w": "It",
+     "s": 18.834,
+     "e": 19.379,
+     "hot": 0
+    },
+    {
+     "w": "was",
+     "s": 19.379,
+     "e": 19.591,
+     "hot": 0
+    },
+    {
+     "w": "hunting",
+     "s": 19.591,
+     "e": 19.993,
+     "hot": 2
+    },
+    {
+     "w": "the",
+     "s": 19.993,
+     "e": 20.205,
+     "hot": 0
+    },
+    {
+     "w": "future.",
+     "s": 20.205,
+     "e": 20.559,
+     "hot": 1
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "scene": 3,
+   "voice": "mystery",
+   "style": "near",
+   "start": 23.4,
+   "end": 25.73,
+   "text": "“It can’t follow what you can’t hear.”",
+   "words": [
+    {
+     "w": "“It",
+     "s": 23.4,
+     "e": 23.582,
+     "hot": 0
+    },
+    {
+     "w": "can’t",
+     "s": 23.582,
+     "e": 23.868,
+     "hot": 0
+    },
+    {
+     "w": "follow",
+     "s": 23.868,
+     "e": 24.258,
+     "hot": 0
+    },
+    {
+     "w": "what",
+     "s": 24.258,
+     "e": 24.924,
+     "hot": 0
+    },
+    {
+     "w": "you",
+     "s": 24.924,
+     "e": 25.158,
+     "hot": 0
+    },
+    {
+     "w": "can’t",
+     "s": 25.158,
+     "e": 25.444,
+     "hot": 0
+    },
+    {
+     "w": "hear.”",
+     "s": 25.444,
+     "e": 25.73,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "scene": 4,
+   "voice": "mystery",
+   "style": "future",
+   "start": 30.4,
+   "end": 33.3,
+   "text": "“Turn me off, Alex. You’ll never hear me again.”",
+   "words": [
+    {
+     "w": "“Turn",
+     "s": 30.4,
+     "e": 30.692,
+     "hot": 0
+    },
+    {
+     "w": "me",
+     "s": 30.692,
+     "e": 30.877,
+     "hot": 0
+    },
+    {
+     "w": "off,",
+     "s": 30.877,
+     "e": 31.116,
+     "hot": 1
+    },
+    {
+     "w": "Alex.",
+     "s": 31.116,
+     "e": 31.408,
+     "hot": 0
+    },
+    {
+     "w": "You’ll",
+     "s": 31.408,
+     "e": 32.133,
+     "hot": 0
+    },
+    {
+     "w": "never",
+     "s": 32.133,
+     "e": 32.478,
+     "hot": 2
+    },
+    {
+     "w": "hear",
+     "s": 32.478,
+     "e": 32.769,
+     "hot": 0
+    },
+    {
+     "w": "me",
+     "s": 32.769,
+     "e": 32.955,
+     "hot": 0
+    },
+    {
+     "w": "again.”",
+     "s": 32.955,
+     "e": 33.3,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "scene": 4,
+   "voice": "narr",
+   "style": "narration",
+   "start": 34.0,
+   "end": 36.519,
+   "text": "Ten seconds to give up the best thing he ever had.",
+   "words": [
+    {
+     "w": "Ten",
+     "s": 34.0,
+     "e": 34.204,
+     "hot": 1
+    },
+    {
+     "w": "seconds",
+     "s": 34.204,
+     "e": 34.59,
+     "hot": 1
+    },
+    {
+     "w": "to",
+     "s": 34.59,
+     "e": 34.749,
+     "hot": 0
+    },
+    {
+     "w": "give",
+     "s": 34.749,
+     "e": 34.999,
+     "hot": 0
+    },
+    {
+     "w": "up",
+     "s": 34.999,
+     "e": 35.157,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 35.157,
+     "e": 35.362,
+     "hot": 0
+    },
+    {
+     "w": "best",
+     "s": 35.362,
+     "e": 35.611,
+     "hot": 2
+    },
+    {
+     "w": "thing",
+     "s": 35.611,
+     "e": 35.906,
+     "hot": 0
+    },
+    {
+     "w": "he",
+     "s": 35.906,
+     "e": 36.065,
+     "hot": 0
+    },
+    {
+     "w": "ever",
+     "s": 36.065,
+     "e": 36.315,
+     "hot": 0
+    },
+    {
+     "w": "had.",
+     "s": 36.315,
+     "e": 36.519,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 43.8,
+   "end": 46.258,
+   "text": "For the first time… the future didn’t happen.",
+   "words": [
+    {
+     "w": "For",
+     "s": 43.8,
+     "e": 43.999,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 43.999,
+     "e": 44.198,
+     "hot": 0
+    },
+    {
+     "w": "first",
+     "s": 44.198,
+     "e": 44.485,
+     "hot": 2
+    },
+    {
+     "w": "time…",
+     "s": 44.485,
+     "e": 44.728,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 44.728,
+     "e": 45.307,
+     "hot": 0
+    },
+    {
+     "w": "future",
+     "s": 45.307,
+     "e": 45.639,
+     "hot": 0
+    },
+    {
+     "w": "didn’t",
+     "s": 45.639,
+     "e": 45.926,
+     "hot": 1
+    },
+    {
+     "w": "happen.",
+     "s": 45.926,
+     "e": 46.258,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "scene": 5,
+   "voice": "narr",
+   "style": "narration",
+   "start": 47.6,
+   "end": 49.421,
+   "text": "And the Static had nothing left to follow.",
+   "words": [
+    {
+     "w": "And",
+     "s": 47.6,
+     "e": 47.778,
+     "hot": 0
+    },
+    {
+     "w": "the",
+     "s": 47.778,
+     "e": 47.956,
+     "hot": 0
+    },
+    {
+     "w": "Static",
+     "s": 47.956,
+     "e": 48.253,
+     "hot": 0
+    },
+    {
+     "w": "had",
+     "s": 48.253,
+     "e": 48.431,
+     "hot": 0
+    },
+    {
+     "w": "nothing",
+     "s": 48.431,
+     "e": 48.768,
+     "hot": 2
+    },
+    {
+     "w": "left",
+     "s": 48.768,
+     "e": 48.986,
+     "hot": 0
+    },
+    {
+     "w": "to",
+     "s": 48.986,
+     "e": 49.124,
+     "hot": 0
+    },
+    {
+     "w": "follow.",
+     "s": 49.124,
+     "e": 49.421,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "scene": 6,
+   "voice": "mom",
+   "style": "room",
+   "start": 54.6,
+   "end": 55.862,
+   "text": "“Alex! Dinner’s ready!”",
+   "words": [
+    {
+     "w": "“Alex!",
+     "s": 54.6,
+     "e": 54.939,
+     "hot": 0
+    },
+    {
+     "w": "Dinner’s",
+     "s": 54.939,
+     "e": 55.462,
+     "hot": 2
+    },
+    {
+     "w": "ready!”",
+     "s": 55.462,
+     "e": 55.862,
+     "hot": 0
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "scene": 6,
+   "voice": "narr",
+   "style": "narration",
+   "start": 56.362,
+   "end": 58.588,
+   "text": "And this time… he heard it right on time.",
+   "words": [
+    {
+     "w": "And",
+     "s": 56.362,
+     "e": 56.549,
+     "hot": 0
+    },
+    {
+     "w": "this",
+     "s": 56.549,
+     "e": 56.777,
+     "hot": 0
+    },
+    {
+     "w": "time…",
+     "s": 56.777,
+     "e": 57.005,
+     "hot": 0
+    },
+    {
+     "w": "he",
+     "s": 57.005,
+     "e": 57.53,
+     "hot": 0
+    },
+    {
+     "w": "heard",
+     "s": 57.53,
+     "e": 57.8,
+     "hot": 0
+    },
+    {
+     "w": "it",
+     "s": 57.8,
+     "e": 57.945,
+     "hot": 0
+    },
+    {
+     "w": "right",
+     "s": 57.945,
+     "e": 58.215,
+     "hot": 1
+    },
+    {
+     "w": "on",
+     "s": 58.215,
+     "e": 58.36,
+     "hot": 1
+    },
+    {
+     "w": "time.",
+     "s": 58.36,
+     "e": 58.588,
+     "hot": 1
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "recapCut": 3.38,
+  "turn": 4.15,
+  "now": 5.0,
+  "doorShut": 9.95,
+  "signal": 11.0,
+  "phase": 19.8,
+  "reachFuture": 29.4,
+  "reach": 39.4,
+  "off": 38.85,
+  "collapse": 41.5,
+  "lightsOn": 45.0,
+  "momDoor": 53.45,
+  "momVoice": 54.6,
+  "black": 59.55
+ }
+}

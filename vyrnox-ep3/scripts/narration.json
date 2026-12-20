@@ -1,0 +1,34 @@
+{
+ "voices": {
+  "narr": { "speaker": 846, "length_scale": 0.95 },
+  "mystery": { "speaker": 342, "length_scale": 1.2 },
+  "mom": { "speaker": 9, "length_scale": 1.0 }
+ },
+ "voice": { "model": ".cache/voices/en-us-libritts-high/en-us-libritts-high.onnx", "noise_scale": 0.6, "noise_w": 0.75 },
+ "scenes": [
+  { "id": 1, "title": "Previously", "start": 0, "end": 7, "lines": [
+   { "id": "x0", "voice": "mystery", "style": "near", "text": "“Alex… it’s not after you. It’s after m—”", "reuse": "../vyrnox-ep2/public/audio/vo/x4.wav", "reuse_durations": "../vyrnox-ep2/scripts/vo_durations.json", "reuse_id": "x4", "at": 0.3, "emph2": ["NOT"] },
+   { "id": "n1", "text": "Then the voice went silent.", "gap": 0.4, "emph2": ["SILENT."] }
+  ]},
+  { "id": 2, "title": "One Bar", "start": 7, "end": 17, "lines": [
+   { "id": "n2", "text": "He ran back to his room.", "at": 7.3, "emph2": ["RAN"] },
+   { "id": "x1", "voice": "mystery", "style": "future", "text": "“It’s after me… my voice. Every time you hear me, it finds you.”", "tts": "It's after me... my voice... Every time you hear me, it finds you.", "at": 11.7, "emph": ["FINDS"], "emph2": ["ME…", "VOICE."] }
+  ]},
+  { "id": 3, "title": "Through the Door", "start": 17, "end": 29, "lines": [
+   { "id": "n3", "text": "The Static wasn’t hunting Alex. It was hunting the future.", "tts": "The Static wasn't hunting Alex... It was hunting the future.", "at": 17.3, "emph": ["FUTURE."], "emph2": ["HUNTING"] },
+   { "id": "x2", "voice": "mystery", "style": "near", "text": "“It can’t follow what you can’t hear.”", "tts": "It can't follow... what you can't hear.", "at": 23.4, "emph2": ["FOLLOW…", "HEAR.”"] }
+  ]},
+  { "id": 4, "title": "Ten Seconds", "start": 29, "end": 41, "lines": [
+   { "id": "x3", "voice": "mystery", "style": "future", "text": "“Turn me off, Alex. You’ll never hear me again.”", "tts": "Turn me off, Alex... You'll never hear me again.", "at": 30.4, "emph": ["OFF,"], "emph2": ["NEVER"] },
+   { "id": "n4", "text": "Ten seconds to give up the best thing he ever had.", "gap": 0.7, "emph": ["TEN", "SECONDS"], "emph2": ["BEST"] }
+  ]},
+  { "id": 5, "title": "Power Off", "start": 41, "end": 53, "lines": [
+   { "id": "n5", "text": "For the first time… the future didn’t happen.", "tts": "For the first time... the future didn't happen.", "at": 43.8, "emph": ["DIDN’T"], "emph2": ["FIRST"] },
+   { "id": "n6", "text": "And the Static had nothing left to follow.", "at": 47.6, "emph2": ["NOTHING"] }
+  ]},
+  { "id": 6, "title": "Right On Time", "start": 53, "end": 60, "lines": [
+   { "id": "m1", "voice": "mom", "style": "room", "text": "“Alex! Dinner’s ready!”", "reuse": "../vyrnox-ep1/public/audio/vo/m2.wav", "reuse_durations": "../vyrnox-ep1/scripts/vo_durations.json", "reuse_id": "m2", "at": 54.6, "emph2": ["DINNER’S"] },
+   { "id": "n7", "text": "And this time… he heard it right on time.", "tts": "And this time... he heard it right on time.", "gap": 0.5, "emph": ["RIGHT", "ON", "TIME."] }
+  ]}
+ ]
+}
