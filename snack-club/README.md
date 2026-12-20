@@ -13,6 +13,10 @@ Staging and cameras per phrase: `src/direct.ts`; sets: `src/World.tsx`.
 - `renders/snack-club-1080x1920-voiceonly.mp4`: the narration alone (`public/audio/final_mix-voiceonly.wav`), −14.0 LUFS.
 - `renders/snack-club-1080x1920-nomusic.mp4`: narration + SFX, no music bed (`NO_MUSIC=1 python3 scripts/build_audio.py`), −14.0 LUFS.
 
+**Thumbnails:** `renders/thumbnail-1080x1920.jpg` (Shorts cover) and `renders/thumbnail-1280x720.jpg` (wide), PNG copies beside them.
+Rendered from the video's own bathroom set (`src/Thumbnail.tsx`, `npm run thumbnail`): Milo in shades with his VP badge and chips next to the AGENDA board,
+hook "IT'S A BUSINESS MEETING" + red tag "IN THE BATHROOM".
+
 `npm run stills -- 1,5,9 out/s` previews frames, `npm run render && npm run finalize && npm run verify` rebuilds the video.
 
 ## Audio

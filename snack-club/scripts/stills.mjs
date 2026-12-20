@@ -12,7 +12,7 @@ const out = process.argv[3] ?? "out/stills";
 fs.mkdirSync(out, { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
 const browser = await openBrowser("chrome", { browserExecutable: BROWSER, chromiumOptions: { gl: "angle" } });
-const inputProps = { audio: false, subtitles: true, quality: "high" };
+const inputProps = { audio: false, subtitles: process.env.SUBS !== "0", quality: "high" };
 const composition = await selectComposition({ serveUrl, id: "Proto", inputProps, puppeteerInstance: browser });
 const files = [];
 for (const t of times) {
