@@ -9,6 +9,10 @@ bucket table), locker hallway (door sign BOYS → BUSINESS MEETING IN PROGRESS �
 Cast: Milo (chips, shades, VP badge, trophy), the janitor (mop), Greg (clipboard + pencil), the principal, four kids, two neighbours.
 Staging and cameras per phrase: `src/direct.ts`; sets: `src/World.tsx`.
 
+**Without music (user's request, 2026-12-20).** Same picture; only the audio track is swapped, so the captions stay in sync:
+- `renders/snack-club-1080x1920-voiceonly.mp4`: the narration alone (`public/audio/final_mix-voiceonly.wav`), −14.0 LUFS.
+- `renders/snack-club-1080x1920-nomusic.mp4`: narration + SFX, no music bed (`NO_MUSIC=1 python3 scripts/build_audio.py`), −14.0 LUFS.
+
 `npm run stills -- 1,5,9 out/s` previews frames, `npm run render && npm run finalize && npm run verify` rebuilds the video.
 
 ## Audio

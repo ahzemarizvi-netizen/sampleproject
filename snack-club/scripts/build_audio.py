@@ -234,6 +234,9 @@ music = signal.lfilter(*signal.butter(2, 6500 / (SR / 2)), music)
 vo_env = np.convolve(np.abs(vo), np.ones(int(0.05 * SR)) / int(0.05 * SR), "same")
 vo_env = np.pad(vo_env, (0, max(0, N - len(vo_env))))[:N]
 music *= (1 - 0.5 * np.clip(vo_env / (vo_env.max() * 0.25), 0, 1)) * 0.5
+NO_MUSIC = os.environ.get("NO_MUSIC") == "1"  # user asked (2026-12-20) for a version without the music bed
+if NO_MUSIC: music *= 0
+SUF = "-nomusic" if NO_MUSIC else ""
 
 # SFX on the beats of the script
 for k in range(len(phrases)):
@@ -263,7 +266,7 @@ mix = np.vstack([np.pad(vo, (0, N - len(vo))), np.pad(vo, (0, N - len(vo)))]) + 
 db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)
 print(f"stem RMS dB  voice {db(vo):.1f}  music {db(music):.1f}  sfx {db(sfx):.1f}")
 mix = mix / np.max(np.abs(mix)) * 0.95
-raw = os.path.join(ROOT, "public/audio/_mix_raw.wav"); out = os.path.join(ROOT, "public/audio/final_mix.wav")
+raw = os.path.join(ROOT, "public/audio/_mix_raw.wav"); out = os.path.join(ROOT, f"public/audio/final_mix{SUF}.wav")
 write(raw, mix)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000", "-ac", "2", out], check=True)
 m = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
@@ -271,7 +274,7 @@ I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", m)[-1])
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-af", f"volume={-14.0 - I:.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", raw], check=True)
 os.replace(raw, out)
 os.makedirs(os.path.join(ROOT, "renders"), exist_ok=True)
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-b:a", "256k", os.path.join(ROOT, "renders/snack-club-full-audio.mp3")], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-b:a", "256k", os.path.join(ROOT, f"renders/snack-club-full-audio{SUF}.mp3")], check=True)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp_out, "-af", "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000", "-b:a", "256k", os.path.join(ROOT, "renders/snack-club-voice-only.mp3")], check=True)
 m = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
 print("\n".join(re.findall(r"(?:I|LRA|Peak):\s+-?[\d.]+ \w+", m)[-3:]))
